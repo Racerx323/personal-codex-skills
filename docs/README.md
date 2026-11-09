@@ -5,6 +5,7 @@
 - [Maintenance and rollback](maintenance.md)
 - [Current installation and qualification](current-baseline.md)
 - [Codebase Memory skill maintenance](codebase-memory.md)
+- [Change Control skill](change-control.md)
 - [Unresolved storage findings](storage-issues.md)
 - [Plugin creator cache-refresh report](plugin-creator-cache-refresh.md)
 

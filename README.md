@@ -13,6 +13,7 @@ validation layout of `frame-and-sample`, adapted for skills.
 | [playwright-cli](skills/playwright-cli/SKILL.md) | Scoped browser inspection and testing | Personal standalone skill |
 | [harness-engineering](skills/harness-engineering/SKILL.md) | Harness Score audits and requested Codex harness improvements | Personal standalone adaptation |
 | [codebase-memory](skills/codebase-memory/SKILL.md) | Structural graph queries, coverage checks, and repository-scoped freshness | Personal standalone adaptation |
+| [change-control](skills/change-control/SKILL.md) | Substantial maintenance, deployment, and migration records with a persistent work ledger | Personal standalone skill |
 
 `clear-writing` combines selected guidance from Stop Slop and No AI Slop.
 It replaces the personal `stop-slop` installation. Taste Skill is excluded.
@@ -39,6 +40,10 @@ are not copied into the active skill folder.
 See [Codebase Memory skill maintenance](docs/codebase-memory.md) for its source,
 deployment, evaluation, and update boundaries. The linked homelab guide owns
 the native server's workstation installation and lifecycle.
+
+Use `$change-control` for substantial maintenance, a new deployment, or a version
+migration. Its three templates separate the plan, work ledger, and observed
+result. See [deployment and qualification](docs/change-control.md).
 
 ## License
 

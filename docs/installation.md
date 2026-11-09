@@ -40,6 +40,10 @@ the template preserves the tested section without copying unrelated instructions
 Refresh the current manifest and baseline after deployment. Keep required private
 rollback copies; remove superseded public inventories and successful audit logs.
 
+For substantial change records, the [Change Control guide](change-control.md)
+and [routing template](../templates/change-control-routing.md) describe the new
+personal bundle and its separately maintained workspace rule.
+
 For CBM, deploy the complete `skills/codebase-memory` bundle. Its
 [skill-specific guide](codebase-memory.md) distinguishes skill deployment from
 the native server installation maintained in `homelab-docs`. Do not run the

@@ -87,6 +87,25 @@ instruction review from prior actual native MCP and watcher checks. Independent
 model behavior and automatic skill routing have not been evaluated for CBM.
 Other skills' earlier observations remain unchanged.
 
+## November 9 Change Control addition
+
+Installed the original personal `change-control` bundle under
+`$HOME/.agents/skills/change-control`. All four files match the maintained source:
+the entrypoint and three document templates. The deployment manifest records
+the preparation base commit and uncommitted source state. The new installation
+was rehearsed back to its absent baseline outside discovery.
+
+A verified private backup preserves the workspace `AGENTS.md` before the scoped
+routing addition. All 51 protected existing personal-skill and Codex configuration
+files were unchanged after installation and discovery. Fresh Codex CLI 0.167.0
+app-server discovery found one enabled Change Control entry without load errors
+from both the workspace and personal-skills repository. No model request ran.
+
+See [installation results](../evals/change-control/installation.json) and
+[qualification limits](../evals/change-control/qualification.md). Automatic
+selection, long-project behavior, and IDE/native Windows discovery remain
+unqualified. Existing skills' earlier observations remain unchanged.
+
 ## Version-qualified runtime checks
 
 | Component | Current version | Evidence |

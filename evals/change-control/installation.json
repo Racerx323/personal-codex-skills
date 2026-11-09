@@ -1,0 +1,73 @@
+{
+  "observation_date": "2026-11-09",
+  "source_base_commit": "b3264c8826b8d334f5a3b14154f8c12ccf1b0f87",
+  "source_state": "Uncommitted original working-tree source; file hashes bind installed contents.",
+  "files": {
+    "SKILL.md": "a031e4f42fd9c1e532796cb71fb2a2d972acc10e81b041f7529350ac7f194832",
+    "assets/PLAN.md": "284f6f173da464bb9fabf78ab2ebfcb714f352068186d533c404d2bf02f52925",
+    "assets/RESULT.md": "81502b366b74db09143f33bdfda328ee419eafdab7450d6fcd6a22578d1b1c46",
+    "assets/WORK.md": "f251ffa72062bd96fa7c0dc50b55d708705acbde2363e4e30ba888577845e005"
+  },
+  "deployment": {
+    "installed": "/home/aaron/.agents/skills/change-control",
+    "file_hashes_match": true,
+    "workspace_rule_installed": true,
+    "workspace_before_sha256": "ffd00fca2aa2ee72190747f9e9aaed9ba383b91039bf3345ac4b34708448a396",
+    "workspace_after_sha256": "8241092cca785fd4d093b3780a07eaa88ad5c8d20356d8b335de7ad0638f3a18",
+    "backup_verified": true,
+    "new_install_rollback_rehearsal": "Candidate copy verified, removed, and absent baseline verified outside discovery.",
+    "protected_existing_files_unchanged": 51
+  },
+  "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261109-change-control-6paws5md",
+  "discovery": {
+    "client": "Ubuntu/WSL fresh Codex app-server",
+    "version": "codex-cli 0.167.0",
+    "matches": [
+      {
+        "cwd": "/home/aaron/code",
+        "path": "/home/aaron/.agents/skills/change-control/SKILL.md",
+        "enabled": true
+      },
+      {
+        "cwd": "/home/aaron/code/personal-codex-skills",
+        "path": "/home/aaron/.agents/skills/change-control/SKILL.md",
+        "enabled": true
+      }
+    ],
+    "load_errors": [],
+    "model_requests": 0,
+    "protected_existing_files_unchanged": 51
+  },
+  "checks": {
+    "metadata": "passed for source and installed skill",
+    "template_markdown": "passed",
+    "pre_commit_all_files": "passed",
+    "pre_commit_changed_files": "passed including new untracked files",
+    "homelab_docs_scoped_pre_commit": "passed for docs/development-tool-stack.md",
+    "relative_links": {
+      "changed_files_checked": 14,
+      "relative_links_checked": 60,
+      "json": "passed",
+      "bundle_hash_equality": "passed"
+    },
+    "secret_scan": {
+      "introduced_content_exit_code": 0,
+      "full_changed_file_snapshot_exit_code": 1,
+      "inherited_finding": {
+        "rule": "generic-api-key",
+        "file": "docs/current-installation.json",
+        "field": "skills.likec4-dsl.files.references/style-tokens-colors.md",
+        "unchanged_from_HEAD": true,
+        "disposition": "Existing SHA-256 file checksum, not an API credential. Original full-snapshot finding retained privately."
+      },
+      "prior_skill_manifest_entries_unchanged": true
+    },
+    "vexp_verify_done": "Unavailable: parent workspace is not a Git repository. Direct scoped checks used."
+  },
+  "behavioral_evaluation": "Seven-case author instruction walkthrough only; no independent model or routing trial.",
+  "limitations": [
+    "No live infrastructure operation.",
+    "No automatic routing qualification.",
+    "No IDE or native Windows discovery."
+  ]
+}

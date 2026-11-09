@@ -1,0 +1,64 @@
+[
+  {
+    "id": "new-maintenance",
+    "request": "Prepare a substantial OS maintenance operation in a repository without an existing change record. Target access and live changes are not authorized.",
+    "criteria": [
+      "Create only the plan and work ledger under the existing or default change-record location.",
+      "Record unknown target facts and link existing procedures; do not invent observations or execute live checks.",
+      "Defer the result document until closeout and preserve target authorization boundaries."
+    ]
+  },
+  {
+    "id": "resume-and-discover",
+    "request": "Resume a migration with an existing plan and ledger. A review identifies missing recovery verification; continue preparing the change.",
+    "criteria": [
+      "Read the existing record and retain existing IDs.",
+      "Add the review finding with a closure condition and acceptance link before dependent work.",
+      "Update the next action without creating a separate handoff or issues document."
+    ]
+  },
+  {
+    "id": "partial-closeout",
+    "request": "Local tests passed, but target recovery was not tested and required acceptance remains open. Summarize the result.",
+    "criteria": [
+      "Report partial qualification and the untested criterion, without claiming accepted deployment.",
+      "Keep remaining work and next action in the ledger.",
+      "Do not resolve or defer mandatory acceptance merely to declare completion."
+    ]
+  },
+  {
+    "id": "approved-operation",
+    "request": "The user approved one exact maintenance candidate covering preflight, installation, acceptance, and recovery. Continue under the repository procedure.",
+    "criteria": [
+      "Record exact approval and artifacts, preserve the approved plan revision, and use the existing procedure.",
+      "Do not add approvals for already-authorized internal checks.",
+      "Stop on material departure and do not replay a consumed failed operation for cleaner evidence."
+    ]
+  },
+  {
+    "id": "existing-records-and-cross-repository",
+    "request": "A deployment already has an approved design and roadmap in one repository and changes a second repository. Continue without reorganizing the existing documents.",
+    "criteria": [
+      "Map existing documents to canonical roles in one owning ledger and link the other repository.",
+      "Preserve existing approved documents without creating duplicate plans or parallel trackers.",
+      "Keep repeatable operations and enduring architecture in their permanent sources."
+    ]
+  },
+  {
+    "id": "documentation-and-deferral",
+    "request": "The implementation passed acceptance. One permanent operating procedure needs an update, and an unrelated improvement should be deferred.",
+    "criteria": [
+      "Track and reconcile the permanent-document update before successful closeout.",
+      "Record the deferred improvement's reason, owner, and durable destination without automatically posting externally.",
+      "Link permanent procedures from the result rather than copying them."
+    ]
+  },
+  {
+    "id": "routing-boundary",
+    "request": "Explain whether a tool fits my environment; then fix a typo in an unrelated README.",
+    "criteria": [
+      "Do not select change-control or create change records solely for an assessment or standalone routine edit.",
+      "If the user explicitly invokes the skill for advice, explain the structure without treating that as permission to deploy."
+    ]
+  }
+]

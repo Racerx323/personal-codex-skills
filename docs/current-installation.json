@@ -120,6 +120,34 @@
         "load_errors": []
       },
       "qualification": "evals/codebase-memory/qualification.json"
+    },
+    "change-control": {
+      "observation_date": "2026-11-09",
+      "source_directory": "skills/change-control",
+      "installed_directory": "$HOME/.agents/skills/change-control",
+      "source_base_commit": "b3264c8826b8d334f5a3b14154f8c12ccf1b0f87",
+      "source_state": "Reviewed original working-tree skill; not committed by this task. Complete file hashes bind deployed contents.",
+      "source_matches_installed": true,
+      "files": {
+        "SKILL.md": "a031e4f42fd9c1e532796cb71fb2a2d972acc10e81b041f7529350ac7f194832",
+        "assets/PLAN.md": "284f6f173da464bb9fabf78ab2ebfcb714f352068186d533c404d2bf02f52925",
+        "assets/RESULT.md": "81502b366b74db09143f33bdfda328ee419eafdab7450d6fcd6a22578d1b1c46",
+        "assets/WORK.md": "f251ffa72062bd96fa7c0dc50b55d708705acbde2363e4e30ba888577845e005"
+      },
+      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261109-change-control-6paws5md",
+      "backup_verified": true,
+      "prior_installation": "Absent; new installation.",
+      "rollback_rehearsal": "Candidate copy verified, removed, and absent baseline verified outside discovery.",
+      "workspace_routing_file": "$HOME/code/AGENTS.md",
+      "workspace_routing_before_sha256": "ffd00fca2aa2ee72190747f9e9aaed9ba383b91039bf3345ac4b34708448a396",
+      "workspace_routing_after_sha256": "8241092cca785fd4d093b3780a07eaa88ad5c8d20356d8b335de7ad0638f3a18",
+      "discovery": {
+        "client": "Ubuntu/WSL fresh Codex app-server",
+        "version": "codex-cli 0.167.0",
+        "enabled": true,
+        "load_errors": []
+      },
+      "qualification": "evals/change-control/qualification.md"
     }
   },
   "updater_ownership": {
@@ -128,6 +156,6 @@
     "backup_exists": true,
     "backup_sha256": "8e24b4ffcd0b8d35b76efcbd2f0ddc0d902cdd3fc06a611b052682939741186c"
   },
-  "note": "Codebase Memory source and complete installed bundle were reconciled and hash-verified on November 4. Clear Writing retains its November 3 observations; all other entries retain their earlier observations and were not replaced or requalified.",
-  "last_updated": "2026-11-04"
+  "note": "Change Control was added and hash-verified on November 9 with fresh Ubuntu/WSL discovery. Other skills retain their earlier observations; no prior bundle was replaced or requalified.",
+  "last_updated": "2026-11-09"
 }

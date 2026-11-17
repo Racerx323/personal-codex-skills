@@ -2,10 +2,10 @@
 
 ## Current position
 
-- Status: Installed and qualified within the recorded Ubuntu/WSL scope.
+- Status: PDF/EPUB follow-up installed and locally qualified; prior publication retained.
 - Last updated: November 17, 2026.
-- Next action: Installation complete; the authorized publication follow-up uses
-  Git commits and remote main refs as its receipts.
+- Next action: Local update complete; authorized publication uses Git commits and
+  remote main refs as its receipts.
 - Canonical plan: `PLAN.md`.
 - Canonical result: `RESULT.md` at closeout.
 - Source: official pinned checkout in `/tmp/book-to-skill-upstream-20261117`.
@@ -21,6 +21,10 @@
 | W-004 | Update durable documentation and run repository checks | AC-005 | Resolved | Toolstack, provenance, manifests and qualification agree | Pending |
 | W-005 | Upstream extractor can install packages and bypass mandatory MarkItDown | AC-001, AC-002 | Resolved | Installed entrypoint enforces reader and disables dependency installation | Review call boundaries before choosing the adapter |
 | W-006 | EPUB fallback silently skips unreadable referenced chapter members | AC-002 | Resolved | Reject incomplete EPUB extraction and retain a failing-source case | Found during parser review; do not accept a partial book as complete |
+| W-008 | Restore PDF book-type selection and text/technical parser chains; retain explicit MarkItDown | AC-001, AC-002 | Resolved | Selection required before automatic PDF extraction; ordered fallback and explicit-reader tests pass | Interactive and noninteractive selection, short-circuiting, technical fallback, and real MarkItDown pass |
+| W-009 | Provide early scan detection and user-run OCR guidance | AC-002 | Resolved | Bound probe to first pages; stop before full extraction when empty, without running OCR | Real image-only PDF stops in pypdf/PDFMiner environments; unavailable probes report unknown |
+| W-010 | Verify EPUB preferred EbookLib/BeautifulSoup and stdlib fallback | AC-002 | Resolved | Preferred and fallback paths tested; preserve reading order and incomplete-source protections | Real preferred reader in disposable environment; actual stdlib fallback in normal/managed environments |
+| W-011 | Reconcile documentation, manifests, rollback, and installed revision | AC-004, AC-005 | Resolved | Current instructions, tests, source/deployed hashes and discovery agree | 26 deployed hashes match; rollback passed; 104 other files unchanged; fresh discovery has one enabled entry in both contexts |
 
 ## Dispositions
 
@@ -76,3 +80,30 @@ whitespace check to pass before publication. No semantic change is intended.
 W-007: Resolved. The 13 runtime tests passed again, deployed hashes match the
 normalized source, and the staged whitespace check passed. The original deployed
 manifest is retained privately alongside the updated receipt.
+
+## PDF/EPUB revision receipt
+
+The subsequent user instructions authorize a new local revision: PDF book-type
+selection, explicit MarkItDown, bounded scan detection/manual OCR guidance, and
+EPUB reader preference. The workspace reader rule is overridden for this skill's
+PDF path only; Office remains unchanged. No shared AGENTS.md file was edited.
+
+The current suite has 29 tests. All 29 pass in the isolated pypdf/EbookLib/
+BeautifulSoup environment and the existing PDFMiner environment. The normal
+interpreter passes 28 with one explicit scan test skipped because no first-page
+reader is installed there; missing-reader hints and explicit MarkItDown pass.
+Poppler and Docling selection/fallback are mocked; their actual output and speed
+are unqualified. OCR is never executed. Test-only packages do not provision the
+normal interpreter. The 11 written conversion cases received author walkthroughs,
+without independent model-routing evaluation.
+
+Baseline → candidate → baseline hash rehearsal passed outside discovery before
+replacement. Eight bundle files changed; all 26 deployed files match current
+source, and 104 unrelated existing files are unchanged. Private backup and exact
+hashes are linked in `evals/book-to-skill/installation.json`. Fresh CLI discovery
+finds one enabled skill without errors in both contexts. The user subsequently
+confirmed publication with “is the updated skill installed? if so, commit and
+push.” All 26 installed hashes were rechecked against source before publication.
+Both verified origins remain public repositories under `Racerx323` on `main`.
+The corresponding Git commits and remote main refs supply publication receipts;
+raw private evidence and temporary test environments remain excluded.

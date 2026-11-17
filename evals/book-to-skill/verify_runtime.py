@@ -2,15 +2,19 @@
 """Synthetic integration checks; no real books, credentials, or installations."""
 
 import argparse
+from contextlib import ExitStack
 import hashlib
+import importlib.util
 import json
 import os
 from pathlib import Path
+import platform
+import shutil
 import subprocess
 import sys
 import tempfile
 import unittest
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 import zipfile
 
 sys.dont_write_bytecode = True
@@ -18,13 +22,14 @@ BUNDLE = Path(__file__).resolve().parents[2] / 'skills/book-to-skill'
 sys.path.insert(0, str(BUNDLE))
 from book_to_skill import dependencies, markitdown, utils  # noqa: E402
 from book_to_skill.exceptions import ExtractionError  # noqa: E402
+from book_to_skill.parsers import pdf  # noqa: E402
 
 
 def write_epub(path):
     with zipfile.ZipFile(path, 'w') as archive:
         archive.writestr('mimetype', 'application/epub+zip')
-        archive.writestr('META-INF/container.xml', '<container><rootfiles><rootfile full-path="book.opf"/></rootfiles></container>')
-        archive.writestr('book.opf', '<package><manifest><item id="b" href="b.html" media-type="application/xhtml+xml"/><item id="a" href="a.html" media-type="application/xhtml+xml"/></manifest><spine><itemref idref="b"/><itemref idref="a"/></spine></package>')
+        archive.writestr('META-INF/container.xml', '<container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container"><rootfiles><rootfile full-path="book.opf" media-type="application/oebps-package+xml"/></rootfiles></container>')
+        archive.writestr('book.opf', '<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="book-id"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="book-id">synthetic-guide</dc:identifier><dc:title>Observation guide</dc:title><dc:language>en</dc:language></metadata><manifest><item id="b" href="b.html" media-type="application/xhtml+xml"/><item id="a" href="a.html" media-type="application/xhtml+xml"/></manifest><spine><itemref idref="b"/><itemref idref="a"/></spine></package>')
         archive.writestr('b.html', '<html><body><h1>Chapter 1</h1><p>Observe before changing.</p></body></html>')
         archive.writestr('a.html', '<html><body><h1>Chapter 2</h1><p>Measure the result.</p></body></html>')
 
@@ -36,9 +41,14 @@ def write_docx(path):
         archive.writestr('word/document.xml', '<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body><w:p><w:r><w:t>Chapter 1: Observe before changing.</w:t></w:r></w:p></w:body></w:document>')
 
 
-def write_pdf(path):
+def write_pdf(path, image_only=False):
     stream = b'BT /F1 12 Tf 50 750 Td (Chapter 1: Observe before changing.) Tj ET'
     objects = [b'<< /Type /Catalog /Pages 2 0 R >>', b'<< /Type /Pages /Kids [3 0 R] /Count 1 >>', b'<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>', b'<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>', b'<< /Length ' + str(len(stream)).encode() + b' >>\nstream\n' + stream + b'\nendstream']
+    if image_only:
+        stream = b'q 100 0 0 100 50 650 cm /Im1 Do Q'
+        objects[2] = b'<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /XObject << /Im1 6 0 R >> >> /Contents 5 0 R >>'
+        objects[4] = b'<< /Length ' + str(len(stream)).encode() + b' >>\nstream\n' + stream + b'\nendstream'
+        objects.append(b'<< /Type /XObject /Subtype /Image /Width 1 /Height 1 /ColorSpace /DeviceRGB /BitsPerComponent 8 /Length 3 >>\nstream\n\x00\x00\x00\nendstream')
     payload = b'%PDF-1.4\n'
     offsets = [0]
     for index, obj in enumerate(objects, 1):
@@ -79,18 +89,38 @@ class RuntimeChecks(unittest.TestCase):
     def test_epub_spine_order_with_stdlib(self):
         source = self.root / 'book.epub'
         write_epub(source)
+        with patch.object(utils, 'extract_with_ebooklib', return_value=None):
+            result = utils.extract_single_file(source, 'text', 'no')
+        text = result['text']
+        self.assertLess(text.index('Observe before changing'), text.index('Measure the result'))
+        self.assertEqual(result['extraction_method'], 'zipfile')
+
+    def test_available_epub_reader_preserves_spine(self):
+        source = self.root / 'book.epub'
+        write_epub(source)
         result, directory = self.extract(source)
         self.assertEqual(result.returncode, 0, result.stderr)
         text = (directory / 'full_text.txt').read_text()
         self.assertLess(text.index('Observe before changing'), text.index('Measure the result'))
-        self.assertEqual(json.loads((directory / 'metadata.json').read_text())['sources'][0]['extraction_method'], 'zipfile')
+        method = json.loads((directory / 'metadata.json').read_text())['sources'][0]['extraction_method']
+        preferred = all(importlib.util.find_spec(name) for name in ['ebooklib', 'bs4'])
+        self.assertEqual(method, 'ebooklib' if preferred else 'zipfile')
+
+    def test_epub_preferred_reader_stops_fallback(self):
+        source = self.root / 'book.epub'
+        write_epub(source)
+        with patch.object(utils, 'extract_with_ebooklib', return_value='Preferred EPUB text') as preferred, patch.object(utils, 'extract_with_zipfile', side_effect=AssertionError('unneeded fallback')):
+            result = utils.extract_single_file(source, 'text', 'no')
+        preferred.assert_called_once()
+        self.assertEqual(result['extraction_method'], 'ebooklib')
 
     def test_actual_markitdown_pdf_and_docx(self):
         for suffix, writer in [('.pdf', write_pdf), ('.docx', write_docx)]:
             with self.subTest(format=suffix):
                 source = self.root / ('book' + suffix)
                 writer(source)
-                result, directory = self.extract(source, work='work' + suffix)
+                extra = ('--pdf-tool', 'markitdown') if suffix == '.pdf' else ()
+                result, directory = self.extract(source, work='work' + suffix, extra=extra)
                 self.assertEqual(result.returncode, 0, result.stderr)
                 self.assertIn('Observe before changing', (directory / 'full_text.txt').read_text())
                 self.assertEqual(json.loads((directory / 'metadata.json').read_text())['extraction_method'], 'headroom-markitdown')
@@ -114,8 +144,8 @@ class RuntimeChecks(unittest.TestCase):
             self.assertEqual(result['extraction_method'], 'headroom-markitdown')
 
     def test_missing_or_failed_reader_has_no_fallback(self):
-        source = self.root / 'book.pdf'
-        write_pdf(source)
+        source = self.root / 'book.docx'
+        write_docx(source)
         with patch.object(markitdown, 'MARKITDOWN', self.root / 'missing-reader'):
             with self.assertRaises(ExtractionError):
                 utils.extract_single_file(source, 'text', 'no')
@@ -132,7 +162,143 @@ class RuntimeChecks(unittest.TestCase):
             return '# Chapter 1\nObserve.'
         with patch.object(utils, 'extract_with_markitdown', side_effect=changed):
             with self.assertRaisesRegex(ExtractionError, 'Source changed'):
+                utils.extract_single_file(source, 'text', 'no', 'markitdown')
+
+    def test_pdf_type_required_before_noninteractive_extraction(self):
+        source = self.root / 'book.pdf'
+        write_pdf(source)
+        result, directory = self.extract(source)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn('PDF book type required', result.stderr)
+        self.assertFalse(directory.exists())
+
+    def test_pdf_interactive_type_prompt(self):
+        source = self.root / 'book.pdf'
+        write_pdf(source)
+        with patch.object(sys, 'argv', ['extract.py', str(source)]), patch.object(sys.stdin, 'isatty', return_value=True), patch('builtins.input', return_value='technical') as question, patch.object(utils, 'prepare_output_dir'), patch.object(utils, 'extract_single_file', side_effect=ExtractionError('synthetic stop')) as extract:
+            with self.assertRaises(SystemExit):
+                utils.main()
+        question.assert_called_once()
+        self.assertEqual(extract.call_args.args[1], 'technical')
+
+    def test_pdf_text_chain_order_and_short_circuit(self):
+        source = self.root / 'book.pdf'
+        write_pdf(source)
+        names = ['extract_with_pdftotext', 'extract_with_pypdf', 'extract_with_pdfminer']
+        methods = ['pdftotext', 'pypdf', 'pdfminer']
+        for chosen in range(3):
+            calls = []
+            with ExitStack() as context:
+                context.enter_context(patch.object(utils, 'looks_image_only', return_value=False))
+                context.enter_context(patch.object(utils, 'count_pages', return_value=1))
+                context.enter_context(patch.object(utils, 'apply_pdf_outline', side_effect=lambda s, _: s))
+                for index, name in enumerate(names):
+                    def reader(_path, index=index):
+                        calls.append(names[index])
+                        return 'PDF content' if index == chosen else None
+                    context.enter_context(patch.object(utils, name, side_effect=reader))
+                result = utils.extract_single_file(source, 'text', 'no')
+            self.assertEqual(calls, names[:chosen + 1])
+            self.assertEqual(result['extraction_method'], methods[chosen])
+
+    def test_pdf_interactive_markitdown_option(self):
+        source = self.root / 'book.pdf'
+        write_pdf(source)
+        with patch.object(sys, 'argv', ['extract.py', str(source)]), patch.object(sys.stdin, 'isatty', return_value=True), patch('builtins.input', return_value='markitdown') as question, patch.object(utils, 'prepare_output_dir'), patch.object(utils, 'extract_single_file', side_effect=ExtractionError('synthetic stop')) as extract:
+            with self.assertRaises(SystemExit):
+                utils.main()
+        question.assert_called_once()
+        self.assertEqual(extract.call_args.args[3], 'markitdown')
+
+    def test_pdf_technical_uses_docling_first(self):
+        source = self.root / 'book.pdf'
+        write_pdf(source)
+        with patch.object(utils, 'looks_image_only', return_value=False), patch.object(utils, 'count_pages', return_value=1), patch.object(utils, 'extract_with_docling', return_value='| Column |\n| --- |\n| value |') as docling, patch.object(utils, 'extract_with_pdftotext', side_effect=AssertionError('unneeded fallback')):
+            result = utils.extract_single_file(source, 'technical', 'no')
+        docling.assert_called_once()
+        self.assertEqual(result['extraction_method'], 'docling')
+        self.assertIn('| value |', result['text'])
+
+    def test_pdf_docling_unavailable_empty_or_failed_uses_text_fallback(self):
+        source = self.root / 'book.pdf'
+        write_pdf(source)
+        for response, reason in [(None, 'docling_unavailable'), ('', 'docling_empty'), (RuntimeError('conversion failed'), 'docling_failed')]:
+            with patch.object(utils, 'looks_image_only', return_value=False), patch.object(utils, 'count_pages', return_value=1), patch.object(utils, 'extract_with_docling', **({'side_effect': response} if isinstance(response, Exception) else {'return_value': response})), patch.object(utils, 'extract_with_pdftotext', return_value='Fallback content'):
+                result = utils.extract_single_file(source, 'technical', 'no')
+            self.assertEqual(result['extraction_method'], 'pdftotext')
+            self.assertEqual(result['fallback_reason'], reason)
+
+    def test_pdf_no_extractors_reports_commands(self):
+        source = self.root / 'book.pdf'
+        write_pdf(source)
+        with ExitStack() as context:
+            context.enter_context(patch.object(utils, 'looks_image_only', return_value=None))
+            for name in ['extract_with_pdftotext', 'extract_with_pypdf', 'extract_with_pdfminer']:
+                context.enter_context(patch.object(utils, name, return_value=None))
+            with self.assertRaises(ExtractionError) as error:
                 utils.extract_single_file(source, 'text', 'no')
+        for command in ['sudo apt install poppler-utils', 'pip3 install pypdf', 'pip3 install pdfminer.six']:
+            self.assertIn(command, str(error.exception))
+
+    def test_pdf_scan_stops_before_full_extraction_with_manual_ocr_hint(self):
+        source = self.root / 'book.pdf'
+        write_pdf(source)
+        with patch.object(utils, 'looks_image_only', return_value=True), patch.object(utils, 'extract_with_docling', side_effect=AssertionError('must stop before extraction')), patch.object(utils, 'extract_with_markitdown', side_effect=AssertionError('must stop before extraction')):
+            for tool in ['auto', 'markitdown']:
+                with self.assertRaisesRegex(ExtractionError, 'ocrmypdf input.pdf output.pdf'):
+                    utils.extract_single_file(source, 'technical', 'no', tool)
+
+    def test_scan_probe_pdftotext_is_bounded(self):
+        empty = subprocess.CompletedProcess([], 0, '\f', '')
+        with patch.object(pdf.shutil, 'which', return_value='/fake/pdftotext'), patch.object(pdf.subprocess, 'run', return_value=empty) as run:
+            self.assertTrue(pdf.looks_image_only('sample.pdf'))
+        args = run.call_args.args[0]
+        self.assertEqual(args[args.index('-f') + 1], '1')
+        self.assertEqual(args[args.index('-l') + 1], '5')
+
+    def test_scan_probe_pypdf_fallback_is_bounded(self):
+        pages = [Mock() for _ in range(6)]
+        for page in pages:
+            page.extract_text.return_value = ''
+        fake = Mock()
+        fake.PdfReader.return_value.pages = pages
+        with patch.object(pdf.shutil, 'which', return_value=None), patch.dict(sys.modules, {'pypdf': fake}):
+            self.assertTrue(pdf.looks_image_only(str(self.book)))
+        pages[5].extract_text.assert_not_called()
+
+    def test_scan_probe_pdfminer_fallback_is_bounded(self):
+        high_level = Mock()
+        high_level.extract_text.return_value = '\f'
+        with patch.object(pdf.shutil, 'which', return_value=None), patch.dict(sys.modules, {'pypdf': None, 'pdfminer.high_level': high_level}):
+            self.assertTrue(pdf.looks_image_only(str(self.book)))
+        high_level.extract_text.assert_called_once_with(str(self.book), maxpages=5)
+
+    def test_scan_probe_unavailable_is_not_a_scan(self):
+        with patch.object(pdf.shutil, 'which', return_value=None), patch.dict(sys.modules, {'pypdf': None, 'pdfminer.high_level': None}):
+            self.assertIsNone(pdf.looks_image_only(str(self.book)))
+
+    def test_actual_image_only_pdf_stops_without_a_skill(self):
+        if not shutil.which('pdftotext') and not any(importlib.util.find_spec(name) for name in ['pypdf', 'pdfminer']):
+            self.skipTest('No first-page PDF reader in this interpreter; covered in reader-enabled environments.')
+        source = self.root / 'scan.pdf'
+        write_pdf(source, image_only=True)
+        result, directory = self.extract(source, extra=('--mode', 'technical'))
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn('ocrmypdf input.pdf output.pdf', result.stderr)
+        self.assertFalse((directory / 'metadata.json').exists())
+        self.assertFalse(list(self.root.rglob('SKILL.md')))
+
+    def test_available_auto_pdf_parser_or_dependency_hints(self):
+        source = self.root / 'book.pdf'
+        write_pdf(source)
+        result, directory = self.extract(source, extra=('--mode', 'text'))
+        if result.returncode:
+            self.assertIn('sudo apt install poppler-utils', result.stderr)
+            self.assertIn('pip3 install pypdf', result.stderr)
+        else:
+            self.assertIn('Observe before changing', (directory / 'full_text.txt').read_text())
+            method = json.loads((directory / 'metadata.json').read_text())['extraction_method']
+            self.assertIn(method, ['pdftotext', 'pypdf', 'pdfminer'])
 
     def test_partial_batch_nonzero_with_diagnostics(self):
         result, directory = self.extract(self.book, self.root / 'missing.md')
@@ -195,5 +361,5 @@ if __name__ == '__main__':
     args = parser.parse_args()
     result = unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.loadTestsFromTestCase(RuntimeChecks))
     if args.report:
-        args.report.write_text(json.dumps({'tests_run': result.testsRun, 'failures': [name.id() for name, _ in result.failures], 'errors': [name.id() for name, _ in result.errors], 'successful': result.wasSuccessful(), 'scope': 'Synthetic parser/runtime and scanner tests; not independent model routing or behavioral quality.'}, indent=2) + '\n')
+        args.report.write_text(json.dumps({'tests_run': result.testsRun, 'failures': [name.id() for name, _ in result.failures], 'errors': [name.id() for name, _ in result.errors], 'skipped': [{'test': name.id(), 'reason': reason} for name, reason in result.skipped], 'successful': result.wasSuccessful(), 'environment': {'python': platform.python_version(), 'pdftotext': bool(shutil.which('pdftotext')), 'modules': {name: importlib.util.find_spec(name) is not None for name in ['pypdf', 'pdfminer', 'docling', 'ebooklib', 'bs4']}}, 'scope': 'Synthetic parser/runtime and scanner tests; not independent model routing or behavioral quality.'}, indent=2) + '\n')
     raise SystemExit(0 if result.wasSuccessful() else 1)

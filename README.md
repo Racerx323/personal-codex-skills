@@ -47,7 +47,8 @@ migration. Its three templates separate the plan, work ledger, and observed
 result. See [deployment and qualification](docs/change-control.md).
 
 Use `$book-to-skill` for document analysis, conversion, or reviewed fold-in.
-It stages private candidates and reuses Headroom MarkItDown for PDF/Office input.
+It stages private candidates, selects PDF readers by book type or an explicit
+MarkItDown choice, and reuses required Headroom MarkItDown for Office input.
 See [maintenance and overlap](docs/book-to-skill.md).
 
 ## License

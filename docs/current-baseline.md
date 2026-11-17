@@ -128,6 +128,22 @@ guidance received author review; independent model comparisons, automatic routin
 IDE/native Windows discovery, and actual Calibre conversion remain unqualified.
 These observations do not revise the older inventories above.
 
+### Book-to-Skill PDF/EPUB follow-up
+
+The user subsequently restored PDF book-type selection and requested MarkItDown
+as an additional PDF option. Automatic extraction now asks technical/text-heavy
+unless supplied: Docling first for technical PDFs, or pdftotext → pypdf →
+pdfminer.six for prose. Office still requires MarkItDown. EPUB prefers EbookLib
+with BeautifulSoup, then stdlib. Scanned-PDF preflight samples up to five pages
+when a text probe is available, stops on empty samples, and offers separately run
+`ocrmypdf input.pdf output.pdf` without executing OCR.
+
+The latest [qualification](../evals/book-to-skill/qualification.md) separates real
+pypdf, PDFMiner, EbookLib/BeautifulSoup, and MarkItDown checks from mocked
+Poppler/Docling dispatch. Temporary test dependencies do not provision the normal
+skill interpreter. [Installation](../evals/book-to-skill/installation.json)
+records the replacement bundle, backup/rollback rehearsal, and current hashes.
+
 ## Version-qualified runtime checks
 
 | Component | Current version | Evidence |

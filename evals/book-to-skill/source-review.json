@@ -21,7 +21,7 @@
     },
     {
       "path": "book_to_skill/cli.py",
-      "sha256": "fa59a1c9f7dfd066cc42d764ac4950a76b03c59a7b6ae713200b4f797681e116",
+      "sha256": "2f1fce9b3e32208b502d61daa6d49e95fc4cf1ecdd5dd311349850c80a9f3615",
       "upstream_identical": false,
       "imports": [
         "from book_to_skill.utils import main"
@@ -45,7 +45,7 @@
     },
     {
       "path": "book_to_skill/dependencies.py",
-      "sha256": "c60555f6641ed82f7055830c5f642914f2050a274840e004b9926962f50bdd4a",
+      "sha256": "a132255b754586229890b59f48a9db73ada3c0e732116d452002261c9166c6c6",
       "upstream_identical": false,
       "imports": [
         "from __future__ import annotations",
@@ -79,7 +79,7 @@
     },
     {
       "path": "book_to_skill/markitdown.py",
-      "sha256": "82bfb52deeb9da6f26c353d1a42688932988eaac314cca479cea9c96faea328b",
+      "sha256": "9d53ed87d88bf2304c1985bfd3843d3e1ef0dd6ab7e43699617a2c28c42080fb",
       "upstream_identical": false,
       "imports": [
         "from pathlib import Path",
@@ -191,8 +191,8 @@
     },
     {
       "path": "book_to_skill/parsers/pdf.py",
-      "sha256": "f5da4daf044e1c985a4adbc8241b35c38e0f2ef172531bb79591960434b606d7",
-      "upstream_identical": true,
+      "sha256": "7d0c4a0130891b9d937c8bab9e514b4c83e89f108cad5965f3bd81e10c6060ee",
+      "upstream_identical": false,
       "imports": [
         "from __future__ import annotations",
         "import os",
@@ -280,7 +280,7 @@
     },
     {
       "path": "book_to_skill/utils.py",
-      "sha256": "fa059a006377a2d15fe07759f0ab7fc8108a10790fbb18336707931d543cfa66",
+      "sha256": "d88bc4b84187ad43dbbb3d684f125e3b5b6d18ef8ce9c63c4df3ceb6e9ca7805",
       "upstream_identical": false,
       "imports": [
         "from __future__ import annotations",
@@ -414,18 +414,37 @@
     }
   ],
   "reviewed_boundaries": {
-    "external_processes": "MarkItDown and existing Calibre are dispatched with argument lists and timeouts. Unselected upstream PDF parsers retain their original implementation but are not dispatched for PDF/Office input. No shell=True or os.system calls.",
+    "external_processes": "PDF auto mode uses existing pdftotext, pypdf, pdfminer.six, or Docling by book type; explicit MarkItDown and required Office reading use the managed shim. External commands use argument lists and bounded timeouts. OCRmyPDF is guidance only, never executed.",
     "dependencies": "Installation implementation disabled, normalize-install-mode always no, and dispatch passes no regardless of caller flag. Existing optional modules may be imported.",
     "filesystem": "Random private workdir, empty owner-owned directory requirement, umask 077, per-source hashes before/after extraction, no activation/publication code. Calibre temporary conversion uses a task-owned TemporaryDirectory.",
     "epub": "ZIP members read in memory; no extractall. Unreadable referenced members now reject the source. Heading/spine checks remain heuristics. Source hashes are compared before and after extraction.",
     "scanner": "Pinned bounded generated-skill scanner with UTF-8/size/symlink checks; does not cover all arbitrary supporting files.",
-    "reader": "Existing managed MarkItDown shim reviewed and exercised; native libraries and third-party tool internals were not exhaustively audited."
+    "reader": "PDF-only exception explicitly requested by user; first-five-page probes try pdftotext, pypdf, pdfminer.six and distinguish unavailable from empty. Office retains required MarkItDown. CLI asks or requires PDF type, unless MarkItDown is explicitly selected."
   },
   "limitations": [
-    "No exhaustive security audit of dependencies or native readers.",
+    "No exhaustive security audit of native readers or optional dependencies.",
     "No independent model baseline/candidate or automatic routing evaluation.",
-    "MOBI/AZW unavailable without Calibre.",
-    "PPT/PPTX/XLS/XLSX/DOC dispatch verified with mocks; actual files not converted."
+    "Poppler and Docling not installed; selection/fallback are mocked, actual layout quality/timing unqualified.",
+    "Default interpreter has no optional PDF/EPUB packages; isolated test environments do not provision production dependencies.",
+    "First-page scan inspection is unavailable when no probe works; blank front matter can also yield empty samples.",
+    "No OCRmyPDF execution, Calibre conversion, native Windows or IDE qualification."
   ],
-  "publication_formatting": "Normalized trailing whitespace and EOF blank lines in three upstream Python files; no semantic changes."
+  "publication_formatting": "Normalized trailing whitespace and EOF blank lines in three upstream Python files; no semantic changes.",
+  "documentation_sources": [
+    {
+      "library_id": "/docling-project/docling",
+      "concept": "PdfPipelineOptions do_ocr=False, do_table_structure=True, Markdown export",
+      "source": "https://github.com/docling-project/docling/blob/main/docs/usage/advanced_options.md"
+    },
+    {
+      "library_id": "/py-pdf/pypdf",
+      "concept": "Bounded reader.pages and extract_text; no OCR",
+      "source": "https://github.com/py-pdf/pypdf/blob/main/docs/user/extract-text.md"
+    },
+    {
+      "library_id": "/aerkalov/ebooklib",
+      "concept": "read_epub, ITEM_DOCUMENT, item content and spine",
+      "source": "https://github.com/aerkalov/ebooklib/blob/master/docs/tutorial.rst"
+    }
+  ]
 }

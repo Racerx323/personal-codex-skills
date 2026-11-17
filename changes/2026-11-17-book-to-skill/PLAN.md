@@ -28,6 +28,31 @@ reported rather than installed. Reuse existing manifests and documentation.
 
 ## Acceptance criteria
 
+### PDF/EPUB follow-up
+
+The user subsequently requested PDF selection by book type: text-heavy uses
+pdftotext, then pypdf, then pdfminer.six; technical uses Docling first. The user
+also requested an early scanned-PDF stop with an optional separately run
+`ocrmypdf input.pdf output.pdf` step, and EPUB preference for EbookLib plus
+BeautifulSoup before the standard-library fallback. A further annotation keeps
+MarkItDown available as an explicit PDF choice. This task-specific instruction
+supersedes the workspace MarkItDown-only rule for this skill's PDF extraction;
+Office documents retain the required reader. No automatic package installation,
+OCR execution, or publication of this new revision is authorized.
+
+The skill asks technical versus text-heavy before automatic PDF extraction unless
+the user already supplied that choice. The noninteractive helper must require
+that choice rather than silently assume text; an explicit MarkItDown choice is
+sufficient without a redundant book-type question. Validate fallback order,
+MarkItDown selection, missing-tool hints, early scan detection, Office reader
+preservation, and EPUB preference/fallback before updating the installed bundle.
+
+Publication extension: after the update was installed and verified, the user
+requested “is the updated skill installed? if so, commit and push.” This
+authorizes publication of the PDF/EPUB revision and corresponding toolstack
+documentation to the same verified origin repositories. Private evidence and
+temporary test environments remain excluded.
+
 | ID | Required outcome | Verification |
 | --- | --- | --- |
 | AC-001 | Self-contained, attributed adaptation with scoped routing and four conversion modes | Source review, metadata and link checks |

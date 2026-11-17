@@ -1,0 +1,19 @@
+{
+  "tests_run": 29,
+  "failures": [],
+  "errors": [],
+  "skipped": [],
+  "successful": true,
+  "environment": {
+    "python": "3.12.3",
+    "pdftotext": false,
+    "modules": {
+      "pypdf": true,
+      "pdfminer": false,
+      "docling": false,
+      "ebooklib": true,
+      "bs4": true
+    }
+  },
+  "scope": "Synthetic parser/runtime and scanner tests; not independent model routing or behavioral quality."
+}

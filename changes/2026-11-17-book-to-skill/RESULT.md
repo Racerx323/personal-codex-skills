@@ -41,3 +41,29 @@ All W-001 through W-006 closure conditions are satisfied within that scope.
 Native Windows/IDE discovery, automatic selection, independent conversion quality,
 actual PowerPoint/Excel/legacy Office conversion, and Calibre formats remain
 unqualified. These are documented limits rather than claims of broader acceptance.
+
+## PDF/EPUB follow-up outcome
+
+Accepted within the requested local update. The skill now asks technical versus
+text-heavy for automatic PDF extraction, offers explicit MarkItDown, restores
+the Docling/text parser chains, samples up to five PDF pages when inspection is
+available, stops on empty samples with separately run OCR guidance, and prefers
+EbookLib plus BeautifulSoup before the stdlib EPUB fallback. Office keeps its
+required MarkItDown path. Missing tools produce actionable hints without package
+installation. Unknown scan status is reported rather than asserted as a scan.
+
+The current 29-test suite passes completely in two reader-enabled environments;
+the normal interpreter passes 28 and explicitly skips one actual scan test.
+Actual pypdf, PDFMiner, EbookLib/BeautifulSoup, and MarkItDown paths were exercised.
+Poppler/Docling dispatch is mocked; their output quality and speed are unqualified.
+No OCR or production dependency installation ran. Conversion/routing guidance
+received author review across 11 cases; independent model evaluation remains
+outside the evidence.
+
+All 26 deployed hashes match the revised source; backup and baseline → candidate
+→ baseline rollback rehearsal passed; 104 unrelated files are unchanged. Fresh
+CLI discovery reports one enabled entry without errors in both contexts. Current
+manifests, qualification, and toolstack documentation reflect the revision.
+W-008 through W-011 are resolved. The user subsequently authorized committing
+and pushing this installed revision and its toolstack documentation. Git history
+and verified remote main refs supply the publication identities.

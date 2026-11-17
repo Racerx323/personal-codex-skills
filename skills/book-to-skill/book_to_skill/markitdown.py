@@ -1,4 +1,4 @@
-"""Use the workstation's required document reader without parser fallbacks."""
+"""Required Office reader and explicitly selectable PDF reader."""
 
 from pathlib import Path
 import os
@@ -7,7 +7,7 @@ import subprocess
 from book_to_skill.exceptions import ExtractionError
 
 MARKITDOWN = Path.home() / '.headroom/bin/headroom-markitdown'
-MARKITDOWN_EXTENSIONS = {'.pdf', '.doc', '.docx', '.ppt', '.pptx', '.xls', '.xlsx'}
+MARKITDOWN_EXTENSIONS = {'.doc', '.docx', '.ppt', '.pptx', '.xls', '.xlsx'}
 
 
 def extract_with_markitdown(path: Path) -> str:

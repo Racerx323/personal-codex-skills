@@ -1,58 +1,116 @@
 {
   "observation_date": "2026-11-17",
-  "status": "installed and fresh Ubuntu/WSL CLI discovery verified",
+  "status": "PDF/EPUB reader revision installed; fresh CLI discovery verified",
   "upstream_commit": "e7bb659d3261491c8b28793dcb9102fa64a46c22",
-  "source_base_commit": "8224c15f65729b7a42f8787bdb06c96396449d6d",
-  "source_state": "Reviewed uncommitted working-tree adaptation; exact file hashes bind deployed contents.",
+  "source_base_commit": "e8484a6529d45c4f189a99273acaf07983c86681",
+  "source_state": "Reviewed working-tree PDF/EPUB revision; not committed by this follow-up.",
   "source_directory": "skills/book-to-skill",
   "installed_directory": "$HOME/.agents/skills/book-to-skill",
   "files": {
+    "ATTRIBUTION.md": "2b755a5e39a6ef0df0b7fff76305e3e12db0e547a100651edf1135b89df35cab",
     "LICENSE.txt": "be9b04bccfb4bdab63de13663307c229c0aa5ca69b692e9c351ff7053da9faca",
-    "SKILL.md": "a5d3ae9a7c099e7f6e9720c9b936b7fd150a9d3a18986607241e4ad9a954b638",
-    "ATTRIBUTION.md": "be3b128438070bd99ba556cd7406ccf76b4139cd82720f0dea6a31c0e60a3a01",
-    "tools/scan_generated_skill.py": "2566b9dfb1ff3b473f4daebea9a0dffc36f22bd8888b7e267c256ad5f1b87be3",
-    "tools/validate_skill.py": "2fa59311a309e1d82bfd3539c2738a1b8830be3fc04d02e14453b315fc2e7255",
-    "references/generation.md": "6b3267bbf94300bac9425d96d68f752540290e0a75a8586395c9800617778bc4",
-    "references/extraction.md": "6eac5c3fa14fdcedbe414feb179ea965f400e7404496e5318d4ac6fb9f314f6f",
-    "references/validation.md": "5caadd9ca75a8aea459c469dcd857d5f773953b62957d1f707fec10506365496",
-    "scripts/extract.py": "f0641dc486c0d8323ebdde449dc80b49d1cd94a4aa2320058a2a13a2b48582ac",
-    "book_to_skill/dependencies.py": "c60555f6641ed82f7055830c5f642914f2050a274840e004b9926962f50bdd4a",
-    "book_to_skill/markitdown.py": "82bfb52deeb9da6f26c353d1a42688932988eaac314cca479cea9c96faea328b",
-    "book_to_skill/cli.py": "fa59a1c9f7dfd066cc42d764ac4950a76b03c59a7b6ae713200b4f797681e116",
-    "book_to_skill/utils.py": "fa059a006377a2d15fe07759f0ab7fc8108a10790fbb18336707931d543cfa66",
-    "book_to_skill/sanitize.py": "c4cb40968458d77c8ce83e09e2f2b6243d084e62778d7e946a154b98ea71e1b1",
-    "book_to_skill/config.py": "e27f2d18168caa3d692147630a2da4c7f117310375e492e658865973b592c494",
+    "SKILL.md": "ac4c7204a08d54c10adbf264f9d306db9d09aed0edd421023df375462b53a201",
     "book_to_skill/__init__.py": "ada567aeb396ac2b11db2fd28cd46e5c8cff120c4ab67fedcdf6da228ec4dfc3",
     "book_to_skill/__main__.py": "2207592e7bad6433302d258a4cfc9384a406373f59e49392a56d8389d08803ea",
+    "book_to_skill/cli.py": "2f1fce9b3e32208b502d61daa6d49e95fc4cf1ecdd5dd311349850c80a9f3615",
+    "book_to_skill/config.py": "e27f2d18168caa3d692147630a2da4c7f117310375e492e658865973b592c494",
+    "book_to_skill/dependencies.py": "a132255b754586229890b59f48a9db73ada3c0e732116d452002261c9166c6c6",
     "book_to_skill/exceptions.py": "bf9417993e577cea5130bc34f4241cafccd1dda1f2f1ac22a9e8a198cc9dedc8",
+    "book_to_skill/markitdown.py": "9d53ed87d88bf2304c1985bfd3843d3e1ef0dd6ab7e43699617a2c28c42080fb",
+    "book_to_skill/parsers/__init__.py": "a8f740712820f8729cd3b6adca799d17a23e0b80205a29e511791aafc97723f0",
+    "book_to_skill/parsers/calibre.py": "ed2589e86408cb5e82f795a20ce3cf8e32a9f8307fd3e838ba3a7c466f200d42",
+    "book_to_skill/parsers/docx.py": "28b41c698238714f38c94d5cdd3a198035247dd805294bde269dd335561cf0b7",
+    "book_to_skill/parsers/epub.py": "27cddd72b2dff9277009d1e6e6e0a73ee5cc891af1e6075d7003af17edefdeda",
+    "book_to_skill/parsers/html.py": "dec7b3b84dc514469c050fa71bafcc8109956d2f296198e05d1bb20fce1bc2e6",
+    "book_to_skill/parsers/pdf.py": "7d0c4a0130891b9d937c8bab9e514b4c83e89f108cad5965f3bd81e10c6060ee",
     "book_to_skill/parsers/rtf.py": "4c7651489f94123022af987cc1dd13a533278f0110909fce695fc79c146bf80a",
     "book_to_skill/parsers/text.py": "5312d325b3f21c5977c1d7a276a2fda469d4ae81241636ede6e351c7eaacca80",
-    "book_to_skill/parsers/epub.py": "27cddd72b2dff9277009d1e6e6e0a73ee5cc891af1e6075d7003af17edefdeda",
-    "book_to_skill/parsers/docx.py": "28b41c698238714f38c94d5cdd3a198035247dd805294bde269dd335561cf0b7",
-    "book_to_skill/parsers/__init__.py": "a8f740712820f8729cd3b6adca799d17a23e0b80205a29e511791aafc97723f0",
-    "book_to_skill/parsers/html.py": "dec7b3b84dc514469c050fa71bafcc8109956d2f296198e05d1bb20fce1bc2e6",
-    "book_to_skill/parsers/calibre.py": "ed2589e86408cb5e82f795a20ce3cf8e32a9f8307fd3e838ba3a7c466f200d42",
-    "book_to_skill/parsers/pdf.py": "f5da4daf044e1c985a4adbc8241b35c38e0f2ef172531bb79591960434b606d7"
+    "book_to_skill/sanitize.py": "c4cb40968458d77c8ce83e09e2f2b6243d084e62778d7e946a154b98ea71e1b1",
+    "book_to_skill/utils.py": "d88bc4b84187ad43dbbb3d684f125e3b5b6d18ef8ce9c63c4df3ceb6e9ca7805",
+    "references/extraction.md": "69c53e176ff3834a46327c70db881f55718a35b5420dc1d5391eab5755908605",
+    "references/generation.md": "6b3267bbf94300bac9425d96d68f752540290e0a75a8586395c9800617778bc4",
+    "references/validation.md": "5caadd9ca75a8aea459c469dcd857d5f773953b62957d1f707fec10506365496",
+    "scripts/extract.py": "f0641dc486c0d8323ebdde449dc80b49d1cd94a4aa2320058a2a13a2b48582ac",
+    "tools/scan_generated_skill.py": "2566b9dfb1ff3b473f4daebea9a0dffc36f22bd8888b7e267c256ad5f1b87be3",
+    "tools/validate_skill.py": "2fa59311a309e1d82bfd3539c2738a1b8830be3fc04d02e14453b315fc2e7255"
   },
   "source_matches_installed": true,
-  "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261117-book-to-skill-2iur_zef",
-  "baseline": "No existing destination and no Book-to-Skill entry in fresh CLI discovery.",
-  "rollback_rehearsal": "Passed candidate hash comparison and return to absent baseline outside discovery.",
+  "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261117-book-to-skill-readers-gsc3l2sw",
+  "baseline": "Previously published installation verified against its complete manifest before replacement.",
+  "changed_files": [
+    "ATTRIBUTION.md",
+    "SKILL.md",
+    "book_to_skill/cli.py",
+    "book_to_skill/dependencies.py",
+    "book_to_skill/markitdown.py",
+    "book_to_skill/parsers/pdf.py",
+    "book_to_skill/utils.py",
+    "references/extraction.md"
+  ],
+  "rollback_rehearsal": "Passed baseline to candidate to baseline with complete hashes outside discovery.",
   "protected_existing_files_unchanged": 104,
   "checks": {
-    "runtime": "13 synthetic tests passed",
-    "metadata": "passed",
-    "relative_link_targets": "99 checked; none missing",
-    "personal_repo_pre_commit_all_files": "passed",
-    "personal_repo_pre_commit_changed_files": "passed",
+    "relative_links": 84,
+    "secret_scan": "passed",
+    "source_metadata": "passed",
+    "pre_commit_all_files": "passed",
+    "pre_commit_untracked_files": "passed",
     "toolstack_pre_commit": "passed",
-    "introduced_content_secret_scan": "passed; no leaks found",
-    "vexp_verify_done": "Unavailable: parent workspace is not a Git repository. Direct repository checks used.",
     "installed_metadata": "passed",
-    "installed_dependency_check": "passed; optional EPUB/HTML/RTF packages and Calibre absent; standard-library fallbacks available except Calibre formats",
-    "final_document_checks": "passed for all tracked and new personal-skills files and the scoped toolstack document",
-    "prior_discovery_entries_preserved": true,
-    "prior_skill_manifest_entries_preserved": true
+    "installed_help": "passed; mode and PDF reader choices present"
+  },
+  "runtime": {
+    "runtime.json": {
+      "tests": 29,
+      "passed": 28,
+      "skipped": 1,
+      "successful": true,
+      "environment": {
+        "python": "3.12.3",
+        "pdftotext": false,
+        "modules": {
+          "pypdf": false,
+          "pdfminer": false,
+          "docling": false,
+          "ebooklib": false,
+          "bs4": false
+        }
+      }
+    },
+    "runtime-preferred-readers.json": {
+      "tests": 29,
+      "passed": 29,
+      "skipped": 0,
+      "successful": true,
+      "environment": {
+        "python": "3.12.3",
+        "pdftotext": false,
+        "modules": {
+          "pypdf": true,
+          "pdfminer": false,
+          "docling": false,
+          "ebooklib": true,
+          "bs4": true
+        }
+      }
+    },
+    "runtime-pdfminer.json": {
+      "tests": 29,
+      "passed": 29,
+      "skipped": 0,
+      "successful": true,
+      "environment": {
+        "python": "3.12.12",
+        "pdftotext": false,
+        "modules": {
+          "pypdf": false,
+          "pdfminer": true,
+          "docling": false,
+          "ebooklib": false,
+          "bs4": true
+        }
+      }
+    }
   },
   "discovery": {
     "client": "Ubuntu/WSL fresh Codex app-server",
@@ -73,18 +131,10 @@
     "model_requests": 0
   },
   "limitations": [
-    "No independent model baseline/candidate evaluation or automatic routing qualification.",
-    "No native Windows or IDE discovery.",
-    "Actual PowerPoint/Excel/legacy Office and Calibre conversions not qualified."
-  ],
-  "publication_formatting": {
-    "changed_files": [
-      "book_to_skill/parsers/epub.py",
-      "book_to_skill/utils.py",
-      "tools/validate_skill.py"
-    ],
-    "change": "Trailing whitespace and EOF blank lines only; token-equivalent to the initial installation.",
-    "prior_manifest": "installation-before-publication-formatting.json in the private backup directory",
-    "runtime_retest": "13 passed"
-  }
+    "Normal interpreter has no optional PDF/EPUB packages; reports installation commands or uses explicit MarkItDown.",
+    "Actual pypdf and EbookLib/BeautifulSoup were tested only in a disposable environment; PDFMiner was tested read-only in the existing managed environment.",
+    "Poppler and Docling are mocked at selection/fallback boundaries; no actual conversion-quality or timing qualification.",
+    "No OCR execution or automatic dependency installation.",
+    "No independent model routing or native Windows/IDE qualification."
+  ]
 }

@@ -34,8 +34,11 @@ $book-to-skill fold /absolute/path/new-notes.md into /absolute/path/existing-ski
 ```
 
 The helper is an extractor; the agent performs analysis and generation. No
-standalone pip CLI is installed. PDF/Office input uses the existing Headroom
-MarkItDown shim. EPUB, HTML, RTF, and text retain upstream extraction support;
+standalone pip CLI is installed. Automatic PDF extraction asks technical versus
+text-heavy: technical uses Docling first; text-heavy uses pdftotext, pypdf, then
+pdfminer.six. MarkItDown is also an explicit PDF option. Office input retains the
+existing required Headroom MarkItDown shim. EPUB prefers EbookLib plus
+BeautifulSoup, then the standard-library fallback. HTML, RTF, and text retain upstream extraction support;
 missing optional packages use available fallbacks. MOBI/AZW requires separately
 installed Calibre. See [extraction guidance](../skills/book-to-skill/references/extraction.md).
 
@@ -48,15 +51,17 @@ Keep private book derivatives out of this repository.
 
 The scoped entrypoint moves mode-specific guidance into references and removes
 other-client setup and publishing prompts. Executable changes disable dependency
-installation and PDF sidecars, enforce MarkItDown, avoid eager package imports,
+installation and PDF sidecars, enforce MarkItDown for Office, avoid eager package imports,
 use private random work directories, refuse stale work directories, reject
 source changes during extraction, fail partial batches, and reject unreadable
 EPUB chapter members. The optional PDF Inspector integration is omitted.
 
 The package retains upstream parsing and heading heuristics to avoid maintaining
-a second extractor. Legacy raw PDF/DOCX implementations remain as upstream support
-code, but the installed extraction dispatch routes those extensions to MarkItDown;
-the adapter does not invoke their parsers. The generated-skill scanner is advisory
+a second extractor. The user-requested PDF follow-up restores the technical/text
+parser chains, offers explicit MarkItDown, and probes the first five pages when
+available before full extraction. Empty sampled pages stop with the separate
+`ocrmypdf input.pdf output.pdf` option; unknown inspection is reported honestly.
+Office dispatch still uses MarkItDown. The generated-skill scanner is advisory
 and has bounded coverage, documented in
 [validation guidance](../skills/book-to-skill/references/validation.md).
 

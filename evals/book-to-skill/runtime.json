@@ -1,7 +1,24 @@
 {
-  "tests_run": 13,
+  "tests_run": 29,
   "failures": [],
   "errors": [],
+  "skipped": [
+    {
+      "test": "__main__.RuntimeChecks.test_actual_image_only_pdf_stops_without_a_skill",
+      "reason": "No first-page PDF reader in this interpreter; covered in reader-enabled environments."
+    }
+  ],
   "successful": true,
+  "environment": {
+    "python": "3.12.3",
+    "pdftotext": false,
+    "modules": {
+      "pypdf": false,
+      "pdfminer": false,
+      "docling": false,
+      "ebooklib": false,
+      "bs4": false
+    }
+  },
   "scope": "Synthetic parser/runtime and scanner tests; not independent model routing or behavioral quality."
 }

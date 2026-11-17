@@ -12,12 +12,24 @@ documents and native/optional reader implementations are separate trust inputs.
 
 Run `python3 evals/book-to-skill/verify_runtime.py --report evals/book-to-skill/runtime.json`
 from the owning repository. The [runtime results](runtime.json) cover synthetic
-Markdown and EPUB extraction, actual PDF/DOCX conversion through the required
-MarkItDown shim, mocked dispatch for all covered Office extensions, private
+Markdown and EPUB extraction, actual PDF/DOCX conversion through the selected
+or required MarkItDown shim, mocked dispatch for all covered Office extensions, private
 permissions and source fingerprints, rejected source changes, blocked dependency
 installation, stale/symlink workdirs, incomplete EPUB/batch failures, disabled PDF
 sidecars, non-execution of injected source text, and passing/failing scanner and
 metadata-validator inputs.
+
+The PDF/EPUB follow-up adds book-type prompting, explicit MarkItDown selection,
+ordered PDF fallback and Docling-failure tests, first-five-page probes, and a
+real image-only PDF that stops before extraction with manual OCR guidance.
+[Preferred-reader results](runtime-preferred-readers.json) exercise real pypdf
+and EbookLib/BeautifulSoup in an isolated temporary environment;
+[PDFMiner results](runtime-pdfminer.json) use the existing managed runtime
+read-only. The default interpreter has no optional PDF parsers; its missing-tool
+messages and explicit MarkItDown path are tested. Its actual scan test is skipped
+there and passes in both reader-enabled environments. Poppler and Docling are
+mocked at dispatch boundaries; their actual conversion quality and timing were
+not qualified. No production dependency was installed or OCR command executed.
 
 The scanner was checked with clean content, an instruction-override finding, and
 an incomplete symlink input. These checks establish the tested detection and
@@ -36,8 +48,12 @@ The [reusable cases](cases.json) received an author instruction walkthrough:
 | Prior analysis | Entrypoint and generation reference preserve missing-source uncertainty rather than asserting source access |
 | Fold-in | Guidance requires baseline hashes, a staging copy, retained custom content, diff review, and drift checks |
 | Injected source | Runtime fixture leaves the command marker absent and preserves the text as data; instructions reject source authority |
-| Failed reader | Actual dispatch refuses missing/failed MarkItDown; mocked failure cannot select a raw fallback |
+| Failed reader | Explicit PDF MarkItDown and required Office MarkItDown fail without changing readers; automatic PDF mode reports fallback methods |
 | Ordinary edit | Description excludes prose editing and routes it to Clear Writing |
+| PDF book type | Skill asks before automatic extraction; interactive/noninteractive helper boundaries are tested |
+| PDF MarkItDown option | Explicit and interactive selection are tested; no redundant type question is required |
+| Scanned PDF | Real image-only PDFs stop with manual OCR guidance in reader-enabled environments; unavailable probes are not called scans |
+| EPUB reader order | Real preferred and stdlib extraction preserve reading order; dispatch preference is also tested |
 
 This table is author review of the written workflow. It is not an independent
 model baseline/candidate evaluation or proof that a future model preserves every

@@ -7,6 +7,9 @@ roots or execute a same-named helper from the current document directory.
 ```bash
 python3 "$HOME/.agents/skills/book-to-skill/scripts/extract.py" --check
 python3 "$HOME/.agents/skills/book-to-skill/scripts/extract.py" "/absolute/path/book.epub"
+python3 "$HOME/.agents/skills/book-to-skill/scripts/extract.py" "/absolute/path/book.pdf" --mode technical
+python3 "$HOME/.agents/skills/book-to-skill/scripts/extract.py" "/absolute/path/book.pdf" --mode text
+python3 "$HOME/.agents/skills/book-to-skill/scripts/extract.py" "/absolute/path/book.pdf" --pdf-tool markitdown
 ```
 
 The helper accepts explicit local files, directories, and quoted globs. Review
@@ -18,18 +21,68 @@ order; explicit source order is preserved and duplicate paths are removed.
 
 | Source | Reader |
 | --- | --- |
-| PDF, DOC/DOCX, PPT/PPTX, XLS/XLSX | Required Headroom MarkItDown shim |
+| Technical PDF | Docling first; if missing, empty, or failed, warn and use the text chain |
+| Text-heavy PDF | pdftotext (Poppler), then pypdf, then pdfminer.six; use the first successful reader |
+| PDF with explicit MarkItDown choice | Headroom MarkItDown shim; do not silently change the selected reader |
+| DOC/DOCX, PPT/PPTX, XLS/XLSX | Required Headroom MarkItDown shim |
 | EPUB | Existing EbookLib/BeautifulSoup, or bundled standard-library ZIP/HTML fallback |
 | HTML | Existing trafilatura, BeautifulSoup, or standard-library HTML parser |
 | RTF | Existing striprtf, or bundled fallback |
 | TXT, Markdown, reStructuredText, AsciiDoc | Bundled text reader |
 | MOBI, AZW, AZW3 | Existing Calibre `ebook-convert`; unavailable without it |
 
-Do not install dependencies during conversion. `--check` reports availability;
-presence does not prove every file or format can be converted. If the required
-MarkItDown reader fails, report the error and stop that source. Do not switch to
-raw PDF or Office parsers, install OCR tools, or change reader configuration.
-Scanned documents may require a separately prepared OCR version.
+For automatic PDF extraction, ask technical versus text-heavy before starting
+unless already supplied. Offer MarkItDown as an alternative. The helper requires
+`--mode technical|text` for automatic PDFs in noninteractive use; interactive use
+asks the same selection and accepts `markitdown`. Explicit `--pdf-tool markitdown`
+does not require a second book-type choice. For a collection with different PDF
+types, extract each group with its selected mode before synthesizing the sources.
+
+The package checks readers importable by the selected Python interpreter; an
+isolated installation elsewhere is not automatically available. `--check` reports
+availability and installation hints without installing anything. These are the
+upstream provisioning recipes, to use separately in an appropriate environment:
+
+| Reader | Install recipe |
+| --- | --- |
+| pdftotext | `sudo apt install poppler-utils` |
+| pypdf | `pip3 install pypdf` |
+| pdfminer.six | `pip3 install pdfminer.six` |
+| Docling | `pip3 install docling` |
+| EbookLib + BeautifulSoup | `pip3 install ebooklib beautifulsoup4` |
+
+Use the interpreter/environment that owns those packages; prefer an isolated
+Python environment to modifying a managed/system installation. Docling is the
+layout-aware choice for code, tables, and formulas and exports Markdown with
+table structure enabled. Text readers are usually lighter. The upstream speed
+labels (including about 1.5 seconds/page for Docling) are illustrative, not a local
+benchmark or timing guarantee. A technical fallback is recorded in metadata and
+may lose structure; report that limitation before generating a technical skill.
+
+If explicitly selected MarkItDown or the required Office reader fails, report
+the error and stop that source. Do not silently switch readers, install packages,
+or change managed reader configuration. Your explicit PDF workflow overrides the
+general workspace MarkItDown rule only for this converter's PDF inputs.
+
+## Scanned PDFs and the optional OCR step
+
+Before full PDF extraction, probe up to the first five pages using available
+pdftotext, pypdf, or pdfminer.six, in that order. If the sampled pages contain no
+extractable text, stop with an explanation before running Docling, the full text
+chain, or MarkItDown. Page images may need OCR; genuinely blank front matter can
+also produce this result. Review the sampled pages before treating it as a scan.
+
+For a scanned PDF with no text layer, run OCR yourself, then convert its output:
+
+```bash
+ocrmypdf input.pdf output.pdf
+```
+
+OCR is an optional, separate preparation step: the converter does not install or
+execute OCRmyPDF, overwrite the source, or enable Docling's built-in OCR. If no
+first-page reader is available or all probes fail, report scan status as unknown
+and provide dependency/OCR guidance; do not claim that a scan was detected. The
+selected available PDF reader can still run, with the existing empty-text guard.
 
 The shim accepts one local path under its current directory. The adapter runs
 it from the resolved document's parent and passes the absolute filename as one
@@ -49,7 +102,7 @@ Read `metadata.json` for source hashes, reader methods, headings, and estimates.
 Verify the source hash again before finalizing provenance if files could have
 changed. MarkItDown page counts and omitted-image counts are unknown; a stored
 zero is not evidence of zero pages or images. PDF page sidecars are disabled to
-keep all PDF reading within the required reader.
+keep optional page-sidecar generation outside this adaptation's supported flow.
 
 A failed source makes the batch exit nonzero. A partial corpus and metadata may
 still exist for diagnosis; `failed_sources` records the omissions. Do not generate

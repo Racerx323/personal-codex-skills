@@ -22,6 +22,7 @@ DEPENDENCY_GROUPS = [
     },
     {
         "label": "PDF (text-heavy)",
+        "required": True,
         "modules": ["pypdf", "pdfminer"],
         "any_of_modules": True,
         "any_tool_suffices": True,
@@ -248,7 +249,7 @@ def run_dependency_check() -> int:
     """
     print("book-to-skill — dependency check\n")
     from book_to_skill.markitdown import MARKITDOWN
-    print(f"  PDF/Office: required Headroom MarkItDown: {MARKITDOWN}")
+    print(f"  Office required / PDF optional: Headroom MarkItDown: {MARKITDOWN}")
     print(f"  Reader executable: {MARKITDOWN.is_file() and os_access(MARKITDOWN, X_OK)}")
     print("  Reader presence is not proof of per-format conversion support.\n")
 
@@ -256,7 +257,7 @@ def run_dependency_check() -> int:
     missing_system: list[tuple[str, str]] = []  # (name, install hint)
 
     for group in DEPENDENCY_GROUPS:
-        if group["label"].startswith(("PDF", "DOCX")):
+        if group["label"] in {"PDF (smart inspection / native Markdown)", "DOCX"}:
             continue
         print(f"  {group['label']}")
 
@@ -319,6 +320,8 @@ def run_dependency_check() -> int:
         print(f"  # {pretty}: {hint}")
     print(
         "\nNote: missing Python packages are optional — most formats fall back to a "
-        "stdlib parser. Calibre is the only hard requirement, and only for MOBI/AZW files."
+        "stdlib parser. Auto PDF mode needs a listed PDF extractor; Office needs MarkItDown; "
+        "Calibre is required only for MOBI/AZW. Scanned PDFs need OCR first: "
+        "ocrmypdf input.pdf output.pdf (run separately, never automatically)."
     )
     return 0

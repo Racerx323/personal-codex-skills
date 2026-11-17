@@ -98,23 +98,37 @@ def extract_with_pdftotext(pdf_path: str) -> str | None:
     return None
 
 
-def looks_image_only(pdf_path: str, pages: int = 5) -> bool:
-    """True when the first `pages` pages yield no extractable text — the signature
-    of a scanned/image-only PDF. Cheap pre-flight so a scan fails in a second
-    instead of after the whole extraction chain has run. Best-effort: without
-    pdftotext it reports False and the normal chain (plus the final empty-text
-    guard) still applies."""
-    if not shutil.which("pdftotext"):
-        return False
+def looks_image_only(pdf_path: str, pages: int = 5) -> bool | None:
+    """Probe only the first pages; None means inspection was unavailable.
+
+    Empty sampled pages suggest a scan, but blank front matter can also match.
+    A failed/unavailable probe must never be reported as a detected scan.
+    """
+    if shutil.which("pdftotext"):
+        try:
+            result = subprocess.run(
+                ["pdftotext", "-f", "1", "-l", str(pages), "-enc", "UTF-8", os.path.abspath(pdf_path), "-"],
+                capture_output=True, text=True, timeout=30,
+                encoding="utf-8", errors="replace",
+            )
+            if result.returncode == 0:
+                return not result.stdout.strip()
+        except (OSError, subprocess.TimeoutExpired):
+            pass
     try:
-        result = subprocess.run(
-            ["pdftotext", "-f", "1", "-l", str(pages), "-enc", "UTF-8", os.path.abspath(pdf_path), "-"],
-            capture_output=True, text=True, timeout=30,
-            encoding="utf-8", errors="replace",
-        )
-        return result.returncode == 0 and not result.stdout.strip()
+        from pypdf import PdfReader
+        with open(pdf_path, "rb") as stream:
+            reader = PdfReader(stream)
+            sampled = reader.pages[:pages]
+            if sampled:
+                return not any((page.extract_text() or "").strip() for page in sampled)
     except Exception:
-        return False
+        pass
+    try:
+        from pdfminer.high_level import extract_text
+        return not extract_text(pdf_path, maxpages=pages).strip()
+    except Exception:
+        return None
 
 
 def extract_with_pypdf(pdf_path: str) -> str | None:

@@ -1220,21 +1220,24 @@ def apply_pdf_outline(structure: dict, pdf_path: str) -> dict:
     }
 
 
-def parse_arguments(argv: list[str]) -> tuple[list[str], str, str]:
-    """Parse argv into (input_paths, extraction_mode, install_mode)."""
+def parse_arguments(argv: list[str]) -> tuple[list[str], str | None, str, str]:
+    """Parse paths, optional book type, installation policy, and PDF reader."""
     input_paths = []
-    extraction_mode = "text"
+    extraction_mode = None
+    pdf_tool = "auto"
 
     args = argv[1:]
     i = 0
     while i < len(args):
         arg = args[i]
-        if arg == "--mode":
-            if i + 1 < len(args):
-                extraction_mode = args[i+1].lower()
-                i += 2
+        if arg in {"--mode", "--pdf-tool"}:
+            if i + 1 >= len(args) or args[i + 1].startswith("--"):
+                raise SystemExit(f"{arg} requires a value.")
+            if arg == "--mode":
+                extraction_mode = args[i + 1].lower().replace("text-heavy", "text")
             else:
-                i += 1
+                pdf_tool = args[i + 1].lower()
+            i += 2
         elif arg == "--install-missing":
             if i + 1 < len(args) and not args[i+1].startswith("--"):
                 i += 2
@@ -1252,10 +1255,12 @@ def parse_arguments(argv: list[str]) -> tuple[list[str], str, str]:
             i += 1
 
     install_mode = normalize_install_mode(argv)
-    if extraction_mode not in ("technical", "text"):
-        extraction_mode = "text"
+    if extraction_mode not in (None, "technical", "text"):
+        raise SystemExit("Choose --mode technical or --mode text.")
+    if pdf_tool not in {"auto", "markitdown"}:
+        raise SystemExit("Choose --pdf-tool auto or --pdf-tool markitdown.")
 
-    return input_paths, extraction_mode, install_mode
+    return input_paths, extraction_mode, install_mode, pdf_tool
 
 
 def resolve_input_files(paths: list[str]) -> list[Path]:
@@ -1401,7 +1406,7 @@ def reuse_is_safe(current_inputs, metadata, current_mode):
     return True, "workdir intact and all sources match the current inputs"
 
 
-def extract_single_file(input_path: Path, extraction_mode: str, install_mode: str) -> dict:
+def extract_single_file(input_path: Path, extraction_mode: str, install_mode: str, pdf_tool: str = "auto") -> dict:
     """Extract text and metadata from a single file path."""
     input_str = str(input_path)
 
@@ -1457,8 +1462,25 @@ def extract_single_file(input_path: Path, extraction_mode: str, install_mode: st
                 f"Unsupported format '{ext or '<none>'}'. Supported: {supported_formats_message()}"
             )
 
-    if ext not in MARKITDOWN_EXTENSIONS:
+    if ext not in MARKITDOWN_EXTENSIONS and not (ext == ".pdf" and pdf_tool == "markitdown"):
         prepare_dependencies(ext, extraction_mode, "no")
+
+    if ext == ".pdf":
+        scan_probe = looks_image_only(input_str)
+        if scan_probe is True:
+            raise ExtractionError(
+                f"{input_path.name} has no extractable text in its first five pages; "
+                "it may be a scanned/image-only PDF (or have blank front matter).\n"
+                "Review those pages. If scanned, run OCR separately, then retry:\n"
+                "  ocrmypdf input.pdf output.pdf"
+            )
+        if scan_probe is None:
+            print(
+                "WARNING: First-page text inspection unavailable; scan status is unknown. "
+                "Install poppler-utils, pypdf, or pdfminer.six for this preflight. "
+                "Scanned PDFs need separately run OCR: ocrmypdf input.pdf output.pdf",
+                file=sys.stderr,
+            )
 
     if ext in CALIBRE_EBOOK_EXTENSIONS and not shutil.which("ebook-convert"):
         raise ExtractionError(
@@ -1473,7 +1495,7 @@ def extract_single_file(input_path: Path, extraction_mode: str, install_mode: st
     pages_label = "sections"
     images_dropped = None
 
-    if ext in MARKITDOWN_EXTENSIONS:
+    if ext in MARKITDOWN_EXTENSIONS or (ext == ".pdf" and pdf_tool == "markitdown"):
         text = extract_with_markitdown(input_path)
         method = "headroom-markitdown"
     elif ext == ".epub":
@@ -1514,13 +1536,6 @@ def extract_single_file(input_path: Path, extraction_mode: str, install_mode: st
             )
     elif ext == ".pdf":
         print(f"Extracting PDF: {input_str}")
-        if looks_image_only(input_str):
-            raise ExtractionError(
-                f"{input_path.name} looks like a scanned (image-only) PDF: its first pages "
-                "contain no extractable text, only images.\n"
-                "Run OCR on it first, then retry:\n"
-                "  ocrmypdf input.pdf output.pdf"
-            )
         if extraction_mode == "technical":
             print("Mode: technical — using Docling (layout-aware)...")
             try:
@@ -1804,8 +1819,7 @@ def print_usage() -> None:
     """Print standalone CLI usage."""
     print(
         "Usage: book-to-skill <path-to-document-folder-or-glob>... "
-        "[--mode technical|text] [--install-missing ask|yes|no] "
-        "[--pdf-page-sidecar]",
+        "[--mode technical|text] [--pdf-tool auto|markitdown]",
         file=sys.stderr,
     )
     print(
@@ -1819,7 +1833,7 @@ def main():
     print_intro()
     os.umask(0o077)
     if "--pdf-page-sidecar" in sys.argv[1:]:
-        raise SystemExit("PDF page sidecars are disabled: PDF reading must use MarkItDown.")
+        raise SystemExit("PDF page sidecars are disabled in this adaptation.")
 
     if any(arg in {"-h", "--help"} for arg in sys.argv[1:]):
         print_usage()
@@ -1832,7 +1846,7 @@ def main():
         print_usage()
         sys.exit(1)
 
-    raw_input_paths, extraction_mode, install_mode = parse_arguments(sys.argv)
+    raw_input_paths, extraction_mode, install_mode, pdf_tool = parse_arguments(sys.argv)
 
     if not raw_input_paths:
         print("ERROR: No input document, folder, or glob pattern specified.", file=sys.stderr)
@@ -1844,6 +1858,28 @@ def main():
         print(f"ERROR: No supported files found matching: {', '.join(raw_input_paths)}", file=sys.stderr)
         sys.exit(1)
 
+    if extraction_mode is None:
+        has_pdf = False
+        for source in input_files:
+            if source.suffix.lower() == ".pdf":
+                has_pdf = True
+                break
+            if source.is_file() and source.suffix.lower() not in SUPPORTED_EXTENSIONS:
+                with source.open("rb") as stream:
+                    if stream.read(4) == b"%PDF":
+                        has_pdf = True
+                        break
+        if has_pdf and pdf_tool == "auto":
+            if not sys.stdin.isatty():
+                raise SystemExit("PDF book type required before extraction: ask technical or text-heavy, then pass --mode technical or --mode text. Or choose --pdf-tool markitdown.")
+            extraction_mode = input("PDF extraction [technical/text-heavy/markitdown]: ").strip().lower().replace("text-heavy", "text")
+            if extraction_mode == "markitdown":
+                pdf_tool, extraction_mode = "markitdown", "text"
+            elif extraction_mode not in {"technical", "text"}:
+                raise SystemExit("Choose technical, text-heavy, or markitdown before extraction.")
+        else:
+            extraction_mode = "text"
+
     prepare_output_dir(OUTPUT_DIR)
 
     extracted_sources = []
@@ -1852,7 +1888,7 @@ def main():
 
     for file_path in input_files:
         try:
-            res = extract_single_file(file_path, extraction_mode, install_mode)
+            res = extract_single_file(file_path, extraction_mode, install_mode, pdf_tool)
         except ExtractionError as exc:
             print(f"WARNING: Skipping {file_path.name}: {exc}", file=sys.stderr)
             errors.append((file_path, str(exc)))
@@ -1951,6 +1987,7 @@ def main():
         "format": "mixed" if len(extracted_sources) > 1 else extracted_sources[0]["format"],
         "extraction_method": "multi-method" if len(extracted_sources) > 1 else extracted_sources[0]["extraction_method"],
         "extraction_mode": extraction_mode,
+        "pdf_tool": pdf_tool,
         "file_size_mb": round(total_file_size_mb, 2),
         "pages": total_pages,
         "chars": total_chars,

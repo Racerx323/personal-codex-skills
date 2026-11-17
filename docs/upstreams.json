@@ -134,6 +134,113 @@
           "sha256": "1f58f9911dc5e3bcb96de28bb28e7b6bb7eb323952d29569c5d7214a152146bb"
         }
       ]
+    },
+    {
+      "repository": "https://github.com/virgiliojr94/book-to-skill",
+      "commit": "e7bb659d3261491c8b28793dcb9102fa64a46c22",
+      "license": "MIT",
+      "files": [
+        {
+          "path": "LICENSE.md",
+          "sha256": "be9b04bccfb4bdab63de13663307c229c0aa5ca69b692e9c351ff7053da9faca"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "77dd541ec25b42846098a188d05f01fd4c53f57b13c8e5ae354e9fbd751c85f6"
+        },
+        {
+          "path": "book_to_skill/__init__.py",
+          "sha256": "9d18b99b2c417557244634073c6bb3fa52dcc58aad8fb1fc5f658599f0c3ab77"
+        },
+        {
+          "path": "book_to_skill/__main__.py",
+          "sha256": "2207592e7bad6433302d258a4cfc9384a406373f59e49392a56d8389d08803ea"
+        },
+        {
+          "path": "book_to_skill/cli.py",
+          "sha256": "2fe257d1c089ca5ecc68c6dde377087766b83d3e9c5393810c6bb5401dc97a91"
+        },
+        {
+          "path": "book_to_skill/config.py",
+          "sha256": "e92a487f632db762f4dafff3188f6441809b4cba3bb88b0c6821a14e6a21ff2f"
+        },
+        {
+          "path": "book_to_skill/dependencies.py",
+          "sha256": "42ada779fd8d8eed961790f4d49cadd1c824ec7a9cb7fbfd36f02a26c9b12988"
+        },
+        {
+          "path": "book_to_skill/exceptions.py",
+          "sha256": "bf9417993e577cea5130bc34f4241cafccd1dda1f2f1ac22a9e8a198cc9dedc8"
+        },
+        {
+          "path": "book_to_skill/parsers/__init__.py",
+          "sha256": "a8f740712820f8729cd3b6adca799d17a23e0b80205a29e511791aafc97723f0"
+        },
+        {
+          "path": "book_to_skill/parsers/calibre.py",
+          "sha256": "ed2589e86408cb5e82f795a20ce3cf8e32a9f8307fd3e838ba3a7c466f200d42"
+        },
+        {
+          "path": "book_to_skill/parsers/docx.py",
+          "sha256": "28b41c698238714f38c94d5cdd3a198035247dd805294bde269dd335561cf0b7"
+        },
+        {
+          "path": "book_to_skill/parsers/epub.py",
+          "sha256": "dfb570e2507d442e377763b99b54c90681bd90d5a7a98c49727a15ad3dc2986e"
+        },
+        {
+          "path": "book_to_skill/parsers/html.py",
+          "sha256": "dec7b3b84dc514469c050fa71bafcc8109956d2f296198e05d1bb20fce1bc2e6"
+        },
+        {
+          "path": "book_to_skill/parsers/pdf.py",
+          "sha256": "f5da4daf044e1c985a4adbc8241b35c38e0f2ef172531bb79591960434b606d7"
+        },
+        {
+          "path": "book_to_skill/parsers/rtf.py",
+          "sha256": "4c7651489f94123022af987cc1dd13a533278f0110909fce695fc79c146bf80a"
+        },
+        {
+          "path": "book_to_skill/parsers/text.py",
+          "sha256": "5312d325b3f21c5977c1d7a276a2fda469d4ae81241636ede6e351c7eaacca80"
+        },
+        {
+          "path": "book_to_skill/pdf_inspector_integration.py",
+          "sha256": "c2f05bcb5c00dcf8079505972bd765cfb56392f07f4c1da340cd7c8323ef4a66"
+        },
+        {
+          "path": "book_to_skill/sanitize.py",
+          "sha256": "c4cb40968458d77c8ce83e09e2f2b6243d084e62778d7e946a154b98ea71e1b1"
+        },
+        {
+          "path": "book_to_skill/utils.py",
+          "sha256": "9d8257647708de71d8d2b4a613c232f1f56b1ccde603bbea68e329b701bc6eed"
+        },
+        {
+          "path": "docs/install.md",
+          "sha256": "b6ee64b3b26aebaccbb09a57456f44e9f7d82c9111620b17c12a80de93186e38"
+        },
+        {
+          "path": "docs/usage.md",
+          "sha256": "2da3c4eeeadded4c3d5b55aa16ed026c4e674c654b8aedb2bd24797e5524ced2"
+        },
+        {
+          "path": "pyproject.toml",
+          "sha256": "ce83ece6f52d395700c6d631e9e47aa87fa8b7c9149aa13bdb75d70c44141573"
+        },
+        {
+          "path": "scripts/extract.py",
+          "sha256": "f0641dc486c0d8323ebdde449dc80b49d1cd94a4aa2320058a2a13a2b48582ac"
+        },
+        {
+          "path": "tools/scan_generated_skill.py",
+          "sha256": "2566b9dfb1ff3b473f4daebea9a0dffc36f22bd8888b7e267c256ad5f1b87be3"
+        },
+        {
+          "path": "tools/validate_skill.py",
+          "sha256": "b00fb314b13d8fbdfd763358b4659f35439c980c1403e5204ed3ab18c681a1ad"
+        }
+      ]
     }
   ],
   "structure_reference": {

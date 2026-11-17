@@ -106,6 +106,28 @@ See [installation results](../evals/change-control/installation.json) and
 selection, long-project behavior, and IDE/native Windows discovery remain
 unqualified. Existing skills' earlier observations remain unchanged.
 
+## November 17 Book-to-Skill addition
+
+Installed the reviewed personal Codex adaptation of
+`virgiliojr94/book-to-skill@e7bb659d3261491c8b28793dcb9102fa64a46c22`
+under `$HOME/.agents/skills/book-to-skill`. All 26 deployed files matched the
+maintained working-tree source. A non-discoverable candidate copy was verified
+and returned to its absent baseline; 104 protected existing personal/system
+skill and configuration files remained unchanged.
+
+Fresh Codex CLI 0.169.0 app-server discovery found one enabled entry with no load
+errors from both the development workspace and owning repository. No model
+request ran. Thirteen synthetic runtime tests passed, including actual PDF and
+DOCX conversion through the required Headroom MarkItDown reader, EPUB ordering,
+rejected incomplete extraction, source hashes, and scanner/validator failures.
+
+See [maintenance and overlap](book-to-skill.md),
+[installation](../evals/book-to-skill/installation.json), and
+[qualification limits](../evals/book-to-skill/qualification.md). Conversion-mode
+guidance received author review; independent model comparisons, automatic routing,
+IDE/native Windows discovery, and actual Calibre conversion remain unqualified.
+These observations do not revise the older inventories above.
+
 ## Version-qualified runtime checks
 
 | Component | Current version | Evidence |

@@ -1,0 +1,7 @@
+{
+  "tests_run": 13,
+  "failures": [],
+  "errors": [],
+  "successful": true,
+  "scope": "Synthetic parser/runtime and scanner tests; not independent model routing or behavioral quality."
+}

@@ -48,6 +48,14 @@ See its [attribution](../skills/codebase-memory/ATTRIBUTION.md) and
 [maintenance guide](codebase-memory.md). The provenance pin identifies reviewed
 skill content; the separate native CBM installation has its own lifecycle.
 
+## Book-to-Skill
+
+The personal converter adapts `virgiliojr94/book-to-skill` at immutable commit
+`e7bb659d3261491c8b28793dcb9102fa64a46c22`, retaining its MIT notice and
+bundled Python support. See [maintenance and overlap](book-to-skill.md) for the
+Codex-specific instructions, reader enforcement, execution boundaries, and
+qualification limits. It does not replace managed `skill-creator` or Clear Writing.
+
 ## Update procedure
 
 1. Resolve the candidate upstream revision to a full commit ID.

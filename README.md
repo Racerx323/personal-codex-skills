@@ -14,6 +14,7 @@ validation layout of `frame-and-sample`, adapted for skills.
 | [harness-engineering](skills/harness-engineering/SKILL.md) | Harness Score audits and requested Codex harness improvements | Personal standalone adaptation |
 | [codebase-memory](skills/codebase-memory/SKILL.md) | Structural graph queries, coverage checks, and repository-scoped freshness | Personal standalone adaptation |
 | [change-control](skills/change-control/SKILL.md) | Substantial maintenance, deployment, and migration records with a persistent work ledger | Personal standalone skill |
+| [book-to-skill](skills/book-to-skill/SKILL.md) | Distill books and documents into source-grounded reference skills | Personal standalone adaptation |
 
 `clear-writing` combines selected guidance from Stop Slop and No AI Slop.
 It replaces the personal `stop-slop` installation. Taste Skill is excluded.
@@ -45,8 +46,12 @@ Use `$change-control` for substantial maintenance, a new deployment, or a versio
 migration. Its three templates separate the plan, work ledger, and observed
 result. See [deployment and qualification](docs/change-control.md).
 
+Use `$book-to-skill` for document analysis, conversion, or reviewed fold-in.
+It stages private candidates and reuses Headroom MarkItDown for PDF/Office input.
+See [maintenance and overlap](docs/book-to-skill.md).
+
 ## License
 
 New repository content is [MIT licensed](LICENSE.md). Clear Writing, LikeC4, and Codebase Memory
-retain MIT upstream notices. The derived Playwright bundle retains its Apache-2.0
+retain MIT upstream notices, as does Book-to-Skill. The derived Playwright bundle retains its Apache-2.0
 license. See the ATTRIBUTION.md and license file within each skill.

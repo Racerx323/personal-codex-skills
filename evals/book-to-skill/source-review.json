@@ -1,0 +1,431 @@
+{
+  "date": "2026-11-17",
+  "upstream_commit": "e7bb659d3261491c8b28793dcb9102fa64a46c22",
+  "review_kind": "Author source and boundary review; not independent security audit.",
+  "runtime_files": [
+    {
+      "path": "book_to_skill/__init__.py",
+      "sha256": "ada567aeb396ac2b11db2fd28cd46e5c8cff120c4ab67fedcdf6da228ec4dfc3",
+      "upstream_identical": false,
+      "imports": [],
+      "definitions": []
+    },
+    {
+      "path": "book_to_skill/__main__.py",
+      "sha256": "2207592e7bad6433302d258a4cfc9384a406373f59e49392a56d8389d08803ea",
+      "upstream_identical": true,
+      "imports": [
+        "from book_to_skill.cli import main"
+      ],
+      "definitions": []
+    },
+    {
+      "path": "book_to_skill/cli.py",
+      "sha256": "fa59a1c9f7dfd066cc42d764ac4950a76b03c59a7b6ae713200b4f797681e116",
+      "upstream_identical": false,
+      "imports": [
+        "from book_to_skill.utils import main"
+      ],
+      "definitions": []
+    },
+    {
+      "path": "book_to_skill/config.py",
+      "sha256": "e27f2d18168caa3d692147630a2da4c7f117310375e492e658865973b592c494",
+      "upstream_identical": false,
+      "imports": [
+        "import os",
+        "import tempfile",
+        "import secrets",
+        "from pathlib import Path"
+      ],
+      "definitions": [
+        "default_output_dir",
+        "supported_formats_message"
+      ]
+    },
+    {
+      "path": "book_to_skill/dependencies.py",
+      "sha256": "c60555f6641ed82f7055830c5f642914f2050a274840e004b9926962f50bdd4a",
+      "upstream_identical": false,
+      "imports": [
+        "from __future__ import annotations",
+        "import importlib.util",
+        "import shutil",
+        "from os import access as os_access, X_OK",
+        "import sys",
+        "from pathlib import Path",
+        "from book_to_skill.config import PYTHON_DEPENDENCIES, HTML_EXTENSIONS",
+        "from book_to_skill.markitdown import MARKITDOWN"
+      ],
+      "definitions": [
+        "python_module_available",
+        "isolated_install_hint",
+        "missing_python_packages",
+        "install_python_packages",
+        "normalize_install_mode",
+        "offer_dependency_install",
+        "prepare_dependencies",
+        "run_dependency_check"
+      ]
+    },
+    {
+      "path": "book_to_skill/exceptions.py",
+      "sha256": "bf9417993e577cea5130bc34f4241cafccd1dda1f2f1ac22a9e8a198cc9dedc8",
+      "upstream_identical": true,
+      "imports": [],
+      "definitions": [
+        "ExtractionError"
+      ]
+    },
+    {
+      "path": "book_to_skill/markitdown.py",
+      "sha256": "82bfb52deeb9da6f26c353d1a42688932988eaac314cca479cea9c96faea328b",
+      "upstream_identical": false,
+      "imports": [
+        "from pathlib import Path",
+        "import os",
+        "import subprocess",
+        "from book_to_skill.exceptions import ExtractionError"
+      ],
+      "definitions": [
+        "extract_with_markitdown"
+      ]
+    },
+    {
+      "path": "book_to_skill/parsers/__init__.py",
+      "sha256": "a8f740712820f8729cd3b6adca799d17a23e0b80205a29e511791aafc97723f0",
+      "upstream_identical": true,
+      "imports": [],
+      "definitions": []
+    },
+    {
+      "path": "book_to_skill/parsers/calibre.py",
+      "sha256": "ed2589e86408cb5e82f795a20ce3cf8e32a9f8307fd3e838ba3a7c466f200d42",
+      "upstream_identical": true,
+      "imports": [
+        "from __future__ import annotations",
+        "import os",
+        "import shutil",
+        "import subprocess",
+        "import sys",
+        "import tempfile",
+        "from pathlib import Path",
+        "from book_to_skill.config import OUTPUT_DIR",
+        "from book_to_skill.exceptions import ExtractionError"
+      ],
+      "definitions": [
+        "extract_with_ebook_convert"
+      ]
+    },
+    {
+      "path": "book_to_skill/parsers/docx.py",
+      "sha256": "28b41c698238714f38c94d5cdd3a198035247dd805294bde269dd335561cf0b7",
+      "upstream_identical": true,
+      "imports": [
+        "from __future__ import annotations",
+        "from collections import Counter",
+        "import zipfile",
+        "import sys",
+        "from book_to_skill.exceptions import ExtractionError",
+        "import xml.etree.ElementTree as ET",
+        "import docx",
+        "import xml.etree.ElementTree as ET"
+      ],
+      "definitions": [
+        "_docx_inline_text",
+        "extract_docx_with_python_docx",
+        "extract_docx_with_zipfile",
+        "validate_docx_xml_safety",
+        "_docx_sdt_text_fragments",
+        "_sdt_coverage",
+        "extract_docx"
+      ]
+    },
+    {
+      "path": "book_to_skill/parsers/epub.py",
+      "sha256": "27cddd72b2dff9277009d1e6e6e0a73ee5cc891af1e6075d7003af17edefdeda",
+      "upstream_identical": false,
+      "imports": [
+        "from __future__ import annotations",
+        "import codecs",
+        "import html",
+        "import posixpath",
+        "import re",
+        "import sys",
+        "import zipfile",
+        "from urllib.parse import unquote, urlsplit",
+        "from book_to_skill.parsers.html import _HTMLTextExtractor",
+        "import ebooklib",
+        "from ebooklib import epub",
+        "from bs4 import BeautifulSoup"
+      ],
+      "definitions": [
+        "_decode_container_reference",
+        "_decode_epub_xml",
+        "_opf_opening_tags",
+        "extract_with_ebooklib",
+        "_find_opf_path",
+        "_resolve_manifest_href",
+        "extract_with_zipfile",
+        "count_epub_chapters",
+        "count_epub_images"
+      ]
+    },
+    {
+      "path": "book_to_skill/parsers/html.py",
+      "sha256": "dec7b3b84dc514469c050fa71bafcc8109956d2f296198e05d1bb20fce1bc2e6",
+      "upstream_identical": true,
+      "imports": [
+        "from __future__ import annotations",
+        "import html",
+        "import html.parser",
+        "from book_to_skill.parsers.text import read_text_file",
+        "import trafilatura",
+        "from bs4 import BeautifulSoup"
+      ],
+      "definitions": [
+        "_HTMLTextExtractor",
+        "extract_html_content",
+        "extract_html_file"
+      ]
+    },
+    {
+      "path": "book_to_skill/parsers/pdf.py",
+      "sha256": "f5da4daf044e1c985a4adbc8241b35c38e0f2ef172531bb79591960434b606d7",
+      "upstream_identical": true,
+      "imports": [
+        "from __future__ import annotations",
+        "import os",
+        "import re",
+        "import shutil",
+        "import subprocess",
+        "import sys",
+        "from collections import Counter",
+        "from book_to_skill.sanitize import sanitize_extracted_text",
+        "import pypdf",
+        "import pypdf",
+        "import pypdf",
+        "import pypdf",
+        "from pdfminer.high_level import extract_text",
+        "from docling.document_converter import DocumentConverter",
+        "from docling.datamodel.pipeline_options import PdfPipelineOptions",
+        "from docling.datamodel.base_models import InputFormat",
+        "from docling.document_converter import PdfFormatOption",
+        "import pypdf",
+        "from pdfminer.high_level import extract_text"
+      ],
+      "definitions": [
+        "clean_pdftotext",
+        "extract_with_pdftotext",
+        "looks_image_only",
+        "extract_with_pypdf",
+        "extract_pypdf_page_records",
+        "pdf_outline_titles",
+        "pdf_outline_all_titles",
+        "extract_with_pdfminer",
+        "extract_with_docling",
+        "count_pages"
+      ]
+    },
+    {
+      "path": "book_to_skill/parsers/rtf.py",
+      "sha256": "4c7651489f94123022af987cc1dd13a533278f0110909fce695fc79c146bf80a",
+      "upstream_identical": true,
+      "imports": [
+        "import codecs",
+        "import html",
+        "import re",
+        "import sys",
+        "from book_to_skill.parsers.text import read_text_file",
+        "from book_to_skill.exceptions import ExtractionError",
+        "from striprtf.striprtf import rtf_to_text"
+      ],
+      "definitions": [
+        "_rtf_unicode_repl",
+        "_decode_rtf_unicode",
+        "_rtf_ansi_encoding",
+        "_decode_hex_run",
+        "_strip_destination_groups",
+        "strip_rtf_fallback",
+        "extract_rtf"
+      ]
+    },
+    {
+      "path": "book_to_skill/parsers/text.py",
+      "sha256": "5312d325b3f21c5977c1d7a276a2fda469d4ae81241636ede6e351c7eaacca80",
+      "upstream_identical": true,
+      "imports": [
+        "from __future__ import annotations",
+        "import sys",
+        "from pathlib import Path"
+      ],
+      "definitions": [
+        "read_text_file"
+      ]
+    },
+    {
+      "path": "book_to_skill/sanitize.py",
+      "sha256": "c4cb40968458d77c8ce83e09e2f2b6243d084e62778d7e946a154b98ea71e1b1",
+      "upstream_identical": true,
+      "imports": [
+        "from __future__ import annotations",
+        "import unicodedata"
+      ],
+      "definitions": [
+        "_kangxi_radical_fold",
+        "fold_cjk_radicals",
+        "is_invisible_codepoint",
+        "sanitize_extracted_text"
+      ]
+    },
+    {
+      "path": "book_to_skill/utils.py",
+      "sha256": "fa059a006377a2d15fe07759f0ab7fc8108a10790fbb18336707931d543cfa66",
+      "upstream_identical": false,
+      "imports": [
+        "from __future__ import annotations",
+        "import glob",
+        "import hashlib",
+        "import json",
+        "import os",
+        "import re",
+        "import statistics",
+        "import sys",
+        "import tempfile",
+        "from collections import Counter",
+        "import shutil",
+        "import zipfile",
+        "from pathlib import Path",
+        "from book_to_skill.exceptions import ExtractionError",
+        "from book_to_skill.markitdown import MARKITDOWN_EXTENSIONS, extract_with_markitdown",
+        "from book_to_skill.config import OUTPUT_DIR, OUTPUT_TEXT, OUTPUT_META, WORDS_PER_TOKEN, CJK_CHARS_PER_TOKEN, SUPPORTED_EXTENSIONS, TEXT_EXTENSIONS, HTML_EXTENSIONS, CALIBRE_EBOOK_EXTENSIONS, supported_formats_message",
+        "from book_to_skill.dependencies import normalize_install_mode, prepare_dependencies, run_dependency_check",
+        "from book_to_skill.parsers.text import read_text_file",
+        "from book_to_skill.parsers.html import extract_html_file",
+        "from book_to_skill.parsers.docx import extract_docx",
+        "from book_to_skill.parsers.rtf import extract_rtf",
+        "from book_to_skill.parsers.calibre import extract_with_ebook_convert",
+        "from book_to_skill.parsers.pdf import _PART_HEADER, extract_with_docling, extract_with_pdftotext, extract_with_pypdf, extract_with_pdfminer, extract_pypdf_page_records, looks_image_only, count_pages, pdf_outline_titles, pdf_outline_all_titles",
+        "from book_to_skill.parsers.epub import extract_with_ebooklib, extract_with_zipfile, count_epub_chapters, count_epub_images",
+        "from book_to_skill.sanitize import sanitize_extracted_text"
+      ],
+      "definitions": [
+        "estimate_tokens",
+        "_fa_ordinal_map",
+        "_fa_chapter_number",
+        "_is_non_chapter_section",
+        "_closed_fence_line_numbers",
+        "_numbered_titles_are_structural",
+        "_structural_chapter_headings",
+        "_structural_chapter_count",
+        "_cn_numeral_to_int",
+        "_int_to_roman",
+        "_roman_to_int",
+        "_is_prose_period_tail",
+        "_match_chapter_number",
+        "_chapter_number",
+        "_line_title_text",
+        "_outline_bare_title",
+        "_normalized_heading",
+        "_is_disqualified_chapter_line",
+        "_chapter_start_at",
+        "_line_matches_outline_title",
+        "_find_outline_chapter_start",
+        "_is_isolated_heading_line",
+        "_is_chapter_content_boundary",
+        "_first_chapter_boundary",
+        "_range_end_title_keys",
+        "chapter_line_ranges",
+        "detect_structure",
+        "apply_pdf_outline",
+        "parse_arguments",
+        "resolve_input_files",
+        "_sha256_file",
+        "reuse_is_safe",
+        "extract_single_file",
+        "prepare_output_dir",
+        "write_pdf_page_sidecar",
+        "print_intro",
+        "print_support_note",
+        "print_usage",
+        "main"
+      ]
+    },
+    {
+      "path": "scripts/extract.py",
+      "sha256": "f0641dc486c0d8323ebdde449dc80b49d1cd94a4aa2320058a2a13a2b48582ac",
+      "upstream_identical": true,
+      "imports": [
+        "import os",
+        "import sys",
+        "from book_to_skill.cli import main"
+      ],
+      "definitions": []
+    },
+    {
+      "path": "tools/scan_generated_skill.py",
+      "sha256": "2566b9dfb1ff3b473f4daebea9a0dffc36f22bd8888b7e267c256ad5f1b87be3",
+      "upstream_identical": true,
+      "imports": [
+        "from __future__ import annotations",
+        "import argparse",
+        "import os",
+        "import re",
+        "import sys",
+        "from dataclasses import dataclass",
+        "from pathlib import Path",
+        "from typing import Iterable, Sequence",
+        "from book_to_skill.sanitize import is_invisible_codepoint"
+      ],
+      "definitions": [
+        "ScanError",
+        "Finding",
+        "_is_invisible",
+        "_terminal_safe",
+        "_frontmatter_line_numbers",
+        "_walk_markdown",
+        "unscanned_markdown",
+        "_collect_skill_files",
+        "_read_skill_files",
+        "_scan_text",
+        "scan_generated_skill",
+        "main"
+      ]
+    },
+    {
+      "path": "tools/validate_skill.py",
+      "sha256": "2fa59311a309e1d82bfd3539c2738a1b8830be3fc04d02e14453b315fc2e7255",
+      "upstream_identical": false,
+      "imports": [
+        "import argparse",
+        "import re",
+        "import sys",
+        "from pathlib import Path"
+      ],
+      "definitions": [
+        "parse_frontmatter",
+        "get_scalar",
+        "get_list_items",
+        "top_level_keys",
+        "tool_base",
+        "audit",
+        "main"
+      ]
+    }
+  ],
+  "reviewed_boundaries": {
+    "external_processes": "MarkItDown and existing Calibre are dispatched with argument lists and timeouts. Unselected upstream PDF parsers retain their original implementation but are not dispatched for PDF/Office input. No shell=True or os.system calls.",
+    "dependencies": "Installation implementation disabled, normalize-install-mode always no, and dispatch passes no regardless of caller flag. Existing optional modules may be imported.",
+    "filesystem": "Random private workdir, empty owner-owned directory requirement, umask 077, per-source hashes before/after extraction, no activation/publication code. Calibre temporary conversion uses a task-owned TemporaryDirectory.",
+    "epub": "ZIP members read in memory; no extractall. Unreadable referenced members now reject the source. Heading/spine checks remain heuristics. Source hashes are compared before and after extraction.",
+    "scanner": "Pinned bounded generated-skill scanner with UTF-8/size/symlink checks; does not cover all arbitrary supporting files.",
+    "reader": "Existing managed MarkItDown shim reviewed and exercised; native libraries and third-party tool internals were not exhaustively audited."
+  },
+  "limitations": [
+    "No exhaustive security audit of dependencies or native readers.",
+    "No independent model baseline/candidate or automatic routing evaluation.",
+    "MOBI/AZW unavailable without Calibre.",
+    "PPT/PPTX/XLS/XLSX/DOC dispatch verified with mocks; actual files not converted."
+  ],
+  "publication_formatting": "Normalized trailing whitespace and EOF blank lines in three upstream Python files; no semantic changes."
+}

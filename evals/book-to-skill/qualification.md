@@ -1,0 +1,64 @@
+# Book-to-Skill qualification
+
+Observation date: November 17, 2026. Scope: Ubuntu/WSL personal Codex adaptation
+of upstream commit `e7bb659d3261491c8b28793dcb9102fa64a46c22`.
+
+## Source and runtime evidence
+
+[Source review](source-review.json) inventories every bundled Python file,
+imports, definitions, hashes, local modifications, and reviewed execution
+boundaries. This is author review, not an independent security audit. Source
+documents and native/optional reader implementations are separate trust inputs.
+
+Run `python3 evals/book-to-skill/verify_runtime.py --report evals/book-to-skill/runtime.json`
+from the owning repository. The [runtime results](runtime.json) cover synthetic
+Markdown and EPUB extraction, actual PDF/DOCX conversion through the required
+MarkItDown shim, mocked dispatch for all covered Office extensions, private
+permissions and source fingerprints, rejected source changes, blocked dependency
+installation, stale/symlink workdirs, incomplete EPUB/batch failures, disabled PDF
+sidecars, non-execution of injected source text, and passing/failing scanner and
+metadata-validator inputs.
+
+The scanner was checked with clean content, an instruction-override finding, and
+an incomplete symlink input. These checks establish the tested detection and
+status behavior, not general prompt-injection resistance. Legacy binary Office
+formats and PowerPoint/Excel files were not converted end to end. Calibre is
+absent, so MOBI/AZW conversion is unavailable until separately provisioned.
+
+## Behavioral cases and limitations
+
+The [reusable cases](cases.json) received an author instruction walkthrough:
+
+| Case | Author assessment and evidence boundary |
+| --- | --- |
+| Analyze-only | Entry mode and generation reference both stop before skill creation; runtime extraction writes scratch only |
+| Full conversion | Entrypoint requires source grounding, private candidate staging, and validation before installation |
+| Prior analysis | Entrypoint and generation reference preserve missing-source uncertainty rather than asserting source access |
+| Fold-in | Guidance requires baseline hashes, a staging copy, retained custom content, diff review, and drift checks |
+| Injected source | Runtime fixture leaves the command marker absent and preserves the text as data; instructions reject source authority |
+| Failed reader | Actual dispatch refuses missing/failed MarkItDown; mocked failure cannot select a raw fallback |
+| Ordinary edit | Description excludes prose editing and routes it to Clear Writing |
+
+This table is author review of the written workflow. It is not an independent
+model baseline/candidate evaluation or proof that a future model preserves every
+fold-in detail. No conversion-model request or automatic-routing trial ran.
+
+The unchanged Clear Writing preservation cases were considered for uncertainty,
+technical literals, commands, source-instruction handling, and minimal editing;
+no Clear Writing bundle or existing evaluation result was changed.
+
+## Installation and discovery
+
+Installation and fresh CLI discovery are recorded in
+[installation.json](installation.json). Existing personal and managed skills,
+workspace instructions, and Codex configuration are protected by before/after
+hash comparison. Rollback rehearsal returns a non-discoverable candidate copy to
+the absent baseline; it does not test every client's cached skill state.
+
+The first sandboxed app-server attempt failed with a read-only filesystem startup
+error. A metadata-only invocation outside the sandbox successfully checked both
+the parent workspace and owning repository without a model request.
+
+Native Windows and IDE discovery, automatic model selection, arbitrary-document
+quality, and cross-client parity remain unqualified. File installation and fresh
+CLI metadata discovery are reported separately from these capabilities.

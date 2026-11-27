@@ -15,6 +15,7 @@ validation layout of `frame-and-sample`, adapted for skills.
 | [codebase-memory](skills/codebase-memory/SKILL.md) | Structural graph queries, coverage checks, and repository-scoped freshness | Personal standalone adaptation |
 | [change-control](skills/change-control/SKILL.md) | Substantial maintenance, deployment, and migration records with a persistent work ledger | Personal standalone skill |
 | [book-to-skill](skills/book-to-skill/SKILL.md) | Distill books and documents into source-grounded reference skills | Personal standalone adaptation |
+| [project-cleanup-audit](docs/project-cleanup-audit.md) | Assess cleanup candidates, dependencies and project-related local storage | Personal standalone skill |
 
 `clear-writing` combines selected guidance from Stop Slop and No AI Slop.
 It replaces the personal `stop-slop` installation. Taste Skill is excluded.

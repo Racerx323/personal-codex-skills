@@ -79,8 +79,7 @@ The wrapper validates its fixed private cache. Do not invoke or import the helpe
 directly or substitute a shared cache. Codex Security supplemental artifacts
 require `storage: "persistent"` with inline `content`, or prepared/read persistent
 storage. Temporary storage and `sourcePath` imports remain prohibited until the
-actual plugin process has a verified owner-private temporary parent. See
-[the retained findings](storage-issues.md) for scope and evidence limitations.
+actual plugin process has a verified owner-private temporary parent.
 
 Keep external review/upload and connector writes within the user's authorized
 scope. A local read-only worker profile is not sufficient evidence that every

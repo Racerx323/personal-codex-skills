@@ -1,0 +1,246 @@
+---
+name: project-cleanup-audit
+description: Assess a repository and its project for cleanup, including code, tests, dependencies and all project-related local storage. Use for suspected dead code, scope creep, architectural drift, pre-refactor reviews, active-project document overload, post-production documentation reviews, cleanup inventories and retirement planning.
+---
+
+# Project cleanup audit
+
+Deliver a read-only assessment. Preserve the reviewed checkout, index, local
+data and live systems. Use existing validation results or an isolated copy if
+a useful check writes state. Return the assessment in chat unless the user
+specifies another destination.
+
+## Establish purpose and consumers
+
+Use this review for an existing project that has grown organically, an unfamiliar
+codebase before refactoring, or a suspected accumulation of unfinished features.
+Keep a targeted bug fix or performance investigation within its requested scope.
+A greenfield project has no existing implementation to retire.
+
+1. Record the checkout, revision, local changes and review boundaries. Start
+   with the README for stated purpose, then design and planning records for
+   intended boundaries, recent Git history for active work, and manifests for
+   shipped components and dependencies.
+2. Inventory major features from actual entry points, packages, routes, jobs
+   and operator commands. For each, identify its purpose, consumer and
+   completion state. Compare directory responsibilities with the documented
+   design. Where two modules claim the same job, trace who owns the decision,
+   the data and the failure path.
+3. Ask whether each feature still belongs before improving it. For an
+   undocumented or partial feature, check flags, history, owner intent and
+   external contracts. Consider extraction only when there is an independent
+   consumer and a useful boundary. Record uncertain ownership for review.
+
+## Review project documentation and change records
+
+Use this section on its own during an active project or after production
+promotion. During active work, identify what still drives a decision, trial,
+handoff or acceptance check. Keep those records available. Recommend consolidation
+when overlapping documents make the current instructions hard to find. Identify
+material for eventual production guides and label proposed behavior as planned.
+
+At production closeout, establish the promoted system, revision and capabilities
+from the acceptance record. Separate accepted capabilities from deferred or open
+work. Keep unsupported promotion claims conditional. Limit source, configuration
+and storage checks to those relevant to the documentation review.
+
+Inventory every in-scope document, including plans, proposals, work ledgers,
+incident notes, readiness reviews and qualification reports. Review mixed
+documents by section. For each, identify the question a future reader needs
+answered, who uses it, and which existing document owns the answer.
+
+| Destination or disposition | What belongs there |
+| --- | --- |
+| Architecture | Current topology, component responsibilities, interfaces, constraints, and design decisions that explain the deployed system. Verify intended designs against accepted configuration. |
+| Operations | Routine use, health checks, alerts, diagnosis, incident response and service recovery. Identify the operator, trigger, expected result and escalation point. |
+| Maintenance | Planned upgrades, patching, rotation, retention, restore drills and lifecycle tasks. Preserve applicable prerequisites, cadence, validation and rollback. |
+| Retained project history | Dated decisions, scoped approvals, acceptance evidence, incident timelines and receipts needed for provenance or recovery. Keep the revision and original limitations visible. |
+| Open work | Unfulfilled criteria, deferred designs and outstanding risks. Identify an owner and an active tracking destination before retiring their original context. |
+| Retirement candidate | Superseded proposals, duplicate notes and intermediate work with no unique decision, evidence, obligation or consumer. Identify the replacement or show why none is needed. |
+
+Trace current commands, paths, prerequisites, configuration keys and links to
+their consumers. Check inbound references from indexes, scripts, tests, sibling
+runbooks and active work records, including links to headings. Resolve conflicting
+instructions against current source and accepted state. A dated account can
+remain accurate for its original revision after today's procedure changes.
+
+For change-control records, follow each PLAN acceptance criterion through its
+WORK item and disposition. At closeout, trace it to the RESULT verdict and cited
+evidence. An open criterion or pending result is expected during active work. Use the
+project's equivalent records where it uses other names. Flag unsupported
+acceptance, orphaned work, unowned deferrals, and ongoing procedures found only
+in the work ledger. Extract reusable guidance to its canonical owner and retain
+the original evidence. Keep consumed commands and one-time authorizations out
+of reusable runbooks.
+
+For an example of document overload during active work, consider homelab-ntp's
+`ntpsec/docs`. Its `OPERATIONS.md` links to a
+statistics retention section in `ntp-architecture-deployment-plan-v1.0.md`.
+Check that exact anchor before proposing to retire the plan. Likewise,
+`OBS09-OBSERVATION-REVIEW.md` labels an earlier workstation procedure as
+historical. Preserve its evidence role and distinguish it from current steps.
+
+For either review, return a disposition table with one row per
+document or mixed-purpose section: source and heading, audience and use,
+recommended action, exact destination or replacement heading, supporting
+evidence, and links or open obligations to preserve. Then order the proposed
+moves: transfer unique material, verify destination content and references,
+and only then retire redundant work product. Mark uncertain cases for owner
+review. Leave files in place during the assessment.
+
+## Establish the lint, test and build baseline
+
+Find the commands the project actually uses in CI, hooks, task runners and its
+contributor guide. Account for every standard lint, test and build check in
+scope, including opt-in suites. Record command, revision, coverage, status,
+warning/error counts, passed/failed/skipped tests and build time where available.
+Use results tied to the reviewed revision or run applicable checks within the
+read-only boundary. Mark unavailable checks and prerequisites explicitly.
+A cached green build on another revision cannot establish this baseline.
+
+Trace a representative warning to its cause. For skips, identify the condition
+and where the check actually runs. Report pre-existing failures first and say
+which conclusions they limit. Continue independent review work.
+
+## Survey the codebase
+
+Use project-native analyzers and scoped searches across the repository before
+reading individual candidates. Count and group matches by category and path.
+Distinguish raw occurrences from confirmed findings, including generated,
+vendored and test-only matches in the search scope explanation.
+
+| Find candidates | Decide what the evidence supports |
+| --- | --- |
+| Unused imports, declarations, modules, files or assets | Follow imports and references through packaging, public APIs, dynamic registration, templates, hooks, timers, CLI and recovery commands, and known sibling consumers. An empty text search alone leaves usage unresolved. |
+| Parallel implementations, old filenames, commented-out code, dormant flags, placeholders, TODO/FIXME/HACK/XXX | Trace which version ships and what enables each path. Check history for compatibility periods, deferred work and an owner before proposing retirement. |
+| A feature outside the stated purpose or a dependency used by only one feature | Trace the manifest entry to its build, runtime, optional or development consumer. Identify the behavior and downstream users affected by removal. |
+| Repeated logic, large functions or files with several responsibilities | Use size outliers (for example 100-line functions or 500-line files) to choose samples. Identify independent reasons to change and compare contracts before recommending a split or shared implementation. |
+| Swallowed errors, unchecked results or broad suppressions | Follow a concrete failing input to the caller. Determine whether the fallback is intentional, what becomes invisible and which check exposes it. |
+
+Choose stack-specific searches where they apply:
+
+- **JavaScript/TypeScript** — trace production console output, broad `any` types
+  and apparently unused manifest entries through build tools, scripts and plugins.
+- **Python** — inspect bare handlers, `except: pass`, unused imports and
+  `type: ignore` comments. Check re-exports and optional imports before removal.
+- **Go** — inspect discarded errors, unused declarations and empty error branches.
+  Check whether the caller can distinguish partial success from failure.
+- **Rust** — inspect production `unwrap`/`expect` and unused imports. Verify the
+  invariant or failure behavior and account for conditional compilation.
+- **HTML/CSS** — check internal links, orphaned assets, unused selectors and
+  commented markup against templates, generated names and the built site.
+
+## Review tests, CI and configuration
+
+For a representative test, name the behavior its title claims, follow the
+production entry point it exercises, and identify the assertion that would fail
+if that behavior broke. Look for tautologies, exceptions caught by the test,
+mocks that supply their own expected answer, and tests that only assert success.
+In a disposable copy, a small deliberate regression can settle an uncertain
+case. Record whether the test caught it. Recommend strengthening a weak test
+when it is the only coverage for a required behavior.
+
+Before merging or retiring tests, identify the failure that would go undetected
+and compare prerequisites, failure modes and recovery paths. A skip in ordinary
+CI can be expected for a real native qualifier. Read the
+[Nautobot example](references/nautobot.md) for a worked decision.
+
+Compare configured checks with the paths and events CI actually runs. Inspect
+job conditions, skipped steps, allowed failures, disabled lint rules and inline
+suppressions. Trace a representative violation to the check that would report
+it and whether its failure blocks the build. Compare Git and container ignore
+rules with packaged inputs and generated output. Match editor, formatter and
+tool configs to active callers, including developer workflows outside CI.
+
+## Simplify retained code
+
+For code the project still needs, ask whether a caller could get the same
+behavior through a simpler path. Look for wrappers that only forward arguments,
+branches that produce the same outcome, and abstractions whose original purpose
+no longer applies.
+
+Trace a representative caller through the current and proposed paths, including
+a relevant failure case. Check what each layer owns, such as compatibility,
+validation, cleanup, or error reporting. Recommend **simplify** when you can
+name the complexity removed, the behavior callers rely on, and the smallest
+check that would verify it.
+
+Recommend **consolidate** when multiple implementations enforce the same
+contract and should change together. Similar-looking paths may still need
+separate implementations when their failure handling or recovery obligations
+differ.
+
+## Follow the data
+
+Account for every project-related local location discoverable within scope.
+Start with writers and follow readers back to their inputs. Resolve path
+overrides from configuration, service units, launch scripts, environment
+variable names and mount definitions. Follow newly discovered locations until
+each has a disposition or an explicit coverage gap. Scope searches of shared
+roots to project-linked names and references. Inspect metadata without
+displaying secrets or opening unrelated private files.
+
+| Surface | What to trace |
+| --- | --- |
+| Checkout and Git | Tracked, ignored, untracked and hidden files, fixtures, build outputs, common Git directory, worktrees, stashes, submodules and LFS objects. |
+| Workspace | Sibling consumers, alternate checkouts, archives, shared inputs, evidence and task workspaces, including workspace-specific roots such as `.local-evidence` and `.local-workspaces`. |
+| User and tooling | Configured XDG config, data, state, cache and runtime roots, tool indexes, environments, package caches, installed copies, credential-store references and custom paths. |
+| Runtime and scratch | Configured temp roots, `$TMPDIR`, `/tmp`, `/var/tmp`, runtime directories, controller staging, sockets, PID files and active owners. |
+| Services and containers | Databases, media, uploads, logs, spools, Podman storage, named volumes, bind mounts and writable layers. Map each container path to its backing location and host. |
+| Recovery and mounts | Backups, snapshots, exports, independent comparison data, ownership receipts, protected inputs, mounted disks, network shares and Windows-backed paths under WSL. |
+
+Distinguish documented target paths from observations on the workstation. A
+local mount may expose remote data. Record configured but unresolved locations
+without connecting to a target or mounting storage. Establish whether an item
+is active, shared, reproducible, the sole required copy, or subject to retention.
+Keep historical evidence and consumed artifacts intact. For misplaced required
+inputs, identify a durable owner and verify replacement content through the
+actual consumer before proposing retirement of a working copy.
+
+## Report decisions
+
+For a documentation-only review, use the documentation disposition table above.
+For a whole-project review, give the scope, revision and baseline, then return two linked tables. Use short
+location IDs to connect the findings to the inventory.
+
+| Location ID and path or expression | Host or mount | Data, writer and readers | Owner and lifecycle | Evidence and status |
+| --- | --- | --- | --- | --- |
+
+Mark each location observed, configured but unverified, or inaccessible. Record
+which surfaces were checked, those with no project-linked evidence, and any
+limits on access, search coverage or attribution. Sanitize private identifiers
+for the report's audience.
+
+| Priority, tier and candidate | Location ID | Disposition | Evidence and consumers | Benefit, risk and recovery | Smallest confirming check |
+| --- | --- | --- | --- | --- | --- |
+
+Use remove, repair, simplify, consolidate, relocate, retain or investigate. Rank by expected
+benefit, strength of evidence, consequence of error and recoverability. Only
+estimate reclaimable bytes from measurements that account for shared extents,
+links and duplicate paths. Where ownership or an external consumer is unknown,
+state what evidence would settle the decision. Finish with ordered proposed
+actions and the retention conditions each depends on. Execution requires a
+separately scoped request.
+
+## Classify findings and agree on scope
+
+| Tier | Typical change | What justifies it |
+| --- | --- | --- |
+| T1 — verified removal | Retire an unused file or abandoned experiment | Consumer, retention and recovery checks support deletion. |
+| T2 — isolated fix | Repair a misleading test or stale lint suppression | The contract and focused verification are known. |
+| T3 — focused refactor | Simplify a module or consolidate duplicate behavior | A caller trace and tests cover the behaviors to preserve. |
+| T4 — architectural change | Move responsibility across modules or extract a component | The owner agrees on the boundary and affected consumers. |
+
+Give an effort estimate where evidence supports it. Present findings and owner
+decisions before settling implementation scope. Ask which uncertain features
+must stay and which larger changes are worth pursuing. Put verified removals
+and isolated fixes ahead of broader refactors when dependencies permit.
+Reassess if the proposed cleanup adds layers, new files or a long migration:
+identify the concrete maintenance or correctness benefit before recommending it.
+
+For separately authorized implementation, confirm the baseline still describes
+the working state. Apply one independently verifiable change at a time. After
+each significant change, run affected tests and build/lint checks, compare
+warnings with baseline, and stop on a regression. Isolate or undo only the
+affected change while preserving other work. Commit verified changes when
+commits are in scope. The audit itself ends with the findings and proposed checks.

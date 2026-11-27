@@ -149,6 +149,24 @@
       },
       "qualification": "evals/change-control/qualification.md"
     },
+    "project-cleanup-audit": {
+      "observation_date": "2026-11-27",
+      "source_directory": "skills/project-cleanup-audit",
+      "installed_directory": "$HOME/.agents/skills/project-cleanup-audit",
+      "source_state": "Reviewed working tree on base 51542a16dabebcfbb4d583e087b233fa407a8b01. File hashes identify the installed revision.",
+      "source_matches_installed": true,
+      "files": {
+        "SKILL.md": "e2d017a7fb7e64c086cfed85ed03421b4fd6a6bf2a9a2c13926f01494807882d",
+        "references/nautobot.md": "bc31b359fb3ec2acb9407e3e695e3cf12d35cc8e50cc211460d3e2540177d4ca"
+      },
+      "discovery": {
+        "client": "Ubuntu/WSL Codex CLI",
+        "version": "codex-cli 0.172.0",
+        "enabled": true,
+        "load_errors": []
+      },
+      "qualification": "evals/project-cleanup-audit/qualification.md"
+    },
     "book-to-skill": {
       "observation_date": "2026-11-17",
       "source_directory": "skills/book-to-skill",

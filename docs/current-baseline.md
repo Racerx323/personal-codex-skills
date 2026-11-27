@@ -169,10 +169,16 @@ include missing completion status, supported by
 [one inconsistent behavioral finding](../evals/issues/clear-writing/unsupported-completion.json).
 It does not establish a deterministic skill defect.
 
-Historical evidence remains only for that behavioral issue,
-[unresolved storage findings](storage-issues.md), and
+Historical evidence remains for that behavioral issue and
 [the plugin-creator cache conflict](plugin-creator-cache-refresh.md).
 The former LikeC4 recursive-selector contradiction is corrected in the current
 references and covered by computed-membership tests; its old finding is removed.
 Current source hashes and private rollback metadata are maintained separately
 from obsolete installation reports.
+
+## Project cleanup audit
+
+The local Ubuntu installation matched the two files in the reviewed source
+bundle. Fresh CLI discovery listed the personal skill once, enabled, with
+zero load errors. See the [operator guide](project-cleanup-audit.md) and
+[qualification cases](../evals/project-cleanup-audit/qualification.md).

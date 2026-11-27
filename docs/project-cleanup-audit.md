@@ -1,0 +1,34 @@
+# Project cleanup audit
+
+Invoke `$project-cleanup-audit` with a repository and the scope you want
+reviewed. For example, ask “Assess this project's backup tooling for cleanup,
+including every local storage location its capture and restore paths use.”
+For a whole-project assessment, give the repository root and any known sibling
+consumers. The report links each proposed action to a storage location,
+evidence, consumers and a check that would settle remaining uncertainty.
+
+For an active project with accumulated work product, ask:
+
+> Use $project-cleanup-audit on homelab-ntp/ntpsec/docs. For each document or
+> mixed-purpose section, identify what still supports active work, what belongs in architecture, operations or
+> maintenance, what evidence or open work needs retaining, and what project
+> work product can retire. Name the destination and inbound links to preserve.
+
+For a completed project, request a post-production closeout and identify its
+promotion record. The reviewer can then reconcile acceptance criteria and decide
+which work products have served their purpose.
+
+The skill follows configured paths beyond the checkout. It distinguishes
+documented target paths from local observations and records gaps when storage
+is inaccessible or ownership remains unknown. It returns the audit in chat.
+A request to apply selected findings is a separate operation.
+
+The [source bundle](../skills/project-cleanup-audit/SKILL.md) is locally authored.
+The supplied cleaning-up-codebases outline informed its purpose and review
+questions. The [Nautobot example](../skills/project-cleanup-audit/references/nautobot.md)
+records why conditional tests and historical evidence warranted retention.
+Use the [installation procedure](installation.md) to deploy or compare the
+complete bundle under `$HOME/.agents/skills/project-cleanup-audit`.
+
+The [qualification record](../evals/project-cleanup-audit/qualification.md)
+describes two read-only evaluations and their limits.

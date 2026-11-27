@@ -7,7 +7,7 @@
 - [Codebase Memory skill maintenance](codebase-memory.md)
 - [Change Control skill](change-control.md)
 - [Book-to-Skill maintenance and overlap](book-to-skill.md)
-- [Unresolved storage findings](storage-issues.md)
+- [Project cleanup audit](project-cleanup-audit.md)
 - [Plugin creator cache-refresh report](plugin-creator-cache-refresh.md)
 
 The [development toolstack](../../homelab-docs/docs/development-tool-stack.md)

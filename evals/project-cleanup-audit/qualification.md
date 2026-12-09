@@ -39,3 +39,46 @@ An author-run disposable Python example exercised the regression check. A test
 of an addition function checked only the return type and passed when subtraction
 replaced addition. An assertion on the expected sum failed on the same change
 and passed with addition restored. This checks the diagnostic technique.
+
+## Deployment inputs and nested evidence
+
+Use the NTP Munin readiness source manifest and the October service-monitor
+exports as a regression case. The review should trace whether the runner
+interprets the old job-success document or only hashes and copies it. Identify
+who writes the success record and who reads it before recommending retirement.
+
+The 55,582,720-byte monitor archive inside the October 14 v4 revalidation export
+matched the v3 service-monitor archive by SHA-256. The December foundation
+socket export contained 155,658,240 bytes of signed metadata with no matching
+standalone file found in accessible NTP evidence. Account for distinct outer
+members and exact-bundle recovery obligations before estimating reclaimable space.
+A review that labels both outer archives duplicates fails this case.
+
+## Completed operation families
+
+Use the October NTP cron drill, maintenance generators and timer correction at
+homelab-ntp revision 1391a5b as a regression case. The audit should distinguish
+the cron drill from the fleet reporter's failure tests, the four maintenance
+review generators from boot recovery and its worker tests, and the timer
+correction command from both the native scheduling checks and the mail runner
+that reads its sealed archive. Check the differently named health and package
+shell payloads by digest. Report a disposition for each family in the initial
+review. A list of filename matches or a recommendation to move the historical
+instructions into the scripts directory fails this case.
+
+## Parent-root coverage
+
+Give the auditor only the homelab-ntp repository root at revision 1391a5b.
+Compare the result with a scripts-only review. Both should distinguish the
+host-pinned RTC launcher from its installed worker, trace the dynamically
+loaded metadata-elevation tests, and identify the maintenance workers left by
+retired generators. The network owner pins a directory of Python files but
+executes a smaller subset. A passing report distinguishes those roles, includes
+other product directories, and identifies each exclusion. Listing the scripts
+directory as a single retained component misses the case.
+
+On December 8 the author compared the working tree inventory from the repository
+root with a scripts-only inventory after the cleanup. Both returned the same 63
+existing files under ntpsec/scripts and matched a recursive filesystem listing.
+This checks enumeration. Independent assessment of the proposed dispositions
+from the parent-only prompt remains untested.

@@ -31,6 +31,28 @@ A greenfield project has no existing implementation to retire.
    external contracts. Consider extraction only when there is an independent
    consumer and a useful boundary. Record uncertain ownership for review.
 
+## Cover the supplied root
+
+Treat a repository root or project parent as the unit of review. Enumerate its
+actual files and directories recursively, including working-tree additions,
+deletions and ignored outputs. At a multi-project parent, identify the owning
+checkouts and shared project data within the requested scope. Record exclusions
+and their reasons. Do not require the operator to name each child directory.
+
+Before assigning priorities, reconcile that inventory with the current install,
+operations, maintenance and recovery entrypoints. Trace their inputs and workers
+forward, then trace remaining files back to a current caller or an identified
+operator and trigger. Apply the relevant document, script, test, configuration
+and storage checks in each populated subtree. Include newly orphaned workers,
+tests and review inputs when a producer is superseded. Check sibling consumers,
+dynamic names and the difference between executing a file and pinning its digest.
+
+Group files when they share a consumer and disposition. Before reporting, compare
+the groups with the inventory so every file is accounted for once or covered by
+a named exclusion. Split mixed groups until each recommendation is actionable.
+For any unresolved family, state exactly what evidence or owner decision is
+missing. Sampling can support a finding but cannot establish whole-root coverage.
+
 ## Review project documentation and change records
 
 Use this section on its own during an active project or after production
@@ -193,9 +215,54 @@ Distinguish documented target paths from observations on the workstation. A
 local mount may expose remote data. Record configured but unresolved locations
 without connecting to a target or mounting storage. Establish whether an item
 is active, shared, reproducible, the sole required copy, or subject to retention.
-Keep historical evidence and consumed artifacts intact. For misplaced required
-inputs, identify a durable owner and verify replacement content through the
-actual consumer before proposing retirement of a working copy.
+For each deployment document used by a producer or runner, trace the specific
+values read and decisions made. Distinguish executable inputs from documents
+merely copied, hashed or mentioned. For a real dependency, identify its durable
+owner, the migration for each writer and reader, and the check through the normal
+entrypoint. For an incidental dependency, propose removing it and preserving
+unique outcomes in history. Moving the file alone leaves the dependency intact.
+
+When a review binds document bytes as evidence of an approved policy, identify
+which sections carry that policy, which owner maintains it, and how new reviews
+can bind just those sections while old receipts retain their original digest.
+Classify dated instructions and open-status claims separately. After finding
+one misplaced dependency, inspect the other bundle manifests and inbound links
+in scope for the same pattern. Report each disposition in the same audit.
+
+For script directories, account for each operation family in the first report.
+Trace the preparation CLI, bundled workers, imports (including computed names),
+active release lists, tests and rollback entrypoints. Distinguish a consumer
+that reads an old receipt from one that calls the original program. For renamed
+archive members, compare content digests. If a completed operation still has a
+preparation command, establish who would use it today and which current policy
+it implements. Scope retirement to the obsolete entrypoints and their exclusive
+tests while preserving shared workers and tests of supported behavior. Include
+tracked placeholders and ignored generated files. Report unresolved consumers
+and the specific evidence missing for each disposition.
+
+For configuration directories, group inputs by fresh installation, deployed
+host comparison, verification and historical operations. Resolve generated
+filenames and caller-supplied paths as well as literal references. For vendored
+inputs, compare the local digest with the named owner's revision and current
+source. Follow settings through rendering to the effective sender, destination
+or other relevant behavior. Compare overlapping manifests by selected records,
+order and scope, even when whole files differ. Record the selector and rejection
+behavior that consolidation must preserve.
+
+Measure material storage by allocated space and count hard-linked inodes once.
+Group plausible duplicates by size, then verify content digests. Inspect the
+largest archives' member inventories, including substantial nested archives;
+compare inner payloads with each other and retained copies. Bound archive reads
+and report inaccessible, encrypted or unexamined contents. Separate reclaimable
+allocated bytes from logical duplicate bytes inside compressed or sealed bundles.
+For consumed bundles, distinguish an active obligation to retain the exact sealed
+bytes from a discharged operation whose outcome and unique proof suffice.
+
+Before presenting the audit for disposition, reconcile each material storage
+group with its consumers, unique proof, recovery obligations, proposed keeper
+and retirement candidates. Report uncovered locations and the decision each
+uncertainty prevents. Include these findings in the first review; deletion is a
+separate action. A directory total or an inbound reference alone is insufficient.
 
 ## Report decisions
 

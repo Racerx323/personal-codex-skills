@@ -5,7 +5,7 @@ reviewed. For example, ask “Assess this project's backup tooling for cleanup,
 including every local storage location its capture and restore paths use.”
 For a whole-project assessment, give the repository root and any known sibling
 consumers. The report links each proposed action to a storage location,
-evidence, consumers and a check that would settle remaining uncertainty.
+evidence, consumers and a check that would settle remaining uncertainty. Supply the parent once. The reviewer inventories its subtrees and follows install, maintenance, operations and recovery callers across directory boundaries. Each file needs a disposition or a documented exclusion.
 
 For an active project with accumulated work product, ask:
 

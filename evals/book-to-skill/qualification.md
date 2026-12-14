@@ -1,6 +1,6 @@
 # Book-to-Skill qualification
 
-Observation date: November 17, 2026. Scope: Ubuntu/WSL personal Codex adaptation
+Observation date: December 14, 2026. Scope: Ubuntu/WSL personal Codex adaptation
 of upstream commit `e7bb659d3261491c8b28793dcb9102fa64a46c22`.
 
 ## Source and runtime evidence
@@ -13,7 +13,7 @@ documents and native/optional reader implementations are separate trust inputs.
 Run `python3 evals/book-to-skill/verify_runtime.py --report evals/book-to-skill/runtime.json`
 from the owning repository. The [runtime results](runtime.json) cover synthetic
 Markdown and EPUB extraction, actual PDF/DOCX conversion through the selected
-or required MarkItDown shim, mocked dispatch for all covered Office extensions, private
+or required standalone wrapper, mocked dispatch for all covered Office extensions, private
 permissions and source fingerprints, rejected source changes, blocked dependency
 installation, stale/symlink workdirs, incomplete EPUB/batch failures, disabled PDF
 sidecars, non-execution of injected source text, and passing/failing scanner and
@@ -24,7 +24,7 @@ ordered PDF fallback and Docling-failure tests, first-five-page probes, and a
 real image-only PDF that stops before extraction with manual OCR guidance.
 [Preferred-reader results](runtime-preferred-readers.json) exercise real pypdf
 and EbookLib/BeautifulSoup in an isolated temporary environment;
-[PDFMiner results](runtime-pdfminer.json) use the existing managed runtime
+November [PDFMiner results](runtime-pdfminer.json) used the then-managed runtime
 read-only. The default interpreter has no optional PDF parsers; its missing-tool
 messages and explicit MarkItDown path are tested. Its actual scan test is skipped
 there and passes in both reader-enabled environments. Poppler and Docling are
@@ -33,9 +33,11 @@ not qualified. No production dependency was installed or OCR command executed.
 
 The scanner was checked with clean content, an instruction-override finding, and
 an incomplete symlink input. These checks establish the tested detection and
-status behavior, not general prompt-injection resistance. Legacy binary Office
-formats and PowerPoint/Excel files were not converted end to end. Calibre is
-absent, so MOBI/AZW conversion is unavailable until separately provisioned.
+status behavior. December 14 synthetic CLI checks recovered the expected text
+and `project-markitdown` metadata from PDF, DOCX, PPTX, XLS and XLSX.
+Directory and glob checks reported DOC and PPT conversion requirements. An
+escaping DOCX symlink failed without metadata. The new collection case is
+author-reviewed. Calibre conversion remains unqualified.
 
 ## Behavioral cases and limitations
 
@@ -69,7 +71,7 @@ Installation and fresh CLI discovery are recorded in
 [installation.json](installation.json). Existing personal and managed skills,
 workspace instructions, and Codex configuration are protected by before/after
 hash comparison. Rollback rehearsal returns a non-discoverable candidate copy to
-the absent baseline; it does not test every client's cached skill state.
+the previous installed baseline; it does not test every client's cached skill state.
 
 The first sandboxed app-server attempt failed with a read-only filesystem startup
 error. A metadata-only invocation outside the sandbox successfully checked both

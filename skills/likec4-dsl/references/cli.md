@@ -137,3 +137,24 @@ Format LikeC4 source files in-place.
 ```bash
 bunx likec4 format [workspace]
 ```
+
+## Warnings and changes
+
+Use `likec4 validate --json --no-layout --max-warnings 0` for a strict
+warning check when requested. Inspect the exit status and warning counts
+even with zero errors. Preserve the project's existing CI threshold.
+For `diff` and `safe-delete`, follow the [preview procedure](diffs.md).
+
+## Experimental application settings
+
+Check `likec4 build --help` for `--app-config` first. The application file
+`likec4.app.config.ts` also supports mts, cts, js, mjs and cjs extensions.
+Look in the project and working directories. Inspect executable settings
+before use. Application settings cover the UI, base path, server and build
+output. Keep model discovery and style defaults in the
+[project configuration](configuration.md).
+
+Build, serve, preview, PNG/JPG export and React or web component generation
+can consume application settings. Explicit flags take precedence. Paths
+resolve relative to the settings file. Use `--app-config <file>` to select
+it or `--no-app-config` to ignore it when the command supports those flags.

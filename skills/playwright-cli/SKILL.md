@@ -15,7 +15,11 @@ project's existing toolchain. If a command or browser runtime is missing, report
 the exact failure and propose the scoped installation; do not silently install
 or upgrade global packages. Consult Context7 for current CLI documentation.
 
-For an isolated test, choose a unique task session and an ephemeral profile:
+For an isolated test, choose a unique task session and an ephemeral profile.
+Start from an owner-private task directory outside the repository. Set
+`PLAYWRIGHT_MCP_OUTPUT_DIR` or the launch config's `outputDir` there before
+opening the session. Check the actual output paths. Pass the same explicit
+session name on every command. Examples use placeholder names and targets.
 
 ```bash
 playwright-cli -s=task-name open http://127.0.0.1:8000
@@ -32,6 +36,10 @@ persistent data as routine cleanup. Delete only identified task-owned artifacts
 when their retention requirements permit it.
 
 ## Interact and verify
+
+Check both the command exit status and the response for errors such as
+`### Error`. Verify the intended page state independently. Use structured
+output for machine checks and keep raw responses private.
 
 Take a snapshot and use its current element references or verified locators.
 After navigation or a state change, refresh stale references. Check the actual
@@ -61,7 +69,7 @@ See [storage state](references/storage-state.md) before exporting or reusing it.
 - [Commands](references/commands.md): interaction, snapshots, navigation, tabs, emulation, and cleanup syntax.
 - [Sessions](references/session-management.md): named sessions, attachment, and ownership-aware cleanup.
 - [Storage](references/storage-state.md): cookies, storage, and private state artifacts.
-- [Request mocking](references/request-mocking.md): scoped network fixtures.
+- [Request mocking](references/request-mocking.md): scoped network fixtures, route diagnostics and targeted cleanup.
 - [Running code](references/running-code.md): evaluated scripts and execution scope.
 - [Test generation](references/test-generation.md), [Playwright tests](references/playwright-tests.md): assertions and test authoring.
 - [Tracing](references/tracing.md), [video](references/video-recording.md): evidence collection.

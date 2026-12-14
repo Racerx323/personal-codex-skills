@@ -2,7 +2,7 @@
 
 These examples are syntax references. Apply the entrypoint's session ownership,
 user authorization, and artifact rules to every command. Use a task-owned named
-session; unqualified examples target the default session.
+session; add `-s=task-id` throughout or set `PLAYWRIGHT_CLI_SESSION` in a task-local shell.
 
 ## Core
 
@@ -101,7 +101,7 @@ playwright-cli state-load /absolute/private/task/auth.json
 # Cookies
 playwright-cli cookie-list
 playwright-cli cookie-list --domain=example.com
-playwright-cli cookie-get session_id
+playwright-cli cookie-get synthetic
 playwright-cli cookie-set session_id abc123
 playwright-cli cookie-set session_id abc123 --domain=example.com --httpOnly --secure
 playwright-cli cookie-delete session_id
@@ -129,7 +129,7 @@ playwright-cli route "**/*.jpg" --status=404
 playwright-cli route "https://api.example.com/**" --body='{"mock": true}'
 playwright-cli route-list
 playwright-cli unroute "**/*.jpg"
-playwright-cli unroute
+playwright-cli unroute "https://api.example.com/**"
 ```
 
 ## DevTools
@@ -165,18 +165,29 @@ playwright-cli highlight e5 --hide
 playwright-cli highlight --hide
 ```
 
+## Output controls in 0.1.26
+
+Run examples in a private task directory. Use `--format=string` for plain
+text and `--format=json` for intentional JSON serialization. Take transparent
+PNG or WebP screenshots with `--omit-background` where supported. It does
+not apply to JPEG or Firefox. Opaque page styles may still cover the canvas.
+
+```bash
+playwright-cli -s=task-id eval "document.title" --format=string --filename=title.txt
+playwright-cli -s=task-id screenshot --omit-background --filename=page.png
+```
+
 ## Raw output
 
 The global `--raw` option strips page status, generated code, and snapshot sections from the output, returning only the result value. Use it to pipe command output into other tools. Commands that don't produce output return nothing.
 
 ```bash
-playwright-cli --raw eval "JSON.stringify(performance.timing)" | jq '.loadEventEnd - .navigationStart'
-playwright-cli --raw eval "JSON.stringify([...document.querySelectorAll('a')].map(a => a.href))" > links.json
+playwright-cli --raw eval "performance.timing" | jq '.loadEventEnd - .navigationStart'
+playwright-cli --raw eval "[...document.querySelectorAll('a')].map(a => a.href)" > links.json
 playwright-cli --raw snapshot > before.yml
 playwright-cli click e5
 playwright-cli --raw snapshot > after.yml
 diff before.yml after.yml
-TOKEN=$(playwright-cli --raw cookie-get session_id)
 playwright-cli --raw localstorage-get theme
 ```
 
@@ -210,8 +221,8 @@ playwright-cli open --profile=/path/to/profile
 playwright-cli attach --extension=chrome
 
 # Connect to a running Chrome or Edge by channel name
-playwright-cli attach --cdp=chrome
-playwright-cli attach --cdp=msedge
+playwright-cli attach --cdp=remote-debugging://chrome
+playwright-cli attach --cdp=remote-debugging://msedge
 
 # Connect to a running browser via CDP endpoint
 playwright-cli attach --cdp=http://localhost:9222
@@ -223,9 +234,7 @@ playwright-cli open --config=my-config.json
 playwright-cli close
 # Detach from an attached browser (leaves the external browser running)
 playwright-cli -s=msedge detach
-# Delete user data for the default session
-# Only after proving the default profile belongs to this task:
-playwright-cli delete-data
+
 ```
 
 ## URLs with `&` on Windows

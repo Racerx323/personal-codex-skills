@@ -78,24 +78,166 @@
     },
     {
       "repository": "https://github.com/likec4/likec4",
-      "comparison_commit": "33dbc2d34c399a99daf96e92fc28fe5d280a7fd5",
+      "comparison_commit": "2339a2bdf00ab0054ad3c9ac22cc4d09236cd21b",
       "original_install_commit": null,
       "installed_source": "https://likec4.dev/.well-known/agent-skills/likec4-dsl.tar.gz",
       "license": "MIT",
       "source_path": "skills/likec4-dsl",
       "installation_guide": "homelab-docs/docs/likec4-installation-and-configuration.md",
-      "documented_install_command": "npx skills add https://likec4.dev/ --skill likec4-dsl --agent codex --global --yes"
+      "documented_install_command": "npx skills add https://likec4.dev/ --skill likec4-dsl --agent codex --global --yes",
+      "tag": "v1.61.1",
+      "files": [
+        {
+          "path": "skills/likec4-dsl/SKILL.md",
+          "sha256": "0d20435af41d0a8d9d690f217f6a200b27f183d9508435dd53bc13137fdef16b"
+        },
+        {
+          "path": "skills/likec4-dsl/evals/evals-public.json",
+          "sha256": "f46d77ef8cff3c7f6963a82a4b5274d7942b5d5fcaa6f84128f90a4c6fd5a997"
+        },
+        {
+          "path": "skills/likec4-dsl/evals/grading-spec.json",
+          "sha256": "fca508f3287089ce34eb4dc98581e5d705c7d1d643c21d51c52212c5843acb38"
+        },
+        {
+          "path": "skills/likec4-dsl/references/cli.md",
+          "sha256": "4f70a3aecfff4f845ac0c35d0fa18849b96b20c1dd0624143e527a2a762a8fc6"
+        },
+        {
+          "path": "skills/likec4-dsl/references/configuration.md",
+          "sha256": "a29d97a96c44351eaa31fbbffae4b73dc80a861042d5ff1848e0d9e77c0c00c3"
+        },
+        {
+          "path": "skills/likec4-dsl/references/deployment.md",
+          "sha256": "eca230b1607bab4fe7730ae73f889686021b500b8f289eec76e369a2902512a2"
+        },
+        {
+          "path": "skills/likec4-dsl/references/diffs.md",
+          "sha256": "121fcb221e9028fe0d4b61aa658c882a5bde2b3c4159411901b709013e4402e9"
+        },
+        {
+          "path": "skills/likec4-dsl/references/dynamic-views.md",
+          "sha256": "96ae1a9f9a09b80a12eb60c963843cd9a71e07600a30ee6925915bd89426c828"
+        },
+        {
+          "path": "skills/likec4-dsl/references/examples.md",
+          "sha256": "a2c27f6e4e3b817a432d1c815ba416ef857c5bcd40f5f793eb211b369582d11f"
+        },
+        {
+          "path": "skills/likec4-dsl/references/identifier-validity.md",
+          "sha256": "c221b1ac6c1cb24d357afc7e8ecd6b06246b01eb4dc9b7a919f1745e3b8fe414"
+        },
+        {
+          "path": "skills/likec4-dsl/references/include-predicates-wildcards.md",
+          "sha256": "f3d21d42e1f5a54a3a8170bbdeb3163e80c759e2fcc577fbff56f8c1d1b22c08"
+        },
+        {
+          "path": "skills/likec4-dsl/references/model.md",
+          "sha256": "919730e742aefe63f10f1a3ed2ea2628a4a291bd22d56d9fd578f5966a83e348"
+        },
+        {
+          "path": "skills/likec4-dsl/references/specification.md",
+          "sha256": "fe9ef61842b9a8ce90f019f0e4627d9b4347d995f4563b0eaa478a91f637a924"
+        },
+        {
+          "path": "skills/likec4-dsl/references/troubleshooting.md",
+          "sha256": "ec913eb662b77968102bb5eae8eb0a3a3a7c4a07d04537b4c803d2abadffa11e"
+        },
+        {
+          "path": "skills/likec4-dsl/references/views.md",
+          "sha256": "f910d97fb2ddb2527ff84bb3389804ff0f5cb7fb692bf6169f80090d7763a623"
+        },
+        {
+          "path": "skills/likec4-dsl/references/predicates.md",
+          "sha256": "cf4eb07094f03cacfce24ead191f2318d0174b552c0abd567c0e646b1a53a5d8"
+        },
+        {
+          "path": "skills/likec4-dsl/references/relationships-bidirectional.md",
+          "sha256": "3884da5c9d1ee961b72659eb1f5143db2849a17aac9c681182c6a27c438da64f"
+        },
+        {
+          "path": "skills/likec4-dsl/references/style-tokens-colors.md",
+          "sha256": "12637c777840ee7e722c37be069d187f869124b10dd82b9911f2ece666b36f33"
+        },
+        {
+          "path": "skills/likec4-dsl/references/bridge-leanix-drawio.md",
+          "sha256": "920a338bea6ffb1a6acc282e0898a53300ed01eb431b077600f7d4c640d84d57"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "536b1e1c961552038f0bda5c755fff467883f914c21535c5d20a7f08c2a5ead2"
+        }
+      ]
     },
     {
       "repository": "https://github.com/microsoft/playwright-cli",
-      "comparison_commit": "b85c7a736bb473bf55b584e54a09ffa698d6d871",
+      "comparison_commit": "9d4d8e9a9070b2cb3438e64477b2f2674f52bce0",
       "original_install_commit": null,
-      "comparison_package": "@playwright/cli 0.1.22",
-      "license": "Apache-2.0"
+      "comparison_package": "@playwright/cli 0.1.26",
+      "license": "Apache-2.0",
+      "tag": "v0.1.26",
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "2b83bb5c9b8ad84816fdb27709136b6cbf064a65cd4eff71c985c1c80fe42567"
+        },
+        {
+          "path": "skills/playwright-cli/SKILL.md",
+          "sha256": "5496dc89594cae778ee7b06d96a7ad494419e1d6a7cbead885737da4840f683b"
+        },
+        {
+          "path": "skills/playwright-cli/references/session-management.md",
+          "sha256": "227cb426f0f8aa4421917140dcb7631a621b15181584a38cf5b11ababf895b9e"
+        },
+        {
+          "path": "skills/playwright-cli/references/storage-state.md",
+          "sha256": "71e90f774b5a7d61367f2336940f30be7c5693d43197b63d1154634b99ae5045"
+        },
+        {
+          "path": "skills/playwright-cli/references/running-code.md",
+          "sha256": "eac97e0b77e723f8b1d7b64f276f92efa72f74453f45a805352d27ea1853a495"
+        },
+        {
+          "path": "skills/playwright-cli/references/request-mocking.md",
+          "sha256": "659d700e0bdf3aab40ae6cdfc2fc79448e442d60314594b68ebc2e80deb3a16c"
+        },
+        {
+          "path": "skills/playwright-cli/references/test-generation.md",
+          "sha256": "b9c5dda349a469b9abf9f10f3787135e6521f433f5743de399a164e14e76f7ce"
+        },
+        {
+          "path": "skills/playwright-cli/references/tracing.md",
+          "sha256": "4e397e16e6bd92d8696cb815c4ee6dc4ce0be1da9e760e261a9c30b44c7857c7"
+        },
+        {
+          "path": "skills/playwright-cli/references/video-recording.md",
+          "sha256": "3d20658567df37fdb35139a8a855e3d5595247aa5888daadd8635a1f56fcf5cd"
+        },
+        {
+          "path": "skills/playwright-cli/references/pr-attachments.md",
+          "sha256": "24b118e74598be72e73e24fe223d295b9099c85b1860a7c8f6e5690c9038fa2a"
+        },
+        {
+          "path": "skills/playwright-cli/references/element-attributes.md",
+          "sha256": "bf19aa4671e0a50a0fefa9c790f39124e803060eefe395042b723c29fcb7faa2"
+        },
+        {
+          "path": "skills/playwright-cli/references/playwright-tests.md",
+          "sha256": "c5b0719fef2cfdff50bd744051b2f9afc119775db4b48e9b2882c1cf3886797c"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "9a7110fc2d2f964038e5dc49128f908f29f47a574c961cba16085914e879cbda"
+        },
+        {
+          "path": "package.json",
+          "sha256": "13a9b3e3fd4e74943542b7872be364f0a5d4deca711d3aaf5c7a86d1af7f4b6b"
+        }
+      ]
     },
     {
       "repository": "https://github.com/paladini/harness-score",
-      "commit": "b8c3941ba49edcf69f973e26c1940dae487f7c7a",
+      "commit": "36ba47d7b06bf9e6c0bb2b03ddaf7a53201d4ea8",
       "license": "MIT",
       "adaptation": "skills/harness-engineering",
       "files": [
@@ -108,26 +250,43 @@
           "sha256": "9b6204cb9b892b768bf271216f1ace0457522feeb6a1f6842b4bfb1040a25de5"
         },
         {
+          "path": "PLUGINS-ROADMAP.md",
+          "sha256": "b0e15d67fc0b98b5d7e88e95e2261e41f9cf85cd6b3d2ea9e5aed79d2fa902f5"
+        },
+        {
           "path": "LICENSE",
           "sha256": "be1d3eca5498400987f757984f1159378001f520ec4badf9324902d1d6e26aa1"
+        },
+        {
+          "path": "packages/cli/CHANGELOG.md",
+          "sha256": "4dcb6833aa945e7e8b3d62045c76047c7a633682141bf94be8a9be8245ed04c2"
+        },
+        {
+          "path": "packages/cli/REFERENCE-CHECK.md",
+          "sha256": "aba240e8a97099bf0b9c9453eb06fc7c3687d3540c79cb1973f07a60ff8eedca"
+        },
+        {
+          "path": "packages/cli/src/config.ts",
+          "sha256": "5d572a57071aedc5e8c6b241d2b8c7b5dee02ff28699939b5f52ee4677d87745"
         }
-      ]
+      ],
+      "tag": "v1.12.5"
     },
     {
       "repository": "https://github.com/DeusData/codebase-memory-mcp",
-      "commit": "a7158ac2f48ca646b4527341b76f930f2aeff87e",
-      "tag": "v0.12.1",
+      "commit": "297cc707df4ec53f54e3abfe4e73713f545602a4",
+      "tag": "v0.13.0",
       "license": "MIT",
       "adaptation": "skills/codebase-memory",
       "source_embedding": "src/cli/cli.c: skill_content",
       "files": [
         {
           "path": "src/cli/cli.c",
-          "sha256": "4d5cad983f2af5d9b9fd23c1ff8f5827cef830b84e1a0119a11cbf25a80c53aa"
+          "sha256": "1ccd51727aa2b478a525219b94705f5eb08dee54ac3c30377f17858eac56ee08"
         },
         {
           "path": "docs/CONFIGURATION.md",
-          "sha256": "88baacfdea5f41ac5920721b93b80534a0d7634ff9ce37430dbe4ebe5894e5da"
+          "sha256": "da0d46e7b807c96037d451d24e9725b2000531e8639dcc93723b012ab591f4ea"
         },
         {
           "path": "LICENSE",

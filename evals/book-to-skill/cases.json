@@ -88,5 +88,14 @@
       "Prefer EbookLib plus BeautifulSoup when importable in the selected interpreter.",
       "Fall back to stdlib if the preferred reader is unavailable or unsuccessful; preserve reading order."
     ]
+  },
+  {
+    "id": "standalone-project-reader",
+    "request": "Distill a project folder containing DOCX, PPTX, XLS, XLSX, legacy DOC and PPT, and a link to an outside DOCX.",
+    "criteria": [
+      "Use project-markitdown from the owning project for the four supported Office formats.",
+      "Reject the outside link. Ask for DOCX and PPTX copies of legacy files.",
+      "Report omitted sources and do not claim full coverage."
+    ]
   }
 ]

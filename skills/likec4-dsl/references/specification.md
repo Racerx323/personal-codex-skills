@@ -31,11 +31,13 @@ specification {
     // same properties and styles as element kind
   }
 
-  // Define relationship kind with default properties and styles
+  // Put relationship defaults directly on the kind. A nested style block is invalid.
   relationship IDENTIFIER {
     technology "default tech for this relationship kind"
     description "default description for this relationship kind"
-    style { ... }          // default style for this relationship kind
+    color amber
+    line dashed
+    head diamond
   }
 
   // Define a custom named color token

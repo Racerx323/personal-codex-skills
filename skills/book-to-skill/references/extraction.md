@@ -9,7 +9,7 @@ python3 "$HOME/.agents/skills/book-to-skill/scripts/extract.py" --check
 python3 "$HOME/.agents/skills/book-to-skill/scripts/extract.py" "/absolute/path/book.epub"
 python3 "$HOME/.agents/skills/book-to-skill/scripts/extract.py" "/absolute/path/book.pdf" --mode technical
 python3 "$HOME/.agents/skills/book-to-skill/scripts/extract.py" "/absolute/path/book.pdf" --mode text
-python3 "$HOME/.agents/skills/book-to-skill/scripts/extract.py" "/absolute/path/book.pdf" --pdf-tool markitdown
+python3 "$HOME/.agents/skills/book-to-skill/scripts/extract.py" "documents/book.pdf" --pdf-tool markitdown
 ```
 
 The helper accepts explicit local files, directories, and quoted globs. Review
@@ -23,8 +23,9 @@ order; explicit source order is preserved and duplicate paths are removed.
 | --- | --- |
 | Technical PDF | Docling first; if missing, empty, or failed, warn and use the text chain |
 | Text-heavy PDF | pdftotext (Poppler), then pypdf, then pdfminer.six; use the first successful reader |
-| PDF with explicit MarkItDown choice | Headroom MarkItDown shim; do not silently change the selected reader |
-| DOC/DOCX, PPT/PPTX, XLS/XLSX | Required Headroom MarkItDown shim |
+| PDF with explicit MarkItDown choice | `project-markitdown`; do not silently change the selected reader |
+| DOCX, PPTX, XLS, XLSX | Required `project-markitdown` |
+| DOC, PPT | Request a DOCX or PPTX copy. Report any omissions in a collection. |
 | EPUB | Existing EbookLib/BeautifulSoup, or bundled standard-library ZIP/HTML fallback |
 | HTML | Existing trafilatura, BeautifulSoup, or standard-library HTML parser |
 | RTF | Existing striprtf, or bundled fallback |
@@ -61,7 +62,7 @@ may lose structure; report that limitation before generating a technical skill.
 
 If explicitly selected MarkItDown or the required Office reader fails, report
 the error and stop that source. Do not silently switch readers, install packages,
-or change managed reader configuration. Your explicit PDF workflow overrides the
+or change reader configuration. Your explicit PDF workflow overrides the
 general workspace MarkItDown rule only for this converter's PDF inputs.
 
 ## Scanned PDFs and the optional OCR step
@@ -84,11 +85,11 @@ first-page reader is available or all probes fail, report scan status as unknown
 and provide dependency/OCR guidance; do not claim that a scan was detected. The
 selected available PDF reader can still run, with the existing empty-text guard.
 
-The shim accepts one local path under its current directory. The adapter runs
-it from the resolved document's parent and passes the absolute filename as one
-argument. A document's contents never become shell code. Extraction can expose
-text to the model's normal provider; local parsing does not make model processing
-offline.
+Run from the owning project. The adapter passes one resolved path to
+`~/.local/bin/project-markitdown` and inherits the working directory.
+The wrapper rejects escaping symlinks and other paths outside that directory.
+Check `extraction_method` for `project-markitdown` after conversion.
+Local extraction can still send text to the model provider during analysis.
 
 ## Scratch data and failures
 

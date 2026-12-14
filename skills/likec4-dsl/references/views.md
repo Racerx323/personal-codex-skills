@@ -54,7 +54,7 @@ style ELEMENT_EXPRESSION, ... {
   // Apply style properties to elements matching the expressions
 }
 global style STYLE_GROUP_IDENTIFIER
-autoLayout TopBottom|BottomTop|LeftRight|RightLeft [rankSep] [nodeSep]
+autoLayout TopBottom|BottomTop|LeftRight|RightLeft [rankSep] [nodeSep] [spline|ortho]
 ```
 
 See [Predicates](./predicates.md) for more information on predicates and expressions.
@@ -175,7 +175,7 @@ customer -> frontend "places order" {
     Supports **Markdown** formatting.
   '''
   color red
-  navigateTo order-detail                // Link to another dynamic view
+  navigateTo order-detail                // Target an existing dynamic view
 }
 ```
 
@@ -305,3 +305,24 @@ dynamic view flow {
   style frontend { color muted }
 }
 ```
+
+## Edge routing
+
+Put `routing ortho` before view rules for right angles. Use `spline` for
+curves. Element, deployment and dynamic views support routing. Sequence
+diagrams ignore it.
+
+```likec4
+views {
+  view overview {
+    routing ortho
+    include *
+  }
+}
+```
+
+The view property wins over the routing argument of the last `autoLayout`
+rule, then `styles.defaults.view.routing` in project configuration, then
+the built-in `spline`. Setting both the property and the rule argument
+can produce a warning. Prefer a single setting. Inspect the rendered view
+before drawing conclusions about line crossings.

@@ -1,29 +1,32 @@
-# Request Mocking
+# Request mocking
 
-Intercept, mock, modify, and block network requests.
-
-## CLI Route Commands
+Use synthetic data in a task-owned browser. On 0.1.26, inspect
+`route-list` before adding a mock. Choose an exact, previously unused
+pattern and verify response content and hit counts. Use a distinct
+browser session when other handlers could overlap.
 
 ```bash
-# Mock with custom status
-playwright-cli route "**/*.jpg" --status=404
-
-# Mock with JSON body
-playwright-cli route "**/api/users" --body='[{"id":1,"name":"Alice"}]' --content-type=application/json
-
-# Mock with custom headers
-playwright-cli route "**/api/data" --body='{"ok":true}' --header="X-Custom: value"
-
-# Remove headers from requests
-playwright-cli route "**/*" --remove-header=cookie,authorization
-
-# List active routes
-playwright-cli route-list
-
-# Remove a route or all routes
-playwright-cli unroute "**/*.jpg"
-playwright-cli unroute
+playwright-cli -s=task-id route-list
+playwright-cli -s=task-id route "http://127.0.0.1:8000/data.json" --resource-type=fetch --body-file=/absolute/private/task/mock.json
+playwright-cli -s=task-id route "http://127.0.0.1:8000/blocked" --abort=timedout
+# Exercise the application, then inspect hits and errors.
+playwright-cli -s=task-id route-list
+playwright-cli -s=task-id unroute "http://127.0.0.1:8000/data.json"
+playwright-cli -s=task-id unroute "http://127.0.0.1:8000/blocked"
+playwright-cli -s=task-id route-list
 ```
+
+Choose at most one of `--body`, `--body-file`, `--abort` and `--upstream`.
+An abort simulates transport failure. Use `--status=503` to exercise an
+HTTP error response. A file supplies its content type by extension. Resource
+filters distinguish fetch from XHR or document traffic. Avoid forwarding
+requests to another origin or changing CORS unless explicitly requested
+for an authorized fixture. Check the installed help for version support.
+
+Remove only routes added by this task, even on failure. Never clear all
+routes as routine cleanup. Verify the original response after removal.
+Keep advanced examples below in disposable test contexts and unregister
+each handler when done.
 
 ## URL Patterns
 

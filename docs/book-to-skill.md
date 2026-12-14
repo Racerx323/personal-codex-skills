@@ -16,7 +16,7 @@ converter; it grants no rights to books or other supplied documents.
 | Harness Engineering | Skill quality as part of agent tooling | Audits repository harnesses; does not extract book knowledge |
 | Codebase Memory | On-demand retrieval of structured information | Queries live source graphs; book derivatives are snapshots with source references |
 | LikeC4 DSL and Playwright CLI | General use of reusable reference files | Domain workflows have no document-distillation duplication |
-| Headroom MarkItDown | Document-to-text extraction | Existing reader is reused for covered formats, not installed again |
+| Standalone MarkItDown | Document-to-text extraction | Existing reader is reused for covered formats, not installed again |
 
 Keep one maintained converter. Do not install upstream's entrypoint beside this
 adaptation, replace managed `skill-creator`, or generate another writing skill
@@ -36,8 +36,11 @@ $book-to-skill fold /absolute/path/new-notes.md into /absolute/path/existing-ski
 The helper is an extractor; the agent performs analysis and generation. No
 standalone pip CLI is installed. Automatic PDF extraction asks technical versus
 text-heavy: technical uses Docling first; text-heavy uses pdftotext, pypdf, then
-pdfminer.six. MarkItDown is also an explicit PDF option. Office input retains the
-existing required Headroom MarkItDown shim. EPUB prefers EbookLib plus
+pdfminer.six. Run from the owning project. DOCX, PPTX, XLS, XLSX and
+explicitly selected MarkItDown PDFs use the
+[guarded launcher](../../homelab-docs/docs/standalone-addons.md#local-document-conversion).
+Request DOCX or PPTX for legacy DOC or PPT. Recheck supported formats and
+the directory boundary whenever the launcher changes. EPUB prefers EbookLib plus
 BeautifulSoup, then the standard-library fallback. HTML, RTF, and text retain upstream extraction support;
 missing optional packages use available fallbacks. MOBI/AZW requires separately
 installed Calibre. See [extraction guidance](../skills/book-to-skill/references/extraction.md).
@@ -87,3 +90,11 @@ The [qualification](../evals/book-to-skill/qualification.md),
 [installation manifest](current-installation.json), and
 [change record](../changes/2026-11-17-book-to-skill/WORK.md) distinguish source checks,
 installation, client discovery, and unqualified model routing.
+
+## Reader recovery
+
+Check `scripts/extract.py --check` in the installed bundle. If the launcher
+is missing, follow [standalone recovery](../../homelab-docs/docs/standalone-addons.md#local-document-conversion)
+and test a known project file. The November bundle depends on a removed
+Headroom shim. Restoring that bundle alone leaves Office and explicit
+MarkItDown PDF extraction unavailable.

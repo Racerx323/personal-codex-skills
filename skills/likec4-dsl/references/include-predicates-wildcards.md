@@ -38,6 +38,13 @@ Use the actual model's fully qualified identifiers and declared kinds/tags.
 For example, `cloud._` is a conditional expansion, not a synonym for `cloud.*`.
 Test it against the elements already included in the view.
 
+Check the computed nodes as well as the predicate. For example, after
+`include source`, using `include group1._` with one related child
+can retain the `group1` container alongside that child and the source.
+An unrelated sibling stays out. Use `group1.*` to select both direct
+children regardless of their relationships. Use the project CLI to
+export JSON with `--skip-layout` to inspect membership.
+
 ## Relationship predicates
 
 | Predicate | Meaning |

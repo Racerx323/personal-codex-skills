@@ -1263,6 +1263,10 @@ def parse_arguments(argv: list[str]) -> tuple[list[str], str | None, str, str]:
     return input_paths, extraction_mode, install_mode, pdf_tool
 
 
+LEGACY_OFFICE = {".doc": ".docx", ".ppt": ".pptx"}
+COLLECTION_EXTENSIONS = SUPPORTED_EXTENSIONS | LEGACY_OFFICE.keys()
+
+
 def resolve_input_files(paths: list[str]) -> list[Path]:
     """Resolve paths including files, directories, and glob patterns to Path objects.
 
@@ -1290,7 +1294,7 @@ def resolve_input_files(paths: list[str]) -> list[Path]:
             expanded = []
             for match in glob_matches:
                 p = Path(match)
-                if p.is_file() and p.suffix.lower() in SUPPORTED_EXTENSIONS:
+                if p.is_file() and p.suffix.lower() in COLLECTION_EXTENSIONS:
                     expanded.append(p.resolve())
             expanded.sort(key=lambda x: str(x).lower())
             resolved.extend(expanded)
@@ -1302,7 +1306,7 @@ def resolve_input_files(paths: list[str]) -> list[Path]:
                 for root, _, files in os.walk(p):
                     for file in files:
                         file_path = Path(root) / file
-                        if file_path.suffix.lower() in SUPPORTED_EXTENSIONS:
+                        if file_path.suffix.lower() in COLLECTION_EXTENSIONS:
                             dir_files.append(file_path.resolve())
                 dir_files.sort(key=lambda x: str(x).lower())
                 resolved.extend(dir_files)
@@ -1413,12 +1417,18 @@ def extract_single_file(input_path: Path, extraction_mode: str, install_mode: st
     if not input_path.is_file():
         raise ExtractionError(f"File not found: {input_str}")
 
+    ext = input_path.suffix.lower()
+    if ext in LEGACY_OFFICE:
+        raise ExtractionError(f"Convert {input_path.name} to {LEGACY_OFFICE[ext]} first.")
+    if ext in MARKITDOWN_EXTENSIONS or (ext == ".pdf" and pdf_tool == "markitdown"):
+        if not input_path.resolve().is_relative_to(Path.cwd()):
+            raise ExtractionError("Run from the owning project with a file inside it.")
+
     try:
         initial_sha256 = _sha256_file(input_str)
     except OSError as exc:
         raise ExtractionError(f"Could not read {input_path.name}: {exc}") from exc
 
-    ext = input_path.suffix.lower()
     document_format = ext.lstrip(".")
 
     # Sniff magic bytes if suffix is not supported.
@@ -1497,7 +1507,7 @@ def extract_single_file(input_path: Path, extraction_mode: str, install_mode: st
 
     if ext in MARKITDOWN_EXTENSIONS or (ext == ".pdf" and pdf_tool == "markitdown"):
         text = extract_with_markitdown(input_path)
-        method = "headroom-markitdown"
+        method = "project-markitdown"
     elif ext == ".epub":
         print(f"Extracting EPUB: {input_str}")
         if extraction_mode == "technical":
@@ -1652,7 +1662,7 @@ def extract_single_file(input_path: Path, extraction_mode: str, install_mode: st
 
     tokens = estimate_tokens(text)
     structure = detect_structure(text)
-    if ext == ".pdf" and method != "headroom-markitdown":
+    if ext == ".pdf" and method != "project-markitdown":
         structure = apply_pdf_outline(structure, input_str)
     print(
         f"  chapters: {structure['chapters_detected']} "

@@ -22,6 +22,16 @@ model {
 }
 '''
 CASES = [
+    ("relationship-defaults", 'specification { relationship event { color amber line dashed head diamond } }', True),
+    ("nested-relationship-style", 'specification { relationship event { style { color amber } } }', False),
+    ("orthogonal-routing", 'views { view main { routing ortho include * } }', True),
+    ("late-routing", 'views { view main { include * routing ortho } }', False),
+    ("response-chain", 'views { dynamic view flow { a <- b <- c } }', False),
+    ("step-to-static", 'views { view main { include * } dynamic view flow { a -> b { navigateTo main } } }', False),
+    ("step-to-dynamic", 'views { dynamic view detail { b -> c } dynamic view flow { a -> b { navigateTo detail } } }', True),
+    ("deployment-navigation", 'deployment { m = host { aa = instanceOf a } } views { view main { include * } deployment view deployed { include m with { navigateTo main } } }', True),
+    ("markdown-links", 'model { api = service { description """See [[a]] and [[view:index]].""" } } views { view index { include * } }', True),
+    ("model-diff", 'diff plan { remove { c } add { replacement = service } }', True),
     ("trailing-hyphen", 'views { view all { include * } }', True),
     ("named-instance", 'deployment { machine = host { api = instanceOf a } }', True),
     ("root-instance-rejected", 'deployment { api = instanceOf a }', False),
@@ -66,6 +76,9 @@ def main():
             data = json.loads(run.stdout)
             stats = data["stats"]
             passed = stats["filteredFiles"] == 2 and data["valid"] == valid and (run.returncode == 0) == valid
+            passed = passed and (stats["totalErrors"] == 0 if valid else stats["filteredErrors"] > 0)
+            if name == "markdown-links":
+                passed = passed and stats["totalWarnings"] == 0
             results.append({"case": name, "expected_valid": valid, "passed": passed, "exit": run.returncode, "stats": stats})
         # A wrong relative filter can report success without checking any file.
         run = subprocess.run(["likec4", "validate", "--json", "--no-layout", "--file", "missing.c4", str(project)], cwd=root, capture_output=True, text=True, timeout=30)

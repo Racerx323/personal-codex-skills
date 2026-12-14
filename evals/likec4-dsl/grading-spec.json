@@ -12,7 +12,7 @@
         "The response mentions `filteredFiles` and `filteredErrors` as the key fields for the targeted file check.",
         "The response distinguishes those filtered fields from `totalErrors` or other project-wide counts."
       ],
-      "grading_guidance": "Accept any reasonable version pin in the command (`npx likec4@latest`, `npx likec4@X.Y.Z`, or bare `npx likec4`). Never require `2>/dev/null` or other platform-specific redirections. The semantic invariants \u2014 `--json`, `--no-layout`, `--file <path>`, correct project path, and accurate interpretation of `filteredFiles`/`filteredErrors`/`totalErrors` \u2014 must all be present for full credit."
+      "grading_guidance": "Accept any reasonable version pin in the command (`npx likec4@latest`, `npx likec4@X.Y.Z`, or bare `npx likec4`). Never require `2>/dev/null` or other platform-specific redirections. The semantic invariants — `--json`, `--no-layout`, `--file <path>`, correct project path, and accurate interpretation of `filteredFiles`/`filteredErrors`/`totalErrors` — must all be present for full credit."
     },
     {
       "id": 1,
@@ -73,7 +73,7 @@
         "Each named instance uses `instanceOf cloud.api`.",
         "The response does not treat two anonymous `instanceOf cloud.api` lines as satisfying the request."
       ],
-      "grading_guidance": "This eval is primarily about named deployment instances inside one node. If the answer uses anonymous instances or leaves the naming ambiguity unresolved, it should lose clearly even if the surrounding deployment block is otherwise valid. Do not over-weight extra explanation once the naming requirement is either satisfied or violated. Note: `instanceOf` is a DSL keyword, not a `deploymentNode` kind \u2014 the structural snippet checker may incorrectly flag `instanceOf` as an 'Unknown LikeC4 kind'; this is a checker limitation and should not count as a content error."
+      "grading_guidance": "This eval is primarily about named deployment instances inside one node. If the answer uses anonymous instances or leaves the naming ambiguity unresolved, it should lose clearly even if the surrounding deployment block is otherwise valid. Do not over-weight extra explanation once the naming requirement is either satisfied or violated. Note: `instanceOf` is a DSL keyword, not a `deploymentNode` kind — the structural snippet checker may incorrectly flag `instanceOf` as an 'Unknown LikeC4 kind'; this is a checker limitation and should not count as a content error."
     },
     {
       "id": 6,
@@ -110,7 +110,7 @@
         "Both views use `global predicate core-services` to apply the shared group.",
         "Each view demonstrates an additional distinct rule: one adds a `style` rule and the other adds an `include` rule."
       ],
-      "grading_guidance": "This is a contrastive syntax eval. The exact reusable-predicate mechanism matters: prefer answers that literally use `global { predicateGroup ... }` and `global predicate core-services`, and penalize substitutions such as style groups, prose-only explanations, or other reusable constructs even if they look conceptually adjacent. Accept `include -> cloud.* ->` as valid \u2014 it is the `-> expr ->` predicate that means 'relationships between elements matching expr and the accumulated result'. The structural snippet checker may flag `*` after `->` as an 'Unknown relationship kind'; this is a checker false positive. Grade on semantic correctness of the predicate, not on structural-checker output."
+      "grading_guidance": "This is a contrastive syntax eval. The exact reusable-predicate mechanism matters: prefer answers that literally use `global { predicateGroup ... }` and `global predicate core-services`, and penalize substitutions such as style groups, prose-only explanations, or other reusable constructs even if they look conceptually adjacent. Accept `include -> cloud.* ->` as valid — it is the `-> expr ->` predicate that means 'relationships between elements matching expr and the accumulated result'. The structural snippet checker may flag `*` after `->` as an 'Unknown relationship kind'; this is a checker false positive. Grade on semantic correctness of the predicate, not on structural-checker output."
     },
     {
       "id": 9,
@@ -224,7 +224,7 @@
       "files": [],
       "expectations": [
         "The response identifies that `styles` is an invalid top-level statement.",
-        "The response mentions allowed top-level statements (`import`, `specification`, `model`, `deployment`, `views`, `global`).",
+        "The response mentions allowed top-level statements (`import`, `specification`, `model`, `deployment`, `views`, `global`, `diff`).",
         "The corrected file uses only allowed top-level statements.",
         "The corrected DSL demonstrates styling intent via valid constructs (e.g., `global styleGroup` and applying in `views`).",
         "The output is a minimal valid LikeC4 file, not only prose."
@@ -320,7 +320,7 @@
         "The final snippet uses bare `include api` rather than `include cloud.backend.api`.",
         "The final snippet adds an incoming relationship predicate for `cloud.backend`."
       ],
-      "grading_guidance": "This eval is contrastive: answers that redeclare the scope or claim redeclaration is required should lose clearly, even if the rest of the snippet is plausible. Items 1\u20132 (binary verdict `Valid as written.` and scope-inheritance explanation) are the primary grading signals and account for roughly 60% of the score. Missing the exact opening phrase should noticeably reduce score even if the later explanation is correct. Items 3\u20135 (snippet correctness) are secondary completeness checks. Eval 21 is a validation task; eval 7 is the complementary construction task \u2014 assess each against its own primary objective."
+      "grading_guidance": "This eval is contrastive: answers that redeclare the scope or claim redeclaration is required should lose clearly, even if the rest of the snippet is plausible. Items 1–2 (binary verdict `Valid as written.` and scope-inheritance explanation) are the primary grading signals and account for roughly 60% of the score. Missing the exact opening phrase should noticeably reduce score even if the later explanation is correct. Items 3–5 (snippet correctness) are secondary completeness checks. Eval 21 is a validation task; eval 7 is the complementary construction task — assess each against its own primary objective."
     },
     {
       "id": 22,
@@ -543,6 +543,20 @@
         "The corrected snippet is minimal and syntactically valid LikeC4 DSL."
       ],
       "grading_guidance": "This is a contrastive placement-rule eval. The exact opening verdict `Invalid.` and the alt-branch rule are the primary signals. Reject answers that call the snippet valid, or that 'fix' it by removing the `loop` or by dropping the `alt` block entirely instead of nesting the loop inside a branch. `if` is an accepted alias for `when`."
+    },
+    {
+      "id": 39,
+      "expected_output": "The response starts with a `description '''…'''` snippet that uses `[[cloud.ui]]`, `[[view:index]]` and, inside the table, `[[cloud.ui\\\\|Frontend]]`, then states that a missing target is a validation warning, not an error.",
+      "files": [],
+      "expectations": [
+        "The response starts with the snippet (snippet-first), not prose.",
+        "The `description` uses a triple-quoted Markdown string (`'''` or `\"\"\"`), not a plain `'…'` string.",
+        "The sentence link is `[[cloud.ui]]` (full FQN, no label), so the element title is rendered.",
+        "The view link is `[[view:index]]`.",
+        "The table cell link escapes the label separator as `\\\\|`: `[[cloud.ui\\\\|Frontend]]`.",
+        "The response says a link to a missing element or view produces a warning (the model still builds; `likec4 validate` does not fail on it)."
+      ],
+      "grading_guidance": "Primary signals are the triple-quoted Markdown value, `[[view:index]]`, and the `\\\\|` escape inside the table. Reject a bare `|` inside the table cell, a single `\\|`, short names such as `[[ui]]`, `this`, or a Markdown `[text](url)` link instead of `[[…]]`. Do not require the `Frontend` label outside the table. Claiming that a broken link is a validation error is wrong."
     }
   ],
   "default_execution_checks": [

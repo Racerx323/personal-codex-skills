@@ -9,12 +9,11 @@ installation transport. `vercel-labs/skills` is the installer, not the DSL autho
 The original download did not record a commit or archive hash; it is not presented
 as a verified immutable release.
 
-The baseline was compared with
-[LikeC4 commit 33dbc2d](https://github.com/likec4/likec4/tree/33dbc2d34c399a99daf96e92fc28fe5d280a7fd5/skills/likec4-dsl).
-The entrypoint differs by one upstream title-escaping clarification.
-LikeC4 is copyright 2023-2026 Denis Davydkov and is distributed under the
-[MIT license](LICENSE.txt).
+The December 14 adaptation uses [LikeC4 v1.61.1](https://github.com/likec4/likec4/tree/2339a2bdf00ab0054ad3c9ac22cc4d09236cd21b/skills/likec4-dsl)
+at commit `2339a2bdf00ab0054ad3c9ac22cc4d09236cd21b`. LikeC4 is copyright
+2023-2026 Denis Davydkov. See the preserved [MIT notice](LICENSE.txt).
 
-Local maintenance shortens the entrypoint, moves exact task guidance into a
-conditional reference, preserves existing references and evaluation cases,
-and clarifies topology ownership, version selection, and validation limits.
+The local entrypoint routes tasks to references and preserves project pins,
+topology and authorization boundaries. Local checks cover CLI file filtering,
+selector membership, relationship matching and change previews. The public
+prompts and adapted rubrics are maintained separately from the installed skill.

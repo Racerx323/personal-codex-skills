@@ -25,7 +25,7 @@ TEXT_EXTENSIONS = {".txt", ".text", ".md", ".markdown", ".rst", ".adoc", ".ascii
 HTML_EXTENSIONS = {".html", ".htm", ".xhtml"}
 CALIBRE_EBOOK_EXTENSIONS = {".mobi", ".azw", ".azw3"}
 SUPPORTED_EXTENSIONS = {
-    ".pdf", ".epub", ".doc", ".docx", ".ppt", ".pptx", ".xls", ".xlsx", ".rtf",
+    ".pdf", ".epub", ".docx", ".pptx", ".xls", ".xlsx", ".rtf",
     *TEXT_EXTENSIONS,
     *HTML_EXTENSIONS,
     *CALIBRE_EBOOK_EXTENSIONS,

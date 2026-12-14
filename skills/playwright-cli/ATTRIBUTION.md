@@ -2,14 +2,16 @@
 
 Derived from the installed Playwright CLI skill and references from
 [Microsoft Playwright CLI](https://github.com/microsoft/playwright-cli).
-The installed npm package `@playwright/cli` 0.1.22 identifies this repository and
-[Apache-2.0 license](LICENSE.txt). The baseline skill is older than the packaged
-entrypoint; its exact original source commit was not recorded.
+The original installed source revision is unknown. The December 14 review
+compared `@playwright/cli` 0.1.26 with [Microsoft's tagged release](https://github.com/microsoft/playwright-cli/tree/9d4d8e9a9070b2cb3438e64477b2f2674f52bce0/skills/playwright-cli)
+at commit `9d4d8e9a9070b2cb3438e64477b2f2674f52bce0`. The [Apache-2.0
+notice](LICENSE.txt) is preserved with normalized line endings.
 
-Upstream comparison point:
-[b85c7a7](https://github.com/microsoft/playwright-cli/tree/b85c7a736bb473bf55b584e54a09ffa698d6d871).
 Local maintenance preserves existing references, moves the command catalog to a
 conditional reference, and adds session ownership, secret-artifact handling,
 untrusted-page boundaries, explicit dependency handling, and test-spec integrity.
 These modified files retain Apache-2.0 licensing. New repository documentation
 outside this bundle uses the repository MIT license.
+
+This adaptation scopes browser attachment, storage, route cleanup and
+artifacts to the authorized task. It omits automatic publication workflows.

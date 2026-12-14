@@ -5,7 +5,12 @@ hashes of the source files used by the maintained bundles. These provenance pins
 identify derived content and license obligations; they are not tool upgrade pins.
 
 The merged skill uses Stop Slop's pattern catalog and No AI Slop's minimal-edit,
-voice-preservation, detection, and evaluation guidance. It intentionally drops
+voice-preservation, detection, and evaluation guidance. The
+[portability test](../skills/clear-writing/references/patterns.md#portability-test)
+adapts [No AI Slop](https://github.com/petergyang/no-ai-slop/blob/000650b156983f5159695b441477f4e63b25dc85/skills/no-ai-slop/SKILL.md#L36)
+by asking what readers would lose if a generic sentence were cut. It protects
+useful standard wording and requires support for any added detail.
+Clear Writing intentionally drops
 blanket grammatical bans, arbitrary quality scores, mandatory change summaries,
 and instructions that might flatten uncertainty or technical precision.
 
@@ -25,11 +30,18 @@ selected MIT for new content; upstream MIT notices remain in the skill bundle.
 ## Harness Engineering
 
 The personal `harness-engineering` bundle adapts paladini/harness-score's MIT
-audit command and Claude Code skill at immutable v1.8.3 commit
-`b8c3941ba49edcf69f973e26c1940dae487f7c7a`. It retains audit-before-remediation
+audit command and Claude Code skill at immutable v1.12.5 commit
+`36ba47d7b06bf9e6c0bb2b03ddaf7a53201d4ea8`. It retains audit-before-remediation
 and the recipe families, replaces editor-specific paths and hooks with Codex
 guidance, uses the installed version matched to repository pins, and rejects
 incomplete results. It preserves existing gate and publication policies.
+
+The [1.12.5 configuration resolver](https://github.com/paladini/harness-score/blob/36ba47d7b06bf9e6c0bb2b03ddaf7a53201d4ea8/packages/cli/src/config.ts)
+and [reference specification](https://github.com/paladini/harness-score/blob/36ba47d7b06bf9e6c0bb2b03ddaf7a53201d4ea8/packages/cli/REFERENCE-CHECK.md)
+inform the local scope and reporting rules. During upgrades, rerun
+`python3 evals/harness-engineering/verify.py` with the reviewed scanner
+after checking its version and fixture expectations against the release.
+Keep adoption decisions in the [onboarding prompt](harness-engineering-repo-onboard-prompt.md).
 
 There is no upstream Codex bundle at the reviewed revision. Do not replace this
 adaptation with the Claude Code or Cursor skill verbatim. See its
@@ -38,11 +50,11 @@ adaptation with the Claude Code or Cursor skill verbatim. See its
 ## Codebase Memory
 
 The personal `codebase-memory` skill adapts DeusData/codebase-memory-mcp's embedded
-`skill_content` in `src/cli/cli.c` at v0.12.1 commit
-`a7158ac2f48ca646b4527341b76f930f2aeff87e`. The MIT notice is preserved in the
+`skill_content` in `src/cli/cli.c` at v0.13.0 commit
+`297cc707df4ec53f54e3abfe4e73713f545602a4`. The MIT notice is preserved in the
 bundle. The local adaptation retains workspace discovery order and authorization
-boundaries, narrows queries to unresolved questions, and records stable-release
-session-scoped watch behavior rather than adopting newer main-branch behavior.
+boundaries. It covers semantic search, callbacks, graph comparisons, tool
+discovery and per-target verification of watch registration.
 
 See its [attribution](../skills/codebase-memory/ATTRIBUTION.md) and
 [maintenance guide](codebase-memory.md). The provenance pin identifies reviewed
@@ -75,13 +87,18 @@ using `https://likec4.dev/`; the installer's lock points to that site's well-kno
 skill tarball. The GitHub repository is the source, the tarball is the delivery
 method, and `vercel-labs/skills` supplies the installer;
 the original immutable revision was not recorded. Compared against
-`likec4/likec4@33dbc2d34c399a99daf96e92fc28fe5d280a7fd5`. Its MIT notice is
-preserved in the bundle. Existing evaluations were retained under evals/likec4-dsl.
+`likec4/likec4@2339a2bdf00ab0054ad3c9ac22cc4d09236cd21b`. Its MIT notice is
+preserved in the bundle. The [1.61.1 release](https://github.com/likec4/likec4/tree/2339a2bdf00ab0054ad3c9ac22cc4d09236cd21b/skills/likec4-dsl)
+supplies all 40 public cases. The [qualification notes](../evals/likec4-dsl/README.md)
+explain the local grading differences. Source digests in
+[upstreams.json](upstreams.json) cover the released files before adaptation.
 
-Playwright's installed skill predates or differs from the bundled npm entrypoint.
-Its original installed revision is unknown. Compared with `@playwright/cli` 0.1.22
-and `microsoft/playwright-cli@b85c7a736bb473bf55b584e54a09ffa698d6d871`. The
-Apache-2.0 license is preserved; this derived bundle is not relicensed as MIT.
+The original Playwright CLI skill revision is unknown. The December 14
+comparison uses [Microsoft v0.1.26](https://github.com/microsoft/playwright-cli/tree/9d4d8e9a9070b2cb3438e64477b2f2674f52bce0/skills/playwright-cli).
+The npm package matched the recorded upstream inputs. The local Apache-2.0
+license differs only in line endings. The adaptation preserves private
+sessions, evidence and user-defined expectations. The upstream PR attachment
+guide was reviewed and excluded. See [qualification](../evals/playwright-cli/README.md).
 
 Comparison commits are not claims about the original installed revisions.
 Adaptations shorten entrypoints, move catalogs to references, correct verified

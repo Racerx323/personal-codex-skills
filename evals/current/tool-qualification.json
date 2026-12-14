@@ -1,11 +1,15 @@
 {
   "observation_date": "2026-10-04",
   "likec4": {
-    "cli": "1.59.4",
+    "cli": "1.61.1",
     "ci_pin": "1.59.1",
     "repository_model_files": 16,
     "repository_validation_exit": 0,
-    "layout": "WASM; no browser qualification claimed"
+    "layout": "WASM; no browser qualification claimed",
+    "observation_date": "2026-12-14",
+    "repository_format_exit": 0,
+    "total_errors": 0,
+    "total_warnings": 0
   },
   "mermaid": {
     "cli_and_repository_pin": "12.0.0",
@@ -30,5 +34,5 @@
       }
     ]
   },
-  "note": "Current version-qualified observations from the development-toolstack audit; supersede prior dated qualifications."
+  "note": "LikeC4 has its own December observation date. Mermaid retains the original observation date."
 }

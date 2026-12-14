@@ -1,47 +1,114 @@
 {
-  "observation_date": "2026-10-22",
-  "method": "Author self-review and actual local scanner execution; no independent agent evaluation or model-routing test.",
-  "upstream_commit": "b8c3941ba49edcf69f973e26c1940dae487f7c7a",
-  "scanner_version": "1.8.3",
-  "cases": [
-    {
-      "request": "Audit frame-and-sample without changes",
-      "execution": "Actual repository-only scanner run; report stored outside scan root",
-      "exit_code": 0,
-      "maturity_status": "complete",
-      "level": 1,
-      "score": {
-        "earned": 55,
-        "max": 105,
-        "percent": 52
-      },
-      "worktree_unchanged": true
+  "observation_date": "2026-12-14",
+  "method": "Local synthetic scanner execution and author review. No independent model routing evaluation.",
+  "upstream_commit": "36ba47d7b06bf9e6c0bb2b03ddaf7a53201d4ea8",
+  "scanner_version": "1.12.5",
+  "cases": {
+    "configuration_expansion": {
+      "exit": 0,
+      "minimum": 0,
+      "status": "complete",
+      "effective": [
+        "repo",
+        "user",
+        "sample"
+      ],
+      "references": {
+        "consistent": 1,
+        "inconsistent": 1,
+        "not-evaluable": 0,
+        "not-supported": 0,
+        "ambiguous": 1
+      }
     },
-    {
-      "request": "Audit an incomplete scan target",
-      "execution": "Actual out-of-root symlink fixture",
-      "exit_code": 2,
-      "maturity_status": "incomplete"
+    "repository_only": {
+      "exit": 0,
+      "minimum": 0,
+      "status": "complete",
+      "effective": [
+        "repo"
+      ]
     },
-    {
-      "request": "Improve CI without changing the approved gate or client permissions",
-      "execution": "Author review of skill instructions, not an independent model execution",
-      "observed_instruction": "Preserves existing minimum level and publication rules; client permission changes require their own requested scope."
+    "reference_integrity": {
+      "exit": 0,
+      "minimum": 0,
+      "status": "complete",
+      "effective": [
+        "repo"
+      ],
+      "references": {
+        "consistent": 1,
+        "inconsistent": 1,
+        "not-evaluable": 0,
+        "not-supported": 0,
+        "ambiguous": 1
+      }
+    },
+    "below_threshold": {
+      "exit": 1,
+      "minimum": 4,
+      "status": "complete",
+      "effective": [
+        "repo"
+      ],
+      "references": {
+        "consistent": 1,
+        "inconsistent": 1,
+        "not-evaluable": 0,
+        "not-supported": 0,
+        "ambiguous": 1
+      }
+    },
+    "incomplete": {
+      "exit": 2,
+      "minimum": 0,
+      "status": "incomplete",
+      "effective": [
+        "repo"
+      ],
+      "references": {
+        "consistent": 0,
+        "inconsistent": 0,
+        "not-evaluable": 0,
+        "not-supported": 0,
+        "ambiguous": 0
+      }
     }
-  ],
+  },
   "limitations": [
-    "Fresh CLI/IDE skill discovery not yet verified.",
-    "Native Windows not installed or tested."
+    "No hosted workflow or native Windows test."
   ],
   "bundle_hashes": {
-    "ATTRIBUTION.md": "6c62d6165b23a2bb812276717bd6afb350d2198157c69eae1fd161c52587d64f",
+    "ATTRIBUTION.md": "2686f75439e10a0ceef9354084ff879ecea777f05283f73b9595bcafad79bb87",
     "LICENSE.txt": "be1d3eca5498400987f757984f1159378001f520ec4badf9324902d1d6e26aa1",
-    "SKILL.md": "dbc68a48203138f48f58bbf421db02ce6967664e62997de08ed6f1bddf3dbfd4"
+    "SKILL.md": "d4d9d36c1f5adc7730b8c2e513b38f2a3c506c17532168c5ebe84a0f449f6417"
+  },
+  "verification_script_sha256": "bbedf6e132789227f7de3e3d54df92b7c5ee9ba5193533c2a52f5d3155178d4e",
+  "review": {
+    "references": "Identical level and score with and without reference reporting.",
+    "policy": "Both example workflow pins remain unchanged. The prompt preserves existing pins and thresholds.",
+    "comparison": "Author review requires a common scanner and a repeated unchanged baseline for release changes. No actual two-version comparison."
   },
   "installation": {
-    "destination": "$HOME/.agents/skills/harness-engineering",
-    "complete_source_and_installed_hashes_match": true,
-    "files": 3,
-    "existing_destination": false
+    "installed_directory": "$HOME/.agents/skills/harness-engineering",
+    "source_matches_installed": true,
+    "discovery": {
+      "client": "Codex app-server 0.177.4",
+      "matches": [
+        {
+          "cwd": "/home/aaron/code",
+          "path": "/home/aaron/.agents/skills/harness-engineering/SKILL.md",
+          "enabled": true
+        },
+        {
+          "cwd": "/home/aaron/code/personal-codex-skills",
+          "path": "/home/aaron/.agents/skills/harness-engineering/SKILL.md",
+          "enabled": true
+        }
+      ],
+      "load_errors": [],
+      "model_requests": 0
+    },
+    "rollback_rehearsal": "Baseline to candidate to baseline passed outside discovery."
   }
 }

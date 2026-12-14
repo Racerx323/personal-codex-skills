@@ -76,3 +76,12 @@ The user's implementation request authorizes local repository work and the
 reviewed WSL skill installation. Filesystem escalation remains subject to
 automatic review. Generated book content stays private; conversion does not
 authorize publication. No infrastructure target is contacted.
+
+## December 14 reader migration
+
+The user authorized replacing the removed Headroom shim and redeploying
+the personal skill. Preserve PDF selection and enforce the launcher's
+working-directory boundary. Qualify five formats, reject legacy DOC/PPT,
+and check mixed collections for omissions (AC-002). Update the operating
+guide and evaluations, verify the previous installation, rehearse recovery
+outside discovery and verify the deployed copy and discovery (AC-004/005).

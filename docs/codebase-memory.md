@@ -14,14 +14,14 @@ provenance pins.
 
 ## Source and adaptation
 
-The reviewed upstream source is `DeusData/codebase-memory-mcp` v0.12.1 at commit
-`a7158ac2f48ca646b4527341b76f930f2aeff87e`. Its skill is embedded in
+The reviewed upstream source is `DeusData/codebase-memory-mcp` v0.13.0 at commit
+`297cc707df4ec53f54e3abfe4e73713f545602a4`. Its skill is embedded in
 `src/cli/cli.c`; [upstreams.json](upstreams.json) records the reviewed source and
 license hashes. Preserve the upstream MIT notice with every deployed bundle.
 
 The local adaptation preserves the workspace's vexp → CBM → Serena order,
 canonical-root selection, targeted queries, paged coverage checks, and direct
-source fallback. It adds the observed stable-release watch boundary and keeps
+source fallback. It checks each explicit target’s watch status and keeps
 delegation within the user's authorization. It does not install upstream's
 global activation pointer, hooks, graph agent profiles, or other client configs.
 

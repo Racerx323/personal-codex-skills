@@ -1,11 +1,11 @@
 {
-  "tests_run": 29,
+  "tests_run": 30,
   "failures": [],
   "errors": [],
   "skipped": [],
   "successful": true,
   "environment": {
-    "python": "3.12.3",
+    "python": "3.13.16",
     "pdftotext": false,
     "modules": {
       "pypdf": true,

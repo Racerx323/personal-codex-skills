@@ -67,3 +67,13 @@ manifests, qualification, and toolstack documentation reflect the revision.
 W-008 through W-011 are resolved. The user subsequently authorized committing
 and pushing this installed revision and its toolstack documentation. Git history
 and verified remote main refs supply the publication identities.
+
+## December 14 standalone reader
+
+Accepted for local deployment. AC-002 passed the five synthetic document
+conversions on source and installed copies. The default interpreter skipped
+one scan probe. All 30 tests passed with isolated readers. AC-004 and
+AC-005 passed the [installation checks](../../evals/book-to-skill/installation.json)
+and [qualification review](../../evals/book-to-skill/qualification.md).
+The rollback copy still expects the removed Headroom shim. Restoring that
+copy alone cannot recover Office or explicitly selected MarkItDown PDFs.

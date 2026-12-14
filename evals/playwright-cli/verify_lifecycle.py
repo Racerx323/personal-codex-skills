@@ -83,8 +83,8 @@ def main():
                 "runtime_manifest_sha256": digest(core / "browsers.json"),
                 "private_root_mode": oct(stat.S_IMODE(root.stat().st_mode)),
                 "private_root_owner_matches": root.stat().st_uid == os.getuid(),
-                "documentation": ["https://github.com/microsoft/playwright-cli/blob/main/README.md",
-                                  "https://github.com/microsoft/playwright-cli/blob/main/skills/playwright-cli/references/session-management.md"]}
+                "documentation": ["https://github.com/microsoft/playwright-cli/blob/9d4d8e9a9070b2cb3438e64477b2f2674f52bce0/README.md",
+                                  "https://github.com/microsoft/playwright-cli/blob/9d4d8e9a9070b2cb3438e64477b2f2674f52bce0/skills/playwright-cli/references/session-management.md"]}
     command([cli, "--version"])
     for topic in [None, "open", "attach", "detach", "state-save", "state-load", "tracing-stop", "video-start", "run-code"]:
         command([cli, "--help", *([topic] if topic else [])])
@@ -133,13 +133,28 @@ def main():
 
         def state():
             run(0, "eval", "() => {localStorage.setItem('synthetic', 'roundtrip'); document.cookie='synthetic=roundtrip; SameSite=Lax';}")
+            run(0, "eval", """async () => {
+                sessionStorage.setItem('per-tab', 'original');
+                await new Promise((resolve, reject) => {
+                    const req = indexedDB.open('synthetic-db', 1);
+                    req.onupgradeneeded = () => req.result.createObjectStore('rows').put('record', 1);
+                    req.onsuccess = () => {req.result.close(); resolve();};
+                    req.onerror = () => reject(req.error);
+                });
+            }""")
             state_path = output / "state.json"
             run(0, "state-save", state_path)
             require(state_path.is_file() and stat.S_IMODE(state_path.stat().st_mode) & 0o077 == 0, "State file permissions")
             run(1, "state-load", state_path)
             run(1, "goto", url)
             run(1, "run-code", "async page => { if(await page.evaluate(() => localStorage.getItem('synthetic')) !== 'roundtrip') throw new Error('storage failed'); if(!(await page.context().cookies()).some(c => c.name === 'synthetic' && c.value === 'roundtrip')) throw new Error('cookie failed'); return 'state verified'; }")
-            return "Cookies and localStorage restored in second isolated session"
+            absent = run(1, "--raw", "eval", """async () => ({
+                session: sessionStorage.getItem('per-tab'),
+                indexed: (await indexedDB.databases()).some(d => d.name === 'synthetic-db')
+            })""")
+            require(json.loads(absent.stdout) == {"session": None, "indexed": False},
+                    "Recheck CLI storage coverage: " + absent.stdout[:120])
+            return "Cookies and localStorage restored. Tab storage and IndexedDB excluded."
         check("state_roundtrip", state)
 
         def blocked():
@@ -156,6 +171,45 @@ def main():
             return {"cli_exit": result.returncode, "error_payload_detected": True, "expectation_unchanged": True}
         check("authoritative_failed_cli_assertion", failing)
 
+        def routes():
+            (web / "data.json").write_text('{"source":"server"}')
+            body = root / "mock.json"
+            body.write_text('{"source":"fixture"}')
+            target, denied = url + "data.json", url + "blocked"
+            run(0, "route", target, "--body-file=" + str(body), "--resource-type=fetch")
+            run(0, "route", denied, "--abort=timedout")
+
+            def fetch(index):
+                value = run(index, "--raw", "eval", "async () => (await fetch('/data.json')).json()")
+                return json.loads(value.stdout)["source"]
+
+            try:
+                require(fetch(0) == "fixture" and fetch(1) == "server", "Mock isolation failed")
+                active = run(0, "route-list").stdout
+                require(target in active and denied in active, "Expected both mock patterns")
+                run(0, "unroute", target)
+                remaining = run(0, "route-list").stdout
+                require(target not in remaining and denied in remaining and fetch(0) == "server",
+                        "Targeted route cleanup failed")
+                aborted = run(0, "--raw", "eval",
+                              "async () => fetch('/blocked').then(() => false, () => true)")
+                require(json.loads(aborted.stdout) is True, "Abort returned an HTTP response")
+            finally:
+                run(0, "unroute", denied)
+            return "File mock scoped to one session. Removing it preserved the abort route."
+        check("route_isolation_and_cleanup", routes)
+
+        def outputs():
+            text = output / "title.txt"
+            run(0, "eval", "document.title", "--format=string", "--filename=" + str(text))
+            require(text.read_text().strip() == "Qualification fixture", "Unexpected string format")
+            png = output / "transparent.png"
+            run(0, "screenshot", "--omit-background", "--filename=" + str(png))
+            header = png.read_bytes()[:26]
+            require(header.startswith(b"\x89PNG") and header[25] == 6, "Expected an RGBA PNG")
+            return "Private string output and RGBA screenshot"
+        check("formatted_eval_and_rgba", outputs)
+
         def evidence():
             run(0, "tracing-start")
             run(0, "video-start", output / "qualification.webm")
@@ -167,6 +221,13 @@ def main():
             videos = list(output.rglob("*.webm"))
             require(traces and videos and all(p.stat().st_size > 0 for p in traces + videos), "Actual nonempty trace/video outputs absent")
             require(all(p.resolve().is_relative_to(output) for p in traces + videos), "Evidence escaped configured private output")
+            mp4 = output / "sample.mp4"
+            run(0, "video-start", mp4, "--fps=12", "--cursor")
+            run(0, "goto", url)
+            run(0, "run-code", "async page => await page.getByRole('button').click()")
+            run(0, "video-stop")
+            require(mp4.read_bytes()[4:8] == b"ftyp", "MP4 container missing")
+            videos.append(mp4)
             return {"trace_paths": [str(p.relative_to(root)) for p in traces], "video_paths": [str(p.relative_to(root)) for p in videos]}
         check("actual_trace_video_paths", evidence)
 

@@ -12,31 +12,68 @@ Upstream provenance and adaptation notes are in [ATTRIBUTION.md](ATTRIBUTION.md)
 
 ## Audit
 
-- Resolve the individual repository root and read its applicable instructions.
-  A multi-repository workspace is not one repository-wide scan target.
-- Check the installed `harness-score --version` against the repository's CLI pin,
-  when present. Report a missing or mismatched CLI; installation or upgrades are
-  separate work unless the user requested them.
-- Run from that repository root, leaving user/system scopes disabled:
+1. Resolve the individual repository root and read its instructions. Scan each
+   repository separately. Record the commit, tracked state and whether the input
+   is a working tree or clean checkout. Ignored and untracked files can matter.
+2. Compare `harness-score --version` with the repository's CLI and action pins.
+   Report missing tools or mismatches. Keep existing pins. Use the matching
+   version when available and label any different local result as advisory.
+   Installation and upgrades require a separate request.
+3. Before scanning, inspect the root `.harness-score.json` and any explicit
+   configuration. A maturity gate selects the score but can still collect
+   user, system and extra roots. Never follow an untrusted configuration link
+   outside the repository. If the configuration is invalid or cannot be
+   inspected, report the issue and stop the scan.
+4. For repository-only scans, leave `--scope` unset. If configuration enables
+   other scopes or roots, create a private JSON copy outside the scan root.
+   Set `scopes.user` and `scopes.system` to false and `extraRoots` to `[]`.
+   Preserve all other settings. Pass that file with `--config` on every scan.
+   Record the override and any difference from CI. Never edit the repository
+   configuration just to run an audit.
+5. Check the selected CLI's help for `--references`. Run from the repository
+   root. Choose one command. For the override, set `REPO_CONFIG` to the private copy. Omit
+   `--references` on older versions that lack it and disclose the coverage gap.
 
-  ```bash
-  harness-score . --gate maturity --min-level 0 --json
-  ```
+```bash
+# When the selected repository configuration requires isolation
+harness-score . --config "${REPO_CONFIG:?set the private configuration path}" --gate maturity --min-level 0 --json --references
+```
 
-  Capture output privately outside the scan root. Relevant ignored and untracked
-  files affect results; identify whether this is a working-tree scan or a clean
-  snapshot comparison. Keep before/after inputs and scanner versions comparable.
-- Check the exit status and `verdicts.maturity.status` before interpreting scores.
-  Exit 2 or an incomplete verdict means the maturity result is unavailable;
-  report reasons and do not publish a level or badge as authoritative. Preserve
-  the scanner's diagnostics instead of substituting a model-generated score.
-- For a complete report, give the level, total, dimension percentages, and next
-  level gaps. Prioritize failed applicable checks by relevance to this repository,
-  then by points. Report evidence, remediation, and `docsUrl` for the top gaps.
-  Distinguish an unrecognized existing tool from an absent safeguard. The scanner
-  detects infrastructure; it does not establish functional correctness.
-- An audit-only request ends with findings. Remediation requires a request to
-  make changes; do not infer it from a low score.
+```bash
+# Only when the repository configuration already limits collection to the repository
+harness-score . --gate maturity --min-level 0 --json --references
+```
+
+Capture stdout, stderr and exit status privately outside the scan root.
+Zero is the diagnostic minimum only. Retain the approved CI threshold.
+
+## Interpret evidence
+
+- Require valid JSON, `gate` equal to `maturity`, and both `scopes.maturity`
+  and `scopes.effective` equal to `["repo"]`. If scope is missing or wider,
+  withhold the result, check the configuration and correct the scan first.
+- Require `verdicts.maturity.status` equal to `complete`. Exit 0 indicates
+  success. Exit 1 with a complete verdict means a configured minimum was
+  missed. Exit 2, unexpected failures or an incomplete verdict make maturity
+  unavailable. Preserve diagnostics and reasons. Never infer a level from
+  partial numbers or publish a badge from an invalid report.
+- Give the level, total, dimension percentages and next-level gaps. Rank
+  applicable failures by relevance, then points. Include evidence, remediation
+  and `docsUrl` for top gaps. Distinguish missing safeguards from tools the
+  detector does not recognize.
+- Report references separately. Inspect `references.summary.scanComplete`,
+  skipped and unreadable documents, then the occurrences. Verify inconsistent
+  paths, globs and anchors against the checkout. Cite source, line, target and
+  reason. Keep ambiguous, unsupported and unevaluable cases separate from
+  confirmed defects. Missing or partial coverage cannot establish a clean
+  result. Reference findings do not change maturity, exit status or CI policy.
+- Compare the same scanner, flags, configuration and Git index treatment on
+  both snapshots. If the scanner changed, rerun the unchanged baseline with
+  the candidate scanner before attributing gains. Otherwise report the
+  comparison as confounded. Check detector changes for Codex paths, wrapped
+  skill descriptions, CI and ignore rules. Scores measure detected
+  infrastructure. Verify actual behavior with repository tests.
+- End an audit-only request with findings. Remediate only when requested.
 
 ## Requested improvements
 

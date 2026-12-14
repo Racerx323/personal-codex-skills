@@ -102,6 +102,7 @@ deployment {
     }
     // Deployment-level relationship not in the logical model
     AppTier -> DataTier "internal traffic" { technology "TCP/5432" }
+    // For a mutual relationship use AppTier <-> DataTier "replicates".
   }
 }
 ```
@@ -139,3 +140,18 @@ Use unqualified `metadata.*` for the relationship's own metadata; use `source.me
 | Multiple instances of same element in same node | Named: `primary = instanceOf cloud.api`       |
 | Strict eval requires named instance identifier  | Named: `IDENTIFIER = instanceOf ELEMENT`      |
 | Deployment view needs to distinguish replicas   | Named: each gets a unique node in the diagram |
+
+## View-local navigation
+
+Inside a deployment view, selectors can override the navigation target
+for nodes and instances. For example, if `machine` and `detail` exist:
+
+```likec4
+deployment view overview {
+  include machine with { navigateTo detail }
+}
+```
+
+The last matching navigation override wins. Use selectors or `where`
+filters to narrow its scope. Use local `style` rules for presentation.
+Deployment element overrides only support navigation in 1.61.1.

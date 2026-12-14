@@ -73,6 +73,16 @@ Keep "Thank you for catching the incorrect date" in a correction email and
 "I'm sorry this has been such a difficult week" in a supportive personal note
 when those statements serve the writer's purpose. Warmth is not inherently filler.
 
+## Portability test
+
+Could the sentence describe an unrelated product or organization unchanged?
+If so, ask what the reader would lose if you cut it. Keep standard wording
+that carries a warning, requirement, or other useful information.
+
+For example, cut "We put customers first" if the next sentence already says
+"We refunded the delivery fee on all late orders." Use only details the
+source supports. If a claim needs evidence, flag the gap.
+
 ## Supported specificity
 
 Before: "The change significantly improved throughput."

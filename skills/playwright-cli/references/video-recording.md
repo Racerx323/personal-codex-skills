@@ -1,6 +1,15 @@
 # Video Recording
 
-Capture browser automation sessions as video for debugging, documentation, or verification. Produces WebM (VP8/VP9 codec).
+Capture browser automation sessions as video for debugging, documentation, or verification. Choose an explicit filename. Version 0.1.26 uses VP9 for WebM and supports
+AV1 in MP4 on Chromium. Chromium defaults to MP4, other browsers and
+extension mode to WebM. Use `--fps` to specify the frame rate. The
+`--cursor` overlay paces actions, so exclude it from timing measurements.
+
+```bash
+playwright-cli -s=task-id video-start /absolute/private/task/demo.mp4 --fps=12 --cursor
+# Perform only the authorized demonstration.
+playwright-cli -s=task-id video-stop
+```
 
 All output paths below must be replaced with a verified owner-private task
 directory outside the repository. Do not record unrelated sessions.
@@ -135,7 +144,7 @@ Embrace creativity, overlays are powerful.
 
 | Feature | Video | Tracing |
 | --------- | ------- | --------- |
-| Output | WebM file | Trace file (viewable in Trace Viewer) |
+| Output | WebM or Chromium MP4 | Trace file (viewable in Trace Viewer) |
 | Shows | Visual recording | DOM snapshots, network, console, actions |
 | Use case | Demos, documentation | Debugging, analysis |
 | Size | Larger | Smaller |

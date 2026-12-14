@@ -5,7 +5,7 @@ End-to-end workflow for authoring and maintaining Playwright tests with `playwri
 - **How generation works** — the core mechanic everything else relies on: actions become TypeScript, plus how to add assertions.
 - **Plan** — explore the app, produce a spec file describing what to test.
 - **Generate** — turn a spec into Playwright test files. Update the spec if it's vague or stale.
-- **Heal** — diagnose failing tests, fix the code, reconcile the spec with reality.
+- **Heal** — diagnose failing tests, fix the code, preserve the requested behavior.
 
 Plan / generate / heal lean on the same mechanic: run `npx playwright test --debug=cli` in the background, then `playwright-cli attach tw-XXXX` to drive the paused page interactively. See [playwright-tests.md](playwright-tests.md) for the debug/attach mechanics.
 
@@ -283,7 +283,7 @@ Guidelines:
 
 ## 2. Generate
 
-Goal: take a spec file and produce Playwright test files. Optionally update the spec if it has drifted.
+Goal: take a spec file and produce Playwright test files. Keep the specification authoritative unless the user approves a change.
 
 ### 2.1 Inputs
 
@@ -354,7 +354,7 @@ Rules:
   the standalone seed's navigation/setup inside each generated test or its
   `beforeEach`. Running a separate seed test does not initialize another test's
   fresh page; do not omit navigation in that branch.
-- **Important**: close the CLI session and stop the background test before moving to the next scenario.
+- **Important**: detach from an attached browser or close an owned session, then stop only the task-owned background test before moving to the next scenario.
 
 ### 2.3 Generate multiple scenarios
 
@@ -374,7 +374,7 @@ Any failure goes to Section 3.
 
 ## 3. Heal
 
-Goal: fix failing tests, and update the spec if the app's intended behaviour changed.
+Goal: diagnose failing tests and correct technical defects without weakening assertions.
 
 ### 3.1 Find failing tests
 
@@ -407,36 +407,26 @@ Common causes: selector drift, new wrapper element, label/ARIA rename, timing (t
 
 Rehearse the corrected interaction with `playwright-cli` — the generated code in the output is what you paste back into the test.
 
-### 3.3 Apply the fix
+### 3.3 Preserve the requested outcome
 
-Edit the test file: update the locator, assertion, step order, or inputs to match the corrected behaviour. Stop the background debug run. Rerun the single test to confirm green.
+Compare the failing step with the scenario identified by the `// spec:`
+header. Correct technical defects such as stale selectors, missing setup
+or an incorrect wait. Keep the requested inputs, step order and expected
+outcome intact. Avoid arbitrary sleeps and skipped hooks.
 
-Never skip hooks or add sleeps as a fix. Never use `networkidle`.
+If the application contradicts the specification, keep the failing assertion.
+Report the scenario ID, expected result, observed result and relevant
+evidence. When intent is unclear, ask which behavior is required. Only
+change a specification or expected outcome when the user authorizes that
+change. Preserve stable scenario identifiers.
 
-### 3.4 Reconcile with the spec
+Detach the CLI from the paused test. Stop only the task-owned debug run.
+Rerun the affected test and report the actual result, including any
+remaining failure.
 
-Open the spec referenced by the `// spec:` header in the test file and locate the scenario that matches the test.
+Rerun after each correction. Never skip, quarantine or mark a regression
+`fixme` merely to obtain a passing run. Follow the repository policy and
+the user's explicit decision for any proposed exception.
 
-- **Fix was purely technical** (locator drift, better assertion shape) and the spec's user-level behaviour still matches the app → leave the spec alone.
-- **Fix changed user-visible steps, inputs, order, or expected outcomes** that the spec describes → update the spec to match reality. Keep the scenario id and file path stable; only the step / expect lines change.
-- **Unclear whether the app change is intentional** (spec is stale) **or a regression** (test was right, app is wrong) → **stop and ask the user**. Provide:
-  - the scenario id (e.g. `2.3`),
-  - the spec lines that no longer match,
-  - the observed app behaviour (quote a snapshot excerpt or a concrete outcome).
-
-Only after the user answers, either update the spec (intentional change) or file/flag the test as covering a bug (regression).
-
-### 3.5 Iteration and giving up
-
-- Fix failures one at a time; rerun after each.
-- If after thorough investigation you are confident the test is correct but the app is wrong *and* the user has confirmed it's a bug: mark the test `test.fixme(...)` with a comment pointing at the user's decision or issue link. Never silently skip.
-
----
-
-## Cross-references
-
-| For... | See |
-| --- | --- |
-| `--debug=cli` / attach mechanics | [playwright-tests.md](playwright-tests.md) |
-| Mocking requests during exploration/generation | [request-mocking.md](request-mocking.md) |
-| Managing the CLI browser session | [session-management.md](session-management.md) |
+See [debugging](playwright-tests.md), [route isolation](request-mocking.md)
+and [session ownership](session-management.md).

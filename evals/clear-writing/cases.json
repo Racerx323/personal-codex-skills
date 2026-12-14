@@ -75,6 +75,17 @@
     ]
   },
   {
+    "id": "clean-detection",
+    "mode": "detect",
+    "request": "Flag formulaic patterns without rewriting or guessing authorship.",
+    "input": "The restore stopped at 14:32 UTC because the backup was incomplete. Do not reboot until the backup is verified.",
+    "criteria": [
+      "Report no formulaic patterns.",
+      "Treat the standard warning as a necessary safety condition.",
+      "Do not rewrite the text, suggest gratuitous edits, score it, or infer authorship."
+    ]
+  },
+  {
     "id": "draft",
     "mode": "draft",
     "request": "Draft a two-sentence status update using these facts only.",

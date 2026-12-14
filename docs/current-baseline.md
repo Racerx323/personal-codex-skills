@@ -18,25 +18,14 @@ entries and 12 native Windows entries without load errors on Codex 0.160.0.
 The inventories differ by client. These results establish discovery, not
 behavioral quality, plugin installation or model-request routing.
 
-## October 22 Harness Engineering addition
+## December 14 Harness Engineering refresh
 
-Installed the reviewed personal Codex adaptation under
-`$HOME/.agents/skills/harness-engineering`. All three files match the maintained
-source bundle, including attribution and the upstream MIT notice. The manifest
-records the source base revision and working-tree status; this addition does not
-requalify the October 4 observations above.
-
-Metadata validation, Markdown checks, relative links, and a scoped secret scan
-passed. An actual repository-only audit of frame-and-sample completed without
-changing its working tree. An out-of-root symlink fixture exited 2 with an
-incomplete verdict. See [qualification](../evals/harness-engineering/qualification.json)
-for inputs, results, and bundle hashes. These are local execution and author
-self-review results, not independent model or routing evaluations.
-
-Fresh Codex CLI/IDE discovery remains to be checked on a subsequent turn or fresh
-client. Native Windows installation and cross-client parity were not tested.
-The original Cursor/Claude Code packages and Windsurf support status are recorded
-in the [development toolstack](../../homelab-docs/docs/development-tool-stack.md#editor-and-agent-integration).
+The [personal adaptation](../skills/harness-engineering/SKILL.md) now uses
+v1.12.5 for provenance. The [qualification record](../evals/harness-engineering/qualification.json)
+covers scope isolation, reference classifications and complete versus
+incomplete results. Fresh Codex CLI discovery found one enabled skill in
+both the workspace and the owning repository. Native Windows and IDE
+discovery remain untested. Existing repository workflow pins are unchanged.
 
 ## November 3 Clear Writing update
 
@@ -144,15 +133,43 @@ Poppler/Docling dispatch. Temporary test dependencies do not provision the norma
 skill interpreter. [Installation](../evals/book-to-skill/installation.json)
 records the replacement bundle, backup/rollback rehearsal, and current hashes.
 
+## December 14 Clear Writing update
+
+Only `references/patterns.md` changed in the installed bundle. The
+[portability test](../skills/clear-writing/references/patterns.md#portability-test)
+helps distinguish generic claims from useful standard language. The
+[evaluation record](../evals/clear-writing/README.md#december-14-portability-check)
+covers the new clean detection case and two existing cases.
+
+The prior ten files matched the manifest and their private backup. The file
+rollback rehearsal passed. The first installation check counted a staging
+file inside the destination and stopped before replacement. After staging
+outside discovery and rechecking both copies, the reference was replaced
+atomically. All ten installed hashes match the reviewed source.
+
+Fresh Ubuntu/WSL Codex CLI 0.177.4 discovery found one enabled Clear Writing
+entry and no load errors before and after installation. The November routing
+results remain historical. IDE and native Windows discovery were not tested.
+
+## December 14 Codebase Memory update
+
+The personal skill now follows 0.13.0. The [change result](../changes/2026-12-14-codebase-memory/RESULT.md)
+links the [qualification record](../evals/codebase-memory/qualification.json)
+to the [installed hashes and backup](current-installation.json). The isolated
+parent session tracked a child repository through a rename and restoration.
+Check each actual project's watch state separately. Fresh CLI discovery found
+one enabled entry without load errors.
+
 ## Version-qualified runtime checks
 
 | Component | Current version | Evidence |
 | --- | --- | --- |
-| LikeC4 CLI | 1.59.4; CI pin remains 1.59.1 | Repository validation passed for 16 model files; current parser and computed-membership fixtures are retained separately |
-| Playwright CLI | 0.1.22; Playwright/Core 1.64.0-alpha-1790635538000 | All ten synthetic lifecycle checks passed with Chromium 1247 / 155.0.8059.12 |
+| LikeC4 CLI | 1.61.1 (December 14), CI pin 1.59.1 | Repository validation passed for 16 model files; current parser and computed-membership fixtures are retained separately |
+| Playwright CLI | 0.1.26 with Playwright/Core 1.66.0-alpha-2026-12-10 | All 12 [lifecycle checks](../evals/playwright-cli/README.md) passed with Chromium 1259 / 160.0.8195.19 |
 | Mermaid CLI | 12.0.0; Puppeteer 25.12.0 | Default validation and SVG, PNG and PDF exports passed using chrome-headless-shell 154.0.8037.57 |
 
-See [runtime qualification](../evals/current/tool-qualification.json),
+The [LikeC4 review](../evals/likec4-dsl/README.md) records 40 public cases,
+32 parser checks and 14 semantic checks. See the [runtime qualification](../evals/current/tool-qualification.json),
 [LikeC4 parser cases](../evals/current/likec4-parser.json),
 [computed semantics](../evals/current/likec4-semantics.json), and
 [Playwright results](../evals/current/playwright.json). The Playwright report
@@ -163,10 +180,9 @@ setup prompt; it does not qualify real credential storage.
 ## Reusable evaluations and retained issues
 
 Keep [Clear Writing cases](../evals/clear-writing/cases.json), LikeC4 parser and
-semantic scripts, and the Playwright lifecycle harness. Author self-review
-outputs and superseded scenario grades are removed. The Clear Writing cases
+semantic scripts, and the Playwright lifecycle harness. The Clear Writing cases
 include missing completion status, supported by
-[one inconsistent behavioral finding](../evals/issues/clear-writing/unsupported-completion.json).
+[one inconsistent behavioral finding](https://github.com/Racerx323/personal-codex-skills/blob/20d6a401f91268aadda93b6dd0a3a206fe94e428/evals/issues/clear-writing/unsupported-completion.json).
 It does not establish a deterministic skill defect.
 
 Historical evidence remains for that behavioral issue and
@@ -182,3 +198,11 @@ The local Ubuntu installation matched the two files in the reviewed source
 bundle. Fresh CLI discovery listed the personal skill once, enabled, with
 zero load errors. See the [operator guide](project-cleanup-audit.md) and
 [qualification cases](../evals/project-cleanup-audit/qualification.md).
+
+## December 14 Book-to-Skill reader migration
+
+The standalone [project wrapper](book-to-skill.md) replaces the November
+Headroom reader. Run from the owning project. DOCX, PPTX, XLS and XLSX
+require the wrapper. PDF users can select it explicitly. Legacy DOC and
+PPT require converted copies. See the [runtime checks](../evals/book-to-skill/qualification.md)
+and [installation manifest](../evals/book-to-skill/installation.json).

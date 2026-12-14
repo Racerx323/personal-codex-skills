@@ -1,6 +1,6 @@
 ---
 name: likec4-dsl
-description: Create, edit, or explain LikeC4 models and exact CLI commands. Use for .c4/.likec4 files, predicates, deployment and dynamic views, relationship matching, or validation/export; not generic prose or unrelated UI work.
+description: Create, edit, or explain LikeC4 models and exact CLI commands. Use for .c4/.likec4 files, predicates, deployment and dynamic views, relationship matching, model diffs, safe deletion, or validation/export; not generic prose or unrelated UI work.
 ---
 
 # LikeC4 DSL
@@ -27,9 +27,10 @@ an old version example in a reference.
 | --- | --- |
 | Project scope and config | [configuration](references/configuration.md) |
 | Kinds, tags, and styles | [specification](references/specification.md), [style tokens](references/style-tokens-colors.md) |
-| Elements, relationships, FQNs | [model](references/model.md), [identifier validity](references/identifier-validity.md) |
+| Elements, Markdown links, relationships, FQNs | [model](references/model.md), [identifier validity](references/identifier-validity.md) |
 | Include/exclude and wildcard semantics | [predicates](references/predicates.md), [wildcards](references/include-predicates-wildcards.md) |
-| Static views | [views](references/views.md) |
+| Planned changes, previews and removal | [model diffs and safe delete](references/diffs.md) |
+| Static views and edge routing | [views](references/views.md) |
 | Deployment nodes and instances | [deployment](references/deployment.md) |
 | Sequence, parallel, and branching flows | [dynamic views](references/dynamic-views.md) |
 | Exact snippets or strict output | [task contracts](references/task-contracts.md) |
@@ -40,10 +41,14 @@ an old version example in a reference.
 
 Read only the references needed for the task. Retain exact distinctions between
 `*`, `_`, and `**`; use FQNs where required across files. For relationship extension,
-match source, target, kind, and title as needed to select the intended relationship.
+match both endpoints and preserve the original kind and title when present.
 Named deployment instances use `IDENTIFIER = instanceOf ELEMENT_ID` inside a
 deployment node, never at the deployment root. Ask for the containing node when
 it is unknown, or clearly label a fragment for insertion into an existing node.
+
+Before applying or discarding a diff or removing an element, preview the
+impact and check that the request covers every affected source. Keep
+inspection and preview requests read-only.
 
 ## Validate and deliver
 
@@ -56,7 +61,7 @@ likec4 validate --json --no-layout --file /path/to/project/model.c4 --file /path
 Repeat `--file` for the actual edited files. Relative file filters resolve against
 the command working directory; prefer absolute file paths when specifying a
 different project directory. Check `filteredFiles` matches the
-intended DSL-file count. Report `filteredErrors`, `totalErrors`, and process status
+intended DSL-file count. Check configuration diagnostics separately. Report `filteredErrors`, `totalErrors`, and process status
 accurately. Zero filtered errors does not establish project health or prove other
 errors are unrelated; inspect dependencies before making that claim. Run broader
 project validation when cross-file changes or repository policy require it.

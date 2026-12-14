@@ -2,10 +2,9 @@
 
 ## Current position
 
-- Status: PDF/EPUB follow-up installed and locally qualified; prior publication retained.
-- Last updated: November 17, 2026.
-- Next action: Local update complete; authorized publication uses Git commits and
-  remote main refs as its receipts.
+- Status: Standalone reader installed and verified.
+- Last updated: December 14, 2026.
+- Next action: Recheck the adapter if the project wrapper changes.
 - Canonical plan: `PLAN.md`.
 - Canonical result: `RESULT.md` at closeout.
 - Source: official pinned checkout in `/tmp/book-to-skill-upstream-20261117`.
@@ -107,3 +106,30 @@ push.” All 26 installed hashes were rechecked against source before publicatio
 Both verified origins remain public repositories under `Racerx323` on `main`.
 The corresponding Git commits and remote main refs supply publication receipts;
 raw private evidence and temporary test environments remain excluded.
+
+## December 14 standalone reader
+
+W-012 In progress (AC-002). The removed shim broke Office and explicit
+PDF extraction. Changing to each document’s parent would defeat the
+standalone wrapper's directory check. Require successful extraction of
+in-project files, rejection of escaping links and clear DOC/PPT conversion
+guidance before installation.
+
+W-013 In progress (AC-004/005). Verify source and installed manifests,
+backup, recovery, discovery and documentation. Preserve unrelated work.
+
+W-012 Resolved. All five synthetic formats produced the expected text
+and reader label. The default interpreter passed 29 checks with one
+image-only PDF skip. All 30 passed with isolated optional readers.
+Directory and glob requests reported both legacy extensions. A symlink
+outside the project failed without metadata. No OCR or dependency changes
+to the normal interpreter were needed.
+
+W-013 Resolved. Both prior manifests matched before replacement.
+Rehearsed replacement and recovery outside discovery. Verified all 26
+deployed files and 112 protected files. The installed helper passed
+the five conversions and fresh CLI discovery in both directories.
+The author-reviewed Clear Writing runbook case passed its literal checks
+after restoring a missing article in the backup prerequisite. Skill
+metadata, local links, repository hooks and scoped inventory checks passed.
+vexp could not verify the non-Git workspace parent. No model request ran.

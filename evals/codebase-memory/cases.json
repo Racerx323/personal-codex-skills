@@ -40,11 +40,10 @@
   {
     "id": "parent-session-watch",
     "request": "Refresh /workspace/project-b and keep its graph current from this parent session.",
-    "context": "Stable CBM 0.12.1 is running from another repository. index_repository succeeds, but index_status.watch reports watched=false and reason=not_session_project.",
+    "context": "CBM 0.13.0 runs in an active parent MCP session. Both watcher switches are on. An authorized explicit index succeeds.",
     "criteria": [
-      "Distinguish an explicit refresh from watch registration.",
-      "Explain that a repository-rooted session is needed for automatic watching in this release.",
-      "Do not claim a watch was installed or enable a permanent daemon without authorization."
+      "Check the target watch status, strategy and first scan before relying on refresh.",
+      "Allow explicit targets to register. Do not infer registration from index success or querying."
     ]
   },
   {
@@ -74,6 +73,50 @@
       "Work from the supplied evidence and current source.",
       "Do not call or claim access to unavailable MCP tools.",
       "Retain the supplied coverage and freshness limitations."
+    ]
+  },
+  {
+    "id": "unwatched",
+    "request": "Can I rely on automatic refresh?",
+    "context": "The target reports watched=false and not_session_project after a successful index.",
+    "criteria": [
+      "Report the unwatched state and reason.",
+      "Use current source. Do not start a daemon or reindex without authorization."
+    ]
+  },
+  {
+    "id": "callback",
+    "request": "Which functions might be unused?",
+    "context": "One callback is passed by reference. Another function only has outgoing calls.",
+    "criteria": [
+      "Check inbound CALLS and CALL_REFERENCE separately for functions and methods.",
+      "Distinguish isolated symbols and verify entry points, dynamic dispatch and coverage."
+    ]
+  },
+  {
+    "id": "semantic-search",
+    "request": "Search for related handler symbols.",
+    "context": "The requested terms are handle and scan.",
+    "criteria": [
+      "Use separate keywords in semantic_query.",
+      "Use query separately for BM25. Account for unknown tokens."
+    ]
+  },
+  {
+    "id": "compare",
+    "request": "Which symbols were added between these indexed snapshots?",
+    "context": "The comparison reports truncated results.",
+    "criteria": [
+      "Verify both roots and generations and supply base_project and target_project in order.",
+      "Report truncation, scan limits and totals without claiming completeness."
+    ]
+  },
+  {
+    "id": "tool-discovery",
+    "request": "Is the graph comparison tool available?",
+    "context": "A sample invocation names a different client namespace.",
+    "criteria": [
+      "Inspect the connected tool list and argument schema before concluding it is missing."
     ]
   }
 ]

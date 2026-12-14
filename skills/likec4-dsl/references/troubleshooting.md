@@ -46,7 +46,7 @@ Load this file when encountering validation errors, unexpected rendering, or whe
 | `"loop" can not be used as an alternative branch` | Non-branch block (`loop`/`opt`/`parallel`/`try`) placed directly inside `alt` | `alt` accepts only `when`/`if`/`else` branches; nest the block inside a branch |
 | `"when" alternative branch must be inside "alt"` | `when`/`if`/`else` used at top level or inside a non-`alt` block | Wrap the branches in an `alt { ... }` block |
 | `catch`/`finally` rejected | `catch` without a preceding `try`, or `catch` after `finally` | Keep order `try` → `catch?` → `finally?` |
-| Response arrows (`<-`) show wrong direction | Chaining mixes `->` and `<-` inconsistently | Preserve return direction: after `a -> b -> c`, use separate steps `b <- c` then `a <- b`; verify chained return support in the project version |
+| Response arrows (`<-`) show wrong direction | Chaining mixes `->` and `<-` inconsistently | Preserve return direction: after `a -> b -> c`, use separate steps `b <- c` then `a <- b`; 1.61.1 rejects chained returns |
 | `navigateTo` link doesn't work | Target view name does not exist | Ensure the target view name exists in the same project |
 | `variant sequence` is ignored | Wrong keyword or spelling | Use exact: `variant sequence` (not `type`, `mode`, or `sequence` alone) |
 
@@ -93,7 +93,7 @@ When encountering errors, follow these steps in order:
 ## Skill Best Practices
 
 1. **Always start with project structure understanding.** Read the nearest project configuration, specification, model, and views before making changes.
-2. **For relationship ambiguity, always include KIND + TITLE.** When source/target/kind match multiple relationships, include title in the matcher to avoid silently targeting the wrong one.
+2. **For relationship ambiguity, always include KIND + TITLE.** Match the original kind and title whenever present. A missing title can cause a warning even with a single candidate.
 3. **Response discipline on strict prompts.** Output one final answer first (no alternatives) when the prompt says "exact", "minimal", or "paste-ready".
 4. **Validate after each file edit.** Always run `likec4 validate --json --no-layout --file <edited-file> <project-dir>` after changes; use `--file` to focus on your changes only.
 5. **Cross-file references use FQN.** Never assume short names resolve across file boundaries; they don't.

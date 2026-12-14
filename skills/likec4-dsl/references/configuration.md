@@ -6,11 +6,16 @@ LikeC4 projects are defined by a config file. The file's location determines pro
 
 LikeC4 recognizes (in any order):
 
-| Format     | File names                                               |
+| Format | File names |
 | ---------- | -------------------------------------------------------- |
 | JSON/JSON5 | `.likec4rc`, `.likec4.config.json`, `likec4.config.json` |
-| JavaScript | `likec4.config.js`, `likec4.config.mjs`                  |
-| TypeScript | `likec4.config.ts`, `likec4.config.mts`                  |
+| JavaScript | `likec4.config.js`, `likec4.config.cjs`, `likec4.config.mjs` |
+| TypeScript | `likec4.config.ts`, `likec4.config.cts`, `likec4.config.mts` |
+
+The project default for edge routing is `styles.defaults.view.routing`.
+See [view routing](views.md#edge-routing) for precedence. Application settings
+use a separate [experimental file](cli.md#experimental-application-settings).
+A top-level DSL `styles` block cannot replace project configuration.
 
 ## JSON Config Schema
 

@@ -10,12 +10,16 @@ identifier = /^[a-zA-Z_][a-zA-Z0-9_-]*$/
 - **Contains** letters, digits, hyphens, or underscores only
 - **No dots**, no spaces, no special characters
 
+A name such as `payment-api` is one identifier. In `cloud.payment-api`,
+each component must independently satisfy the rule. A trailing hyphen is
+legal in 1.61.1. Preserve the original spelling in references.
+
 ## Valid examples
 
 | Valid | Why |
 | --- | --- |
 | `payment-api` | hyphens allowed |
-| `payment-` | trailing hyphen accepted by LikeC4 1.59.4 |
+| `payment-` | trailing hyphen accepted by LikeC4 1.61.1 |
 | `paymentAPI` | camelCase allowed |
 | `payment_service` | underscores allowed |
 | `service1` | digits allowed (not at start) |

@@ -51,9 +51,9 @@ model {
 
   // Extend existing relationship — anti-ambiguity matcher contract:
   // 1) SOURCE and TARGET always required.
-  // 2) Include KIND when typed relationships exist between source+target pair.
-  // 3) Include TITLE when multiple relationships share SOURCE/TARGET/KIND.
-  // Omitting KIND is WRONG (not merely ambiguous) when a typed relation exists.
+  // 2) Match the kind of the intended relationship if typed.
+  // 3) Match its exact title if titled, even for a single relationship.
+  // Check warnings for unmatched extensions.
   extend SOURCE -> TARGET { TAGS; PROPERTIES }
   extend SOURCE -[REL_KIND]-> TARGET "title" { TAGS; PROPERTIES }
 }
@@ -140,3 +140,24 @@ extend cloud.ui.dashboard -[http]-> cloud.backend.api "calls" {
 // Wrong: if a typed relationship exists, this silently targets the wrong relation
 // extend cloud.ui.dashboard -> cloud.backend.api "calls" { ... }
 ```
+
+## Markdown links
+
+In a triple-quoted Markdown value, reference an element by absolute project
+FQN. A bare link displays the element title. A label overrides it. Use
+`view:` for navigation to a view. For example, inside an API element:
+
+```likec4
+description """
+  Serves [[cloud.ui]]. See [[view:index]].
+
+  | Client |
+  | --- |
+  | [[cloud.ui\\|Frontend]] |
+"""
+```
+
+Outside a table, use `[[cloud.ui|Frontend]]`. Inside a table, keep both
+backslashes shown above. Plain strings and code spans do not resolve links.
+Avoid relative names, `this` and imported targets. Missing targets generate
+warnings. Check the diagnostics even when default validation succeeds.

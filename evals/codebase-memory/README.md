@@ -1,7 +1,7 @@
 # Codebase Memory evaluations
 
 [cases.json](cases.json) covers discovery order, direct-read routing, canonical
-project selection, incomplete coverage, stable session-scoped watching, and
+project selection, incomplete coverage, watch registration, query selection, snapshot comparisons, and
 authorization boundaries. Supply each request and context to the evaluator;
 keep the criteria separate when testing generated behavior.
 
@@ -10,13 +10,14 @@ of the skill can establish that instructions address a case; it cannot establish
 automatic model selection or compliance. Compare baseline and candidate under
 the same model, settings, and requests when making a behavioral comparison.
 
-[qualification.json](qualification.json) separates author self-review from native
-CBM checks and fresh Codex discovery. The native checks use a disposable Git
-repository with `compute` calling `increment`. A controlled symbol rename and
-restoration test watch freshness. Start the MCP process in the fixture repository,
-verify its watch and initial scan, and keep unrelated graphs unchanged. A process
-started elsewhere provides the negative `not_session_project` case for stable
-0.12.1. Delete only the disposable graph after testing.
+[qualification.json](qualification.json) distinguishes instruction review,
+native checks and client discovery. For 0.13.0, start a long-lived MCP client
+in a non-Git workspace below a private home with isolated cache and runtime
+directories. Explicitly index a disposable Git child with persistence off.
+Match its canonical root, check registration and wait for a Git scan before
+renaming a symbol. Confirm the new name replaces the old one, then restore
+and verify the inverse without manual indexing. Record unwatched outcomes
+separately. Close the client and remove only the isolated test tree.
 
 Keep raw logs, local paths, credentials, and private repository snippets outside
 this repository. Retain sanitized observations and exact source/deployment hashes.

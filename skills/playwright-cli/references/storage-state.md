@@ -1,30 +1,28 @@
 # Storage Management
 
-Manage cookies, localStorage, sessionStorage, and browser storage state.
+Use isolated test sessions. Examples that inspect or clear storage are for
+synthetic data only. Never dump a real profile to diagnose a login.
 
 ## Storage State
 
-Save and restore complete browser state including cookies and storage.
-
-### Save Storage State
-
-```bash
-# Replace the path with an owner-private task directory outside the repository
-playwright-cli state-save /absolute/private/task/auth.json
-
-# Save to specific filename
-playwright-cli state-save /absolute/private/task/auth.json
-```
-
-### Restore Storage State
+Use separate task-owned sessions and a private absolute file path.
+In 0.1.26 the tested export restored cookies and localStorage. It did
+not restore sessionStorage or IndexedDB. Validate authenticated behavior
+after navigation. If required state is missing, use the authorized login
+flow. Do not collect broader credentials to compensate.
 
 ```bash
-# Load storage state from file
-playwright-cli state-load /absolute/private/task/auth.json
-
-# Reload page to apply cookies
-playwright-cli open https://example.com
+# The source session already has authorized synthetic state.
+playwright-cli -s=source-id state-save /absolute/private/task/auth.json
+playwright-cli -s=target-id open
+playwright-cli -s=target-id state-load /absolute/private/task/auth.json
+playwright-cli -s=target-id goto http://127.0.0.1:8000
+playwright-cli -s=target-id snapshot
+playwright-cli -s=target-id close
 ```
+
+Close the source session when its task finishes. Keep the destination
+isolated. Opening another browser after loading state can lose that state.
 
 ### Storage State File Format
 
@@ -228,45 +226,6 @@ playwright-cli run-code "async page => {
     request.onblocked = () => reject(new Error('Database deletion blocked by an open connection'));
   }));
 }"
-```
-
-## Common Patterns
-
-### Authentication State Reuse
-
-```bash
-# Step 1: Login and save state
-playwright-cli open https://app.example.com/login
-playwright-cli snapshot
-playwright-cli fill e1 "user@example.com"
-playwright-cli fill e2 "password123"
-playwright-cli click e3
-
-# Save the authenticated state
-playwright-cli state-save /absolute/private/task/auth.json
-
-# Step 2: Later, restore state and skip login
-playwright-cli state-load /absolute/private/task/auth.json
-playwright-cli open https://app.example.com/dashboard
-# Already logged in!
-```
-
-### Save and Restore Roundtrip
-
-```bash
-# Set up authentication state
-playwright-cli open https://example.com
-playwright-cli eval "() => { document.cookie = 'session=abc123'; localStorage.setItem('user', 'john'); }"
-
-# Save state to file
-playwright-cli state-save /absolute/private/task/session.json
-
-# ... later, in a new session ...
-
-# Restore state
-playwright-cli state-load /absolute/private/task/session.json
-playwright-cli open https://example.com
-# Cookies and localStorage are restored!
 ```
 
 ## Security notes and ownership

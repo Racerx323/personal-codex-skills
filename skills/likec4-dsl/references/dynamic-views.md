@@ -225,7 +225,7 @@ dynamic view resilient-sync {
 
 ## Step Properties (Body)
 
-Attach a body block `{ ... }` to a step for additional metadata:
+Attach a body block `{ ... }` to a step for additional properties:
 
 ```likec4
 dynamic view with-notes {
@@ -260,13 +260,13 @@ relationship; step bodies support presentation overrides.
 
 ## Navigation & Drill-down
 
-Link to another view from a step:
+Link to another dynamic view from a step:
 
 ```likec4
 dynamic view high-level {
   customer -> frontend "browse"
   frontend -> backend "request data" {
-    navigateTo data-fetch-details  // Link to another view
+    navigateTo data-fetch-details  // Link to another dynamic view
   }
 }
 
@@ -275,7 +275,7 @@ dynamic view data-fetch-details {
 }
 ```
 
-- `navigateTo <view-name>` — renders as a clickable link to drill down.
+- `navigateTo <view-name>` — must target another dynamic view. A static view ID fails validation.
 - Use for progressive disclosure: high-level flows → detailed sub-flows.
 
 ## Variant: Sequence Diagram
@@ -457,7 +457,7 @@ Use `variant sequence` when the prompt explicitly asks for UML-style sequence re
 
 ## Installed-version compatibility
 
-LikeC4 1.59.4 accepts forward chains but rejects a repeated `<-` in a
+LikeC4 1.61.1 accepts forward chains but rejects a repeated `<-` in a
 single return expression. Use separate return steps, preserving direction and
 execution order, and validate against the project version. If a request demands
 chained returns, report this incompatibility rather than claiming validation.

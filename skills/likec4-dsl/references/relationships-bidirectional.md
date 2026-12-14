@@ -3,7 +3,7 @@
 ## Model and deployment declarations
 
 `A <-> B` declares one semantic bidirectional relationship in a model or
-between deployment nodes/instances. It is valid in LikeC4 1.59.4.
+between deployment nodes/instances. It is valid in LikeC4 1.61.1.
 Two declarations, `A -> B` and `B -> A`, instead represent two separately
 identified directed relationships with potentially different titles or kinds.
 

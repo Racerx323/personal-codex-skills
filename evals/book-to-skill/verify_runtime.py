@@ -66,6 +66,8 @@ class RuntimeChecks(unittest.TestCase):
         self.scratch = tempfile.TemporaryDirectory(prefix='book-skill-test-')
         self.addCleanup(self.scratch.cleanup)
         self.root = Path(self.scratch.name)
+        self.addCleanup(os.chdir, Path.cwd())
+        os.chdir(self.root)
         self.book = self.root / 'book.md'
         self.book.write_text('# Chapter 1\nObserve before changing.\n\n# Chapter 2\nMeasure the result.\n')
 
@@ -123,7 +125,7 @@ class RuntimeChecks(unittest.TestCase):
                 result, directory = self.extract(source, work='work' + suffix, extra=extra)
                 self.assertEqual(result.returncode, 0, result.stderr)
                 self.assertIn('Observe before changing', (directory / 'full_text.txt').read_text())
-                self.assertEqual(json.loads((directory / 'metadata.json').read_text())['extraction_method'], 'headroom-markitdown')
+                self.assertEqual(json.loads((directory / 'metadata.json').read_text())['extraction_method'], 'project-markitdown')
 
     def test_missing_epub_chapter_refuses_partial_book(self):
         source = self.root / 'broken.epub'
@@ -135,13 +137,35 @@ class RuntimeChecks(unittest.TestCase):
         self.assertFalse((directory / 'metadata.json').exists())
 
     def test_all_office_formats_use_required_reader(self):
+        self.assertEqual(markitdown.MARKITDOWN_EXTENSIONS, {'.docx', '.pptx', '.xlsx', '.xls'})
         for suffix in markitdown.MARKITDOWN_EXTENSIONS:
             source = self.root / ('book' + suffix)
             source.write_bytes(b'synthetic boundary fixture')
             with patch.object(utils, 'extract_with_markitdown', return_value='# Chapter 1\nVerified boundary.') as reader:
                 result = utils.extract_single_file(source, 'technical', 'yes')
             reader.assert_called_once_with(source)
-            self.assertEqual(result['extraction_method'], 'headroom-markitdown')
+            self.assertEqual(result['extraction_method'], 'project-markitdown')
+
+    def test_project_boundary_and_legacy_formats(self):
+        folder = self.root / 'sources'
+        folder.mkdir()
+        for suffix in ('.doc', '.ppt'):
+            (folder / ('old' + suffix)).touch()
+        for index, arg in enumerate((folder, folder / '*')):
+            result, directory = self.extract(arg, work=f'legacy{index}')
+            self.assertNotEqual(result.returncode, 0)
+            for suffix in ('.docx', '.pptx'):
+                self.assertIn(suffix, result.stderr)
+            self.assertFalse((directory / 'metadata.json').exists())
+        with tempfile.TemporaryDirectory() as outside:
+            source = Path(outside) / 'outside.docx'
+            write_docx(source)
+            link = folder / 'link.docx'
+            link.symlink_to(source)
+            result, directory = self.extract(link)
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn('owning project', result.stderr)
+            self.assertFalse((directory / 'metadata.json').exists())
 
     def test_missing_or_failed_reader_has_no_fallback(self):
         source = self.root / 'book.docx'

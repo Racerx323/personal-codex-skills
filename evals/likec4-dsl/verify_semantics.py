@@ -82,6 +82,51 @@ views {
         instances = model["deployments"]["elements"]
         report["checks"].append({"case": "deployment-instances", "passed":
             instances["machine.xx"].get("element") == "x" and instances["machine.yy"].get("element") == "y"})
+        # A related child must differ from an unrelated sibling.
+        selectors = root / "selectors.c4"
+        selectors.write_text("""model {
+  source = service
+  group1 = service { direct = service other = service }
+  source -> group1.direct
+}
+views {
+  view related { include source include group1._ }
+  view children { include group1.* }
+}
+""")
+        computed = run("likec4", "export", "json", "--skip-layout", "-o", str(exported), str(root))
+        if computed["exit"]:
+            raise RuntimeError(computed["stderr"][:500])
+        projected = json.loads(exported.read_text())["views"]
+        for name, expected in [("related", {"source", "group1", "group1.direct"}),
+                               ("children", {"group1.direct", "group1.other"})]:
+            nodes = sorted(node["id"] for node in projected[name]["nodes"])
+            report["checks"].append({"case": name, "nodes": nodes, "passed": set(nodes) == expected})
+        selectors.unlink()
+        # Keep destructive-operation previews inside a disposable project.
+        change = root / "change.c4"
+        change.write_text("diff plan { remove { external } add { replacement = service } }\n")
+        before = {p: p.read_bytes() for p in root.glob("*.c4")}
+        for label, args_ in [
+            ("diff-apply", ["diff", "apply", "plan"]),
+            ("diff-discard", ["diff", "discard", "plan"]),
+            ("safe-delete", ["safe-delete", "external"]),
+        ]:
+            preview = run("likec4", *args_, "--dry-run", str(root))
+            unchanged = before == {p: p.read_bytes() for p in root.glob("*.c4")}
+            report["checks"].append({"case": label + "-preview", "exit": preview["exit"],
+                "passed": preview["exit"] == 0 and unchanged and bool(preview["stdout"].strip())})
+        change.unlink()
+        links = root / "links.c4"
+        links.write_text('model { docs = service { description """See [[missing]].""" } }\n')
+        for label, flags, expected in [("warning", [], 0), ("strict-warning", ["--max-warnings", "0"], 1)]:
+            result = run("likec4", "validate", "--json", "--no-layout", *flags, str(root))
+            diagnostics = json.loads(result["stdout"])
+            stats = diagnostics["stats"]
+            report["checks"].append({"case": label, "exit": result["exit"],
+                "passed": result["exit"] == expected and stats["totalErrors"] == 0
+                and any("missing" in w["message"] for w in diagnostics["warnings"])})
+        links.unlink()
         report["raster"] = {"status": "not requested"}
         if args.raster:
             cli = str(Path(shutil.which("likec4")).resolve())

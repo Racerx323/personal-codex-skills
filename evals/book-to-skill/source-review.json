@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-17",
+  "date": "2026-12-14",
   "upstream_commit": "e7bb659d3261491c8b28793dcb9102fa64a46c22",
   "review_kind": "Author source and boundary review; not independent security audit.",
   "runtime_files": [
@@ -30,7 +30,7 @@
     },
     {
       "path": "book_to_skill/config.py",
-      "sha256": "e27f2d18168caa3d692147630a2da4c7f117310375e492e658865973b592c494",
+      "sha256": "1e9f831dcccc72f747b6e5650e26e63b7a5793d7ea7bef4e43ce4ec05bbff1a6",
       "upstream_identical": false,
       "imports": [
         "import os",
@@ -45,7 +45,7 @@
     },
     {
       "path": "book_to_skill/dependencies.py",
-      "sha256": "a132255b754586229890b59f48a9db73ada3c0e732116d452002261c9166c6c6",
+      "sha256": "a3b068d057917eef99861acdf5ac7f42b169fe6531c6952476540ae06312d903",
       "upstream_identical": false,
       "imports": [
         "from __future__ import annotations",
@@ -79,7 +79,7 @@
     },
     {
       "path": "book_to_skill/markitdown.py",
-      "sha256": "9d53ed87d88bf2304c1985bfd3843d3e1ef0dd6ab7e43699617a2c28c42080fb",
+      "sha256": "01382698156f65416b356c5b4a92d019fab5f69709d693e806980ef5ee1e22f9",
       "upstream_identical": false,
       "imports": [
         "from pathlib import Path",
@@ -280,7 +280,7 @@
     },
     {
       "path": "book_to_skill/utils.py",
-      "sha256": "d88bc4b84187ad43dbbb3d684f125e3b5b6d18ef8ce9c63c4df3ceb6e9ca7805",
+      "sha256": "8f8598a06ba1ef5b3354edd217b2ba806a2bc698dcbb622f91aa03fb77915abb",
       "upstream_identical": false,
       "imports": [
         "from __future__ import annotations",
@@ -414,7 +414,7 @@
     }
   ],
   "reviewed_boundaries": {
-    "external_processes": "PDF auto mode uses existing pdftotext, pypdf, pdfminer.six, or Docling by book type; explicit MarkItDown and required Office reading use the managed shim. External commands use argument lists and bounded timeouts. OCRmyPDF is guidance only, never executed.",
+    "external_processes": "PDF auto mode uses existing pdftotext, pypdf, pdfminer.six, or Docling by book type; explicit MarkItDown and required Office reading use project-markitdown in the caller’s working directory. External commands use argument lists and bounded timeouts. OCRmyPDF is guidance only, never executed.",
     "dependencies": "Installation implementation disabled, normalize-install-mode always no, and dispatch passes no regardless of caller flag. Existing optional modules may be imported.",
     "filesystem": "Random private workdir, empty owner-owned directory requirement, umask 077, per-source hashes before/after extraction, no activation/publication code. Calibre temporary conversion uses a task-owned TemporaryDirectory.",
     "epub": "ZIP members read in memory; no extractall. Unreadable referenced members now reject the source. Heading/spine checks remain heuristics. Source hashes are compared before and after extraction.",

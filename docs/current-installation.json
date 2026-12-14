@@ -14,17 +14,18 @@
         "licenses/stop-slop.txt": "2e2b2beaf41cc0ce28485455a62aed81777cdcdf68702e142427aef1cd720f2c",
         "licenses/unslop.txt": "6db72078be38e7d2d27151893486c6921fe704da23d9068c1db4427b3be2f49f",
         "references/final-check.md": "73ced836239418eba4ce297dd2a81bad074ca5d896778454034f066f6183e998",
-        "references/patterns.md": "d51c3ccb4aaa4ec37ed9829242dd0c90570d95151eb974acd3746613bccc9bb9",
+        "references/patterns.md": "1f493304485bd7779d0b2c38da37c9e445becdcae05af10a0f1b421e87a88fc7",
         "references/voice.md": "0d147c12395fd71dd56a4171746fa1d16ca3616960878ae88e33b2cf0c7e8ce1"
       },
-      "observation_date": "2026-11-03",
-      "source_commit": "75b81f09e32c2e139a0f0c5a2f58e5ad9ff47524",
-      "source_state": "Reviewed committed source.",
+      "observation_date": "2026-12-14",
+      "source_commit": "9eca948d332fd81a5d7626c7f93aa39652f1470a",
+      "source_state": "Base commit plus reviewed working-tree change to references/patterns.md. The file hashes identify the deployed bundle.",
       "backup_verified": true,
-      "rollback_rehearsal": "Passed baseline to candidate to baseline hash comparisons before installation.",
+      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261214T154740Z-clear-writing/clear-writing",
+      "rollback_rehearsal": "Verified all ten files at each step of baseline to candidate to baseline in private staging.",
       "discovery": {
         "client": "Ubuntu/WSL Codex CLI",
-        "version": "codex-cli 0.166.0",
+        "version": "codex-cli 0.177.4",
         "enabled": true,
         "load_errors": []
       },
@@ -38,84 +39,168 @@
       "installed_directory": "$HOME/.agents/skills/likec4-dsl",
       "source_matches_installed": true,
       "files": {
-        "ATTRIBUTION.md": "bd9544f83b84da0b2813da3b546f535d8de0255e221dbd7ad9b303c683601890",
+        "ATTRIBUTION.md": "5f4fc979235a531cca9c08156645cf10e1a61bf598215a27bbe647fcc15412af",
         "LICENSE.txt": "536b1e1c961552038f0bda5c755fff467883f914c21535c5d20a7f08c2a5ead2",
-        "SKILL.md": "f4052a008dbbfe266bdb3d2a04373826a6a935c7ceac3372b5435acf9cb856b7",
+        "SKILL.md": "ab29309c3a6d391e47b37c2122e87c0c7239a902ba1c7b2edd18049426e463c8",
         "references/bridge-leanix-drawio.md": "795ac716418d84e2d1366c72bbff07b8e6eb59b13156b232b064c8e97097ff79",
-        "references/cli.md": "c85981519b38985ae7f6e08789e8a8f7bee29f31e043abe7d539e66d7aa58217",
-        "references/configuration.md": "20be9b23e1c3a003f5dbdf6bb6ad386ac1f34a899407363b46ac935e4d5a9dd9",
-        "references/deployment.md": "a5097b6ea8977649284fb142f37017f47617eef992f517e715e42ab713630239",
-        "references/dynamic-views.md": "67bd9de83ba1d56055aae08705016a15dd9ea4da9aefef12c112a0b61da5a430",
+        "references/cli.md": "ed253bcb00c92e4e27756d017cf44715a4b6f24547560606c8eafae0616475a0",
+        "references/configuration.md": "c20863d36e5e9584a875c9581aa5856787e5bc851bb2073189a735851ff54ee0",
+        "references/deployment.md": "43b0eb4a66da0f2e20c514b0e98448efae6eb4e2d397332752c4978b93dad09d",
+        "references/diffs.md": "f23584188369efe42da49ab75d65914d5467b3785c1baade6a92789f3f2d016d",
+        "references/dynamic-views.md": "841c92c8549805d14b96734bab4ff9bc29df2f7d9c680521bf324e97a14de111",
         "references/examples.md": "3c5d9ea0a6b56331a490dc8236328a3b8cfed83859136fe3eeb82129de2f663a",
-        "references/identifier-validity.md": "634400df64dc607e078670190efc930743e5587369439eceeadef8de1953f11f",
-        "references/include-predicates-wildcards.md": "b9b5598b27b37f8cababa12adbba8163622d37ec71afd47e6622d7ab6352445f",
-        "references/model.md": "2f47038e8a6c99987b9b0ea12f18c4275e8371ab9839d313ed08b2a6071e08b9",
+        "references/identifier-validity.md": "6ea451e5d385df8076faa5eb8bb1642eedafdda23fdfe0de4a5c1d654523464f",
+        "references/include-predicates-wildcards.md": "446bbde7fce9ec36be6c6483957938d263612ea02cc48fc3f2fb559467ba7e4b",
+        "references/model.md": "fbc50e397c48d2d6f83d793020336ccbd09227805fcb3f6c30459a0a566e6c00",
         "references/predicates.md": "509dec57f3d8795674767ab0d8d56c82a43d4cd0b4cbea13b93fbfbab640c105",
-        "references/relationships-bidirectional.md": "fc8d1367fee9b5543b8da260f33bf257441f4183791419f47af7c32a7826328b",
-        "references/specification.md": "6eaa1857159e4b5e1f0c7e3b1d15bf9867c404cd654f8b2172ffd399a5530f02",
+        "references/relationships-bidirectional.md": "590aec6fd2ccc6232e0a7803b755a2860b9c1ed77b6a9869da2abb01f299482f",
+        "references/specification.md": "88f9350f031a2c8125abedebec35745702a108ed7866e2d8d25e567bd0a8af81",
         "references/style-tokens-colors.md": "5b247cb006255d24d56a50fa0ba469b2198d45c9c042b3c5ec348ba59098f16b",
-        "references/task-contracts.md": "c949448a9431739e0185ed00b782cece7ae8fa1fddc2ebba3ab1fdad13756450",
-        "references/troubleshooting.md": "c23bd744141d037cd0caa5f34b7337d1f9d11327e5a98e809d02aa6eae9ea2cf",
-        "references/views.md": "35cae72d775435f01eba91b05b7876de4a1bf360f8b6d1304201c499a89024f4"
-      }
+        "references/task-contracts.md": "60ab33037f3c99e2ec48dc86baf323fcd5116a63ca4155418d431bc756693c57",
+        "references/troubleshooting.md": "099f21a6f2e90317aacb790cb2a016fe05988b98260ea78a87fb82f7e6d6e681",
+        "references/views.md": "e9b834e9212e8b6ad90c27d307d372f23b7d4dbdd7340569c03d4b5a677a6750"
+      },
+      "observation_date": "2026-12-14",
+      "source_base_commit": "9eca948d332fd81a5d7626c7f93aa39652f1470a",
+      "source_state": "Reviewed local adaptation, bound to the complete working-tree hashes.",
+      "upstream_commit": "2339a2bdf00ab0054ad3c9ac22cc4d09236cd21b",
+      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261214-likec4-dsl-27s95966/likec4-dsl",
+      "rollback_rehearsal": "Baseline to candidate to baseline passed outside discovery.",
+      "protected_existing_files_unchanged": 119,
+      "discovery": {
+        "client": "Codex app-server 0.177.4",
+        "matches": [
+          {
+            "cwd": "/home/aaron/code",
+            "path": "/home/aaron/.agents/skills/likec4-dsl/SKILL.md",
+            "enabled": true
+          },
+          {
+            "cwd": "/home/aaron/code/personal-codex-skills",
+            "path": "/home/aaron/.agents/skills/likec4-dsl/SKILL.md",
+            "enabled": true
+          },
+          {
+            "cwd": "/home/aaron/code/homelab-docs",
+            "path": "/home/aaron/.agents/skills/likec4-dsl/SKILL.md",
+            "enabled": true
+          }
+        ],
+        "load_errors": [],
+        "model_requests": 0
+      },
+      "qualification": "evals/likec4-dsl/README.md"
     },
     "playwright-cli": {
       "source_directory": "skills/playwright-cli",
       "installed_directory": "$HOME/.agents/skills/playwright-cli",
       "source_matches_installed": true,
       "files": {
-        "ATTRIBUTION.md": "6c59e83afdaee00b93798ccb11f98e98e6001febc116f96e0f05b6d2c3edfad0",
+        "ATTRIBUTION.md": "deba917e24282833aaf1aa409d6638e1bbdb1fa0c44fa075808c34252b56b6f3",
         "LICENSE.txt": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b",
-        "SKILL.md": "52449480c0e112f90cd56b21ee35bfd8faf7ee29609c34d3dceadc426158e5b6",
-        "references/commands.md": "5886a571e73f51e38f3451fac76ae04956404f33a96f63ce2dc0f8ec41ab5289",
+        "SKILL.md": "853100a8c8d144db53a912104128a993f61e59dd84b02a6e06124d081ce8f793",
+        "references/commands.md": "e21ba2c2bc3b00bec7f217c30b213278b35ed9ef1f314ea8980e3649a63afc6e",
         "references/element-attributes.md": "bf19aa4671e0a50a0fefa9c790f39124e803060eefe395042b723c29fcb7faa2",
         "references/playwright-tests.md": "72ca2205168f643e79105f6c7e90bd3d6691b70c961c200f5ca9c23bd74bf130",
-        "references/request-mocking.md": "8fd2ba18af06b646f8b87f7677d9805cfcfb35d458a94aa95bc700ee0b070a65",
-        "references/running-code.md": "e4fab1c67bbe81f4319af28cd2af7ac1f614798de7175531fe7a71971272378e",
-        "references/session-management.md": "d2037a7a00062ded6fb38636091ca7b6c4d0bb7337cac65c516e3fa9a1599b2c",
-        "references/storage-state.md": "00183bebe9d71d88741e12776db187bcd21501d8f7bdc3df9c8355129b0dc940",
-        "references/test-generation.md": "bd4113a88a3683d87eccef0d6ba4a1bbf222193af998171b04e69f28bdeb54cf",
+        "references/request-mocking.md": "21ba9b5e9fb1a4bb114dde3b016544cc5af532b7d1f04bc74a95a29991d892b9",
+        "references/running-code.md": "5473b117275ec96410c7c9c634cdd93774cd8af8f9ee9bb00c58433071da089d",
+        "references/session-management.md": "fbf5f47c83fd171dd62056cfccac41f181ef8c6069c8df8f2560ae6454991cad",
+        "references/storage-state.md": "67da66a252b350cfc2363fa75bb17a16a3382e44ab753a94758dca606eef81fb",
+        "references/test-generation.md": "dc697b1046426afc6a0f9a2c9147ec1acd296a947e8827f0c9905d3372787d8f",
         "references/tracing.md": "4f52f845bfa01efae45c8a918f66e9d17284282331bd6531668c5135711bd735",
-        "references/video-recording.md": "3551e5aaec6360e8c5839a5a6e5c6f7df4018dac7a6781c525a3e55bac493f87"
-      }
+        "references/video-recording.md": "1736193e2b31e49e24efc1281d11a97ea93c78644370414ad6ab3116a0e4ec20"
+      },
+      "observation_date": "2026-12-14",
+      "source_base_commit": "9eca948d332fd81a5d7626c7f93aa39652f1470a",
+      "source_state": "Reviewed working-tree adaptation with complete installed hashes.",
+      "upstream_commit": "9d4d8e9a9070b2cb3438e64477b2f2674f52bce0",
+      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261214-playwright-cli-RgdkqvHY/playwright-cli",
+      "cli_backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261214-playwright-cli-RgdkqvHY/previous-cli",
+      "rollback_rehearsal": "Skill baseline to candidate to baseline passed outside discovery. CLI backup verified by hashes and symlink targets.",
+      "protected_existing_files_unchanged": 126,
+      "discovery": {
+        "client": "Codex app-server 0.177.4",
+        "matches": [
+          {
+            "cwd": "/home/aaron/code",
+            "path": "/home/aaron/.agents/skills/playwright-cli/SKILL.md",
+            "enabled": true
+          },
+          {
+            "cwd": "/home/aaron/code/personal-codex-skills",
+            "path": "/home/aaron/.agents/skills/playwright-cli/SKILL.md",
+            "enabled": true
+          },
+          {
+            "cwd": "/home/aaron/code/homelab-docs",
+            "path": "/home/aaron/.agents/skills/playwright-cli/SKILL.md",
+            "enabled": true
+          }
+        ],
+        "load_errors": [],
+        "model_requests": 0
+      },
+      "qualification": "evals/current/playwright.json"
     },
     "harness-engineering": {
-      "observation_date": "2026-10-22",
+      "observation_date": "2026-12-14",
       "source_directory": "skills/harness-engineering",
       "installed_directory": "$HOME/.agents/skills/harness-engineering",
-      "source_base_commit": "20d6a401f91268aadda93b6dd0a3a206fe94e428",
-      "source_state": "Reviewed working-tree adaptation; not committed by this task.",
+      "source_base_commit": "9eca948d332fd81a5d7626c7f93aa39652f1470a",
+      "source_state": "Reviewed working-tree adaptation verified by complete hashes.",
       "source_matches_installed": true,
-      "upstream_commit": "b8c3941ba49edcf69f973e26c1940dae487f7c7a",
+      "upstream_commit": "36ba47d7b06bf9e6c0bb2b03ddaf7a53201d4ea8",
       "files": {
-        "ATTRIBUTION.md": "6c62d6165b23a2bb812276717bd6afb350d2198157c69eae1fd161c52587d64f",
+        "ATTRIBUTION.md": "2686f75439e10a0ceef9354084ff879ecea777f05283f73b9595bcafad79bb87",
         "LICENSE.txt": "be1d3eca5498400987f757984f1159378001f520ec4badf9324902d1d6e26aa1",
-        "SKILL.md": "dbc68a48203138f48f58bbf421db02ce6967664e62997de08ed6f1bddf3dbfd4"
+        "SKILL.md": "d4d9d36c1f5adc7730b8c2e513b38f2a3c506c17532168c5ebe84a0f449f6417"
       },
-      "discovery": "Fresh client discovery pending; current conversation catalogue predates installation."
+      "discovery": {
+        "client": "Codex app-server 0.177.4",
+        "matches": [
+          {
+            "cwd": "/home/aaron/code",
+            "path": "/home/aaron/.agents/skills/harness-engineering/SKILL.md",
+            "enabled": true
+          },
+          {
+            "cwd": "/home/aaron/code/personal-codex-skills",
+            "path": "/home/aaron/.agents/skills/harness-engineering/SKILL.md",
+            "enabled": true
+          }
+        ],
+        "load_errors": [],
+        "model_requests": 0
+      },
+      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261214-harness-engineering-jhlc9ul1/harness-engineering",
+      "rollback_rehearsal": "Baseline to candidate to baseline passed outside discovery.",
+      "protected_existing_files_unchanged": 135,
+      "qualification": "evals/harness-engineering/qualification.json"
     },
     "codebase-memory": {
-      "observation_date": "2026-11-04",
+      "observation_date": "2026-12-14",
       "source_directory": "skills/codebase-memory",
       "installed_directory": "$HOME/.agents/skills/codebase-memory",
-      "source_base_commit": "badd701161ecb6d52c2ff07263d5e27c01b94613",
+      "source_base_commit": "9eca948d332fd81a5d7626c7f93aa39652f1470a",
       "source_state": "Reviewed source bundle; complete file hashes bind deployed contents. source_base_commit identifies the preparation base.",
       "source_matches_installed": true,
-      "upstream_commit": "a7158ac2f48ca646b4527341b76f930f2aeff87e",
+      "upstream_commit": "297cc707df4ec53f54e3abfe4e73713f545602a4",
       "files": {
+        "LICENSE.txt": "1f58f9911dc5e3bcb96de28bb28e7b6bb7eb323952d29569c5d7214a152146bb",
+        "SKILL.md": "5fabab9b64e4c77e04c03b192bb7559f01554c2335f2990a15e893e1518c411c",
+        "ATTRIBUTION.md": "48c94cd4845a8a4040750fe5decdc845ed9ffcd2eb447613610a1344e4a27cf7"
+      },
+      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261214T155941Z-codebase-memory/codebase-memory",
+      "backup_files": {
         "ATTRIBUTION.md": "4b9bc7c82bbc7540cd1d4c8fad04c2aa8ebfa4cd19d87a0d6435f76e8611c649",
         "LICENSE.txt": "1f58f9911dc5e3bcb96de28bb28e7b6bb7eb323952d29569c5d7214a152146bb",
         "SKILL.md": "d637a4a9fca0f46bd87881f6e822075eda763d62f5f0486449277be4a9fe83d2"
-      },
-      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261104T183422Z-codebase-memory-source/baseline",
-      "backup_files": {
-        "SKILL.md": "2de1ad47954264dce1c96dce7aa87364d4078fe68ca34147d41099f8b20ae4bf"
       },
       "backup_verified": true,
       "rollback_rehearsal": "Passed baseline to candidate to baseline complete file/hash comparisons in a non-discoverable staging tree.",
       "discovery": {
         "client": "Ubuntu/WSL fresh Codex app-server",
-        "version": "codex-cli 0.166.0",
+        "version": "codex-cli 0.177.4",
         "enabled": true,
         "load_errors": []
       },
@@ -168,23 +253,23 @@
       "qualification": "evals/project-cleanup-audit/qualification.md"
     },
     "book-to-skill": {
-      "observation_date": "2026-11-17",
+      "observation_date": "2026-12-14",
       "source_directory": "skills/book-to-skill",
       "installed_directory": "$HOME/.agents/skills/book-to-skill",
-      "source_base_commit": "e8484a6529d45c4f189a99273acaf07983c86681",
-      "source_state": "Reviewed working-tree PDF/EPUB revision; not committed by this follow-up.",
+      "source_base_commit": "9eca948d332fd81a5d7626c7f93aa39652f1470a",
+      "source_state": "Standalone project reader revision in the working tree.",
       "upstream_commit": "e7bb659d3261491c8b28793dcb9102fa64a46c22",
       "files": {
         "ATTRIBUTION.md": "2b755a5e39a6ef0df0b7fff76305e3e12db0e547a100651edf1135b89df35cab",
         "LICENSE.txt": "be9b04bccfb4bdab63de13663307c229c0aa5ca69b692e9c351ff7053da9faca",
-        "SKILL.md": "ac4c7204a08d54c10adbf264f9d306db9d09aed0edd421023df375462b53a201",
+        "SKILL.md": "12d834dce4c8956852e6ee716b7fdaff939797206cd4ef8d7b30344c2f70e137",
         "book_to_skill/__init__.py": "ada567aeb396ac2b11db2fd28cd46e5c8cff120c4ab67fedcdf6da228ec4dfc3",
         "book_to_skill/__main__.py": "2207592e7bad6433302d258a4cfc9384a406373f59e49392a56d8389d08803ea",
         "book_to_skill/cli.py": "2f1fce9b3e32208b502d61daa6d49e95fc4cf1ecdd5dd311349850c80a9f3615",
-        "book_to_skill/config.py": "e27f2d18168caa3d692147630a2da4c7f117310375e492e658865973b592c494",
-        "book_to_skill/dependencies.py": "a132255b754586229890b59f48a9db73ada3c0e732116d452002261c9166c6c6",
+        "book_to_skill/config.py": "1e9f831dcccc72f747b6e5650e26e63b7a5793d7ea7bef4e43ce4ec05bbff1a6",
+        "book_to_skill/dependencies.py": "a3b068d057917eef99861acdf5ac7f42b169fe6531c6952476540ae06312d903",
         "book_to_skill/exceptions.py": "bf9417993e577cea5130bc34f4241cafccd1dda1f2f1ac22a9e8a198cc9dedc8",
-        "book_to_skill/markitdown.py": "9d53ed87d88bf2304c1985bfd3843d3e1ef0dd6ab7e43699617a2c28c42080fb",
+        "book_to_skill/markitdown.py": "01382698156f65416b356c5b4a92d019fab5f69709d693e806980ef5ee1e22f9",
         "book_to_skill/parsers/__init__.py": "a8f740712820f8729cd3b6adca799d17a23e0b80205a29e511791aafc97723f0",
         "book_to_skill/parsers/calibre.py": "ed2589e86408cb5e82f795a20ce3cf8e32a9f8307fd3e838ba3a7c466f200d42",
         "book_to_skill/parsers/docx.py": "28b41c698238714f38c94d5cdd3a198035247dd805294bde269dd335561cf0b7",
@@ -194,8 +279,8 @@
         "book_to_skill/parsers/rtf.py": "4c7651489f94123022af987cc1dd13a533278f0110909fce695fc79c146bf80a",
         "book_to_skill/parsers/text.py": "5312d325b3f21c5977c1d7a276a2fda469d4ae81241636ede6e351c7eaacca80",
         "book_to_skill/sanitize.py": "c4cb40968458d77c8ce83e09e2f2b6243d084e62778d7e946a154b98ea71e1b1",
-        "book_to_skill/utils.py": "d88bc4b84187ad43dbbb3d684f125e3b5b6d18ef8ce9c63c4df3ceb6e9ca7805",
-        "references/extraction.md": "69c53e176ff3834a46327c70db881f55718a35b5420dc1d5391eab5755908605",
+        "book_to_skill/utils.py": "8f8598a06ba1ef5b3354edd217b2ba806a2bc698dcbb622f91aa03fb77915abb",
+        "references/extraction.md": "3ea6e97277ee611927efdcc5489a30145be132547e389951966f2f00b2b0824e",
         "references/generation.md": "6b3267bbf94300bac9425d96d68f752540290e0a75a8586395c9800617778bc4",
         "references/validation.md": "5caadd9ca75a8aea459c469dcd857d5f773953b62957d1f707fec10506365496",
         "scripts/extract.py": "f0641dc486c0d8323ebdde449dc80b49d1cd94a4aa2320058a2a13a2b48582ac",
@@ -203,12 +288,12 @@
         "tools/validate_skill.py": "2fa59311a309e1d82bfd3539c2738a1b8830be3fc04d02e14453b315fc2e7255"
       },
       "source_matches_installed": true,
-      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261117-book-to-skill-readers-gsc3l2sw",
+      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261214-book-to-skill-j467vl5b/book-to-skill",
       "rollback_rehearsal": "Passed baseline to candidate to baseline with complete hashes outside discovery.",
-      "protected_existing_files_unchanged": 104,
+      "protected_existing_files_unchanged": 112,
       "discovery": {
         "client": "Ubuntu/WSL fresh Codex app-server",
-        "version": "codex-cli 0.169.0",
+        "version": "codex-cli 0.177.4",
         "matches": [
           {
             "cwd": "/home/aaron/code",
@@ -233,6 +318,6 @@
     "backup_exists": true,
     "backup_sha256": "8e24b4ffcd0b8d35b76efcbd2f0ddc0d902cdd3fc06a611b052682939741186c"
   },
-  "note": "Change Control was added and hash-verified on November 9 with fresh Ubuntu/WSL discovery. Other skills retain their earlier observations; no prior bundle was replaced or requalified.",
-  "last_updated": "2026-11-09"
+  "note": "December 14 updated Playwright CLI, LikeC4 DSL, Harness Engineering, Clear Writing, Book-to-Skill and Codebase Memory. Clear Writing routing evidence dates from November 3. Other skills retain their own observations.",
+  "last_updated": "2026-12-14"
 }

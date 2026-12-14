@@ -249,7 +249,7 @@ def run_dependency_check() -> int:
     """
     print("book-to-skill — dependency check\n")
     from book_to_skill.markitdown import MARKITDOWN
-    print(f"  Office required / PDF optional: Headroom MarkItDown: {MARKITDOWN}")
+    print(f"  Office required / PDF optional: project-markitdown: {MARKITDOWN}")
     print(f"  Reader executable: {MARKITDOWN.is_file() and os_access(MARKITDOWN, X_OK)}")
     print("  Reader presence is not proof of per-format conversion support.\n")
 

@@ -1,58 +1,109 @@
 {
   "mode": "executed synthetic loopback qualification",
-  "cli_version": "0.1.22",
-  "playwright_version": "1.64.0-alpha-1790635538000",
-  "core_version": "1.64.0-alpha-1790635538000",
-  "cli_sha256": "fda252270793401d2856530a5f503adf7fc326fc07bed97e413138f67c50662b",
-  "harness_sha256": "7b11ca0b115ec76daeb2154c488b54f29bfc5586bc78044aeaf19a3d7ce78051",
-  "runtime_manifest_sha256": "f8a818e27de670929765493bb92715c0253336b5b99fd59918318305e84ef17c",
+  "cli_version": "0.1.26",
+  "playwright_version": "1.66.0-alpha-2026-12-10",
+  "core_version": "1.66.0-alpha-2026-12-10",
+  "cli_sha256": "a174d071b97fd0480e9ff25625d7bc2880f8a795152236360a6808e74ccaf614",
+  "harness_sha256": "3225f1e90a65e32c0c0409b95b8eb469864f5f2b9224671297dfeb9eae22e1bf",
+  "runtime_manifest_sha256": "2c793eed65cebb572d971b3a34ca75d672fea5b83f12e71816051f6fbc9a74a3",
   "private_root_mode": "0o700",
   "private_root_owner_matches": true,
-  "browser_executable": "<home>/.cache/ms-playwright/chromium-1247/chrome-linux64/chrome",
-  "browser_binary_sha256": "adf078f8f80eb9e980a07b4418af23b0f4008a83bc5756d5588055bc4d76c5a0",
-  "browser_binary_version": "Google Chrome for Testing 155.0.8059.12",
-  "observation_date": "2026-10-04",
+  "browser_executable": "<home>/.cache/ms-playwright/chromium-1259/chrome-linux64/chrome",
+  "browser_binary_sha256": "eee6647fcd39aee31cbc3e343fc9bf36193baf72d7d984bd6cbf4d131711fcf9",
+  "browser_binary_version": "Google Chrome for Testing 160.0.8195.19",
   "checks": [
     {
       "name": "installed_cli_browser_pairing",
-      "status": "pass"
+      "status": "pass",
+      "detail": {
+        "expected_browser_version": "160.0.8195.19",
+        "runtime_readback_matches": true
+      }
     },
     {
       "name": "snapshot_click_and_generated_action",
-      "status": "pass"
+      "status": "pass",
+      "detail": {
+        "generated_action": "await page.getByRole('button', { name: 'Details' }).click();"
+      }
     },
     {
       "name": "state_roundtrip",
-      "status": "pass"
+      "status": "pass",
+      "detail": "Cookies and localStorage restored. Tab storage and IndexedDB excluded."
     },
     {
       "name": "indexeddb_blocked_deletion",
-      "status": "pass"
+      "status": "pass",
+      "detail": {
+        "error_detected": true,
+        "cli_exit": 1,
+        "policy": "Inspect error payload as well as process exit"
+      }
     },
     {
       "name": "authoritative_failed_cli_assertion",
-      "status": "pass"
+      "status": "pass",
+      "detail": {
+        "cli_exit": 1,
+        "error_payload_detected": true,
+        "expectation_unchanged": true
+      }
+    },
+    {
+      "name": "route_isolation_and_cleanup",
+      "status": "pass",
+      "detail": "File mock scoped to one session. Removing it preserved the abort route."
+    },
+    {
+      "name": "formatted_eval_and_rgba",
+      "status": "pass",
+      "detail": "Private string output and RGBA screenshot"
     },
     {
       "name": "actual_trace_video_paths",
-      "status": "pass"
+      "status": "pass",
+      "detail": "Private trace and nonempty WebM plus MP4 container"
     },
     {
       "name": "targeted_cleanup",
-      "status": "pass"
+      "status": "pass",
+      "detail": "Targeted close preserves independently launched second session"
     },
     {
       "name": "attached_detach_preserves_preexisting_tabs",
-      "status": "pass"
+      "status": "pass",
+      "detail": {
+        "preexisting_tab_count": 2,
+        "same_tab_ids_and_urls": true,
+        "external_process_alive_after_detach": true
+      }
     },
     {
       "name": "generated_test_imports_and_assertions",
-      "status": "pass"
+      "status": "pass",
+      "detail": {
+        "passing_tests": 2,
+        "intentional_failing_tests": 1,
+        "fixture_relative_import": "../fixtures",
+        "standalone_navigation_present": true,
+        "runner_source": "Installed playwright/test via temporary @playwright/test alias; no package installed"
+      }
     },
     {
       "name": "raw_artifact_privacy",
-      "status": "pass"
+      "status": "pass",
+      "paths_with_excess_permissions": []
     }
   ],
-  "limitations": "Synthetic task profiles only; no real credential-store or authenticated-site qualification. Private raw logs and traces are excluded."
+  "passed": true,
+  "limitations": [
+    "Synthetic task-owned browsers only; no real user profiles or accounts",
+    "No extension attach or interactive paused-test generation exercised",
+    "Generated tests reuse CLI-emitted action; temporary module alias exposes installed playwright/test",
+    "No independent model evaluation or visual playback review."
+  ],
+  "observation_date": "2026-12-14",
+  "chromium_revision": "1259",
+  "stage_and_installed_checks_match": true
 }

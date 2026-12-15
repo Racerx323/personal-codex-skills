@@ -17,18 +17,22 @@ existing documents. Operations documents retain repeatable procedures, and
 architecture documents retain enduring design. Findings and permanent-document
 updates are tracked in the ledger; the change record links their owning sources.
 
+For deployment fixture decisions, use the existing
+[work ledger](../skills/change-control/assets/WORK.md) row before extending
+the test setup. Follow the [decision rule](../skills/change-control/SKILL.md#decide-whether-a-fixture-can-answer-the-question)
+on resumed work too. At closeout, compare similar entries for repeated work
+after the question was settled. Consider a targeted CI check only if the
+records show a recurring violation that automation can distinguish reliably.
+
 ## Deployment and recovery
 
-Follow [installation and recovery](installation.md). Deploy only the complete
-`skills/change-control` directory to `$HOME/.agents/skills/change-control`.
-The [manifest](current-installation.json) binds the installed file hashes and
-records the source base commit plus its uncommitted status where applicable.
-The workspace routing rule is a separate, backed-up edit to `AGENTS.md`.
-
-This is a new installation. To undo it, first compare installed hashes with the
-manifest, preserve any drift for review, and remove only the matching new bundle.
-Restore only the added workspace section from its verified backup; preserve
-unrelated subsequent edits. Update the manifest and verify fresh discovery.
+Follow [installation and recovery](installation.md). Install the complete
+`skills/change-control` directory under `$HOME/.agents/skills/change-control`.
+Check the [manifest](current-installation.json) for drift before rollback.
+Preserve any drift for review. Restore the verified prior bundle from the
+backup's `change-control/` directory. Compare the backed-up `AGENTS.md` with
+the workspace copy and revert only the fixture guidance from this update.
+Refresh the manifest and verify discovery.
 
 ## Qualification limits
 

@@ -36,3 +36,18 @@ discovery, or live infrastructure execution is established by these cases.
 The first substantial change remains the operational pilot for issue retention,
 resumption, and evidence-based closeout. A routing rule is guidance to the agent,
 not a mechanical guarantee that every finding is captured.
+
+## Deployment fixture review
+
+December 15, 2026 author walkthrough of the revised ledger guidance.
+
+- A local publication failure can test recovery. Use the existing regression
+  check first. Stop once restoration is verified. Target boot remains open.
+- A substitute database cannot establish a production import deadline.
+  Record the missing target timing and authority in the same row. Without
+  permission, leave the observation pending and report partial qualification.
+
+The runbook editing case retained all required literals. These are author
+checks. At the next deployment with a fixture decision, review the ledger
+for the decision, outcome and any work after the stopping point. Live use
+and independent model behavior remain unverified.

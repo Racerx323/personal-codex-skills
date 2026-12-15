@@ -24,6 +24,12 @@ reasoned disposition. Deferred needs a reason, owner, and durable destination.
 Preserve initial failures and item identity when appending the resolution.
 Include required operations/architecture documentation updates here.
 
+For a proposed deployment fixture or extension, use the relevant row above.
+Record the question, limits of existing checks, what the fixture can prove,
+the result that changes the next action and the stopping point. If only the
+target can answer, record the smallest observation needed and its authority.
+Append the outcome and any work beyond the stopping point at review.
+
 ## Execution record
 
 - Candidate revision or bundle identity:

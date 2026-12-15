@@ -75,6 +75,19 @@ Update the ledger after meaningful findings or validation, and before pausing,
 switching projects, or handing off. Keep status and next action at the top.
 Write any required handoff summary there rather than creating another document.
 
+### Decide whether a fixture can answer the question
+
+When proposing a new or expanded deployment fixture, use the relevant
+`WORK.md` entry or its equivalent. Before building anything, state the open
+question, why existing evidence and native checks fall short, what the
+fixture can prove, which result changes the next action and when to stop.
+
+If only the target can answer, stop fixture work. Record the smallest
+observation needed and check authority before contact. Preserve required
+regression, safety and recovery checks. On review or closeout, note whether
+the evidence changed the decision and whether work continued past the stop
+condition. Use prior entries to identify repeated unnecessary work.
+
 ## Prepare once, approve the operation, execute and accept
 
 Prepare the implementation and appropriate local qualification before presenting

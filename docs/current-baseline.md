@@ -206,3 +206,10 @@ Headroom reader. Run from the owning project. DOCX, PPTX, XLS and XLSX
 require the wrapper. PDF users can select it explicitly. Legacy DOC and
 PPT require converted copies. See the [runtime checks](../evals/book-to-skill/qualification.md)
 and [installation manifest](../evals/book-to-skill/installation.json).
+
+## December 15 Change Control update
+
+The [current manifest](current-installation.json) supersedes the November 9
+hashes for Change Control. All four installed files matched source. Fresh
+Codex app-server discovery found one enabled entry and no load errors in
+the workspace and skill repository. See the [review](../evals/change-control/qualification.md#deployment-fixture-review).

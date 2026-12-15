@@ -97,3 +97,10 @@ December 15 author walkthrough. Evidence that a guard armed and cancelled
 leaves expiry and restoration unverified. The reviewer should retain the
 guard and name the evidence needed to assess simplification. The NTPsec
 prompt is prepared for a separate review. No live guard was exercised.
+
+## Semantic precedence
+
+The [repeatability baseline](../engineering-methodology/qualification.md#december-15-repeatability-baseline)
+includes three observed skill reads and three decisions to retain the approved
+five-minute restoration requirement when its access-loss trigger applied.
+The scenario involved no actual service changes.

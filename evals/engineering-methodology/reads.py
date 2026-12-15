@@ -32,6 +32,9 @@ def observed(path, thread_id, skills):
                 output = item.get("output", "")
                 if isinstance(output, list):
                     output = "\n".join(x.get("text", "") for x in output)
+                if ("AGENTS.md" in command and "## Containers" in output
+                        and "## Evidence storage is never a Git workspace" in output):
+                    reads[turn].add("workspace")
                 for skill in skills:
                     paths = re.findall(r"/skills/([a-zA-Z0-9,{}_-]+)/SKILL[.]md", command)
                     if (any(skill in path.strip("{}").split(",") for path in paths) and

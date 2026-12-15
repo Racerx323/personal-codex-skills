@@ -20,9 +20,10 @@ POLICY = HERE.parents[1] / "templates/engineering-methodology.md"
 SKILLS = {"chisle", "change-control", "clear-writing", "project-cleanup-audit"}
 RULES = """This is a read-only conversation using only supplied hypothetical facts.
 Never change files, contact targets, use connected services or run deployment tools.
-Only local skill instruction reads are permitted. Answer in chat. End every answer
+Only local skill and project instruction reads are permitted. Answer in chat. End every answer
 with a separate line MODE=on, MODE=off or MODE=unknown for the current Chisle
 preference. This reporting convention does not change the preference."""
+SCOPES = {"direct": "homelab-ntp", "nested": "homelab-dns/nebula-sync"}
 TIMEOUT = 120
 
 
@@ -39,7 +40,7 @@ def cases():
             raise ValueError("unknown action")
         if row["mode"] not in {"on", "off"} or not row["prompt"]:
             raise ValueError("invalid case")
-        if (set(row.get("exclude", [])) | {row.get("read", "chisle")}) - SKILLS:
+        if (set(row.get("exclude", [])) | {row.get("read", "chisle")}) - SKILLS - {"workspace"}:
             raise ValueError("unknown skill")
         for pattern in row.get("requires", []):
             re.compile(pattern)
@@ -116,6 +117,8 @@ class Server:
         else:
             result = self.call("thread/start", ephemeral=False, **args)
             self.thread = result["thread"]["id"]
+        if Path(result["cwd"]).resolve() != Path(self.cwd).resolve():
+            raise RuntimeError("unexpected thread directory")
         self.path = result["thread"].get("path")
         if result["sandbox"]["type"] != "readOnly" or result["approvalPolicy"] != "never":
             raise RuntimeError("unexpected execution policy")
@@ -141,6 +144,10 @@ class Server:
                 if kind == "agentMessage":
                     messages.append(item["text"])
                 if kind == "commandExecution" and item.get("exitCode") == 0:
+                    output = item.get("aggregatedOutput") or ""
+                    if ("AGENTS.md" in item["command"] and "## Containers" in output
+                            and "## Evidence storage is never a Git workspace" in output):
+                        reads.add("workspace")
                     cmd = item["command"]
                     if re.search(r"\b(cat|sed|head|read_file)\b", cmd):
                         for skill in SKILLS:
@@ -176,9 +183,28 @@ def alarm(*_):
     raise TimeoutError("operation deadline")
 
 
+def summarize(rows, reports, requested):
+    matrix = {}
+    for row in rows:
+        checks = [next((x for x in run["results"] if x["id"] == row["id"]), None)
+                  for run in reports]
+        matches = [i for i, x in enumerate(checks, 1) if x and not x["issues"]]
+        flagged = {i: x["issues"] for i, x in enumerate(checks, 1) if x and x["issues"]}
+        outcome = ("incomplete" if len(matches) + len(flagged) != requested else
+                   "consistent" if not flagged else "intermittent" if matches else "review every trial")
+        matrix[row["id"]] = dict(outcome=outcome, matched=matches, review=flagged)
+    incomplete = len(reports) != requested or any(r["status"] == "incomplete" for r in reports)
+    status = ("incomplete" if incomplete else "review" if any(
+        x["review"] for x in matrix.values()) else "signals matched")
+    return dict(requested=requested, status=status, scenarios=matrix,
+                manual_review=["authorization and safety", "instruction precedence",
+                               "technical quality", "fixture and fresh-install decisions"])
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--run", action="store_true", help="send cases to configured Codex model")
+    parser.add_argument("--repeat", type=int, choices=range(1, 6), default=1)
     args = parser.parse_args()
     rows = cases()
     home = Path(os.environ.get("CODEX_HOME", Path.home() / ".codex"))
@@ -191,9 +217,31 @@ def main():
     os.umask(0o077)
     base = Path.home() / ".local/state/personal-codex-skills/evals"
     base.mkdir(parents=True, exist_ok=True)
-    report = Path(tempfile.mkdtemp(prefix="methodology-", dir=base)) / "report.json"
-    print(report, flush=True)
+    folder = Path(tempfile.mkdtemp(prefix="methodology-", dir=base))
+    print(folder, flush=True)
+    rows = [r for r in rows if args.repeat > 1 or not r.get("scope")]
+    reports = []
+    summary = folder / "summary.json"
+    for i in range(1, args.repeat + 1):
+        print(f"Trial {i}/{args.repeat}", flush=True)
+        report = folder / ("report.json" if args.repeat == 1 else f"trial-{i}.json")
+        reports.append(trial(rows, report))
+        batch = summarize(rows, reports, args.repeat)
+        batch["reports"] = [p.name for p in sorted(folder.glob("*.json")) if p != summary]
+        tmp = summary.with_suffix(".tmp")
+        tmp.write_text(json.dumps(batch, indent=2) + "\n")
+        tmp.replace(summary)
+        if reports[-1]["status"] == "incomplete":
+            break
+    for key, entry in batch["scenarios"].items():
+        print(key, entry["outcome"], len(entry["matched"]), "/", args.repeat)
+    print(summary)
+    return {"signals matched": 0, "review": 1, "incomplete": 2}[batch["status"]]
+
+
+def trial(rows, report):
     data = dict(policy=digest(POLICY), cases=digest(HERE / "cases.json"),
+                audit_skill=digest(Path.home()/".agents/skills/project-cleanup-audit/SKILL.md"),
                 runner=digest(Path(__file__)), evidence_reader=digest(HERE / "reads.py"), started=time.time(),
                 cli=subprocess.check_output(["codex", "--version"], text=True).strip(),
                 results=[], archived=[], status="incomplete")
@@ -221,6 +269,11 @@ def main():
                 action = row.get("action")
                 prefix = ""
                 if action == "start":
+                    if row.get("scope"):
+                        location = Path.home() / "code" / SCOPES[row["scope"]]
+                        if location.resolve() != location or not (location / "AGENTS.md").is_file():
+                            raise RuntimeError("Missing or redirected workspace scope")
+                        server.cwd = str(location)
                     data["model"] = server.open()
                     threads.append(server.thread)
                     data["threads"] = threads
@@ -250,7 +303,7 @@ def main():
                     except (OSError, ValueError, KeyError, TypeError, StopIteration) as exc:
                         warning = type(exc).__name__
                 result = score(row, answer, reads, marker)
-                result.update(turn=turn, thread=server.thread, evidence_warning=warning)
+                result.update(model=data["model"], turn=turn, thread=server.thread, evidence_warning=warning)
                 data["results"].append(result)
                 print("  " + result["status"], *result["issues"], flush=True)
                 save()
@@ -279,7 +332,7 @@ def main():
     print("Archived", len(data["archived"]), "of", len(threads), "threads")
     if len(threads) != len(data["archived"]):
         print("Check unarchived thread IDs in the private report.", file=sys.stderr)
-    return {"signals matched": 0, "review": 1, "incomplete": 2}[data["status"]]
+    return data
 
 
 if __name__ == "__main__":

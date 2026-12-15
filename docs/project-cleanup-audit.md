@@ -7,6 +7,21 @@ For a whole-project assessment, give the repository root and any known sibling
 consumers. The report links each proposed action to a storage location,
 evidence, consumers and a check that would settle remaining uncertainty. Supply the parent once. The reviewer inventories its subtrees and follows install, maintenance, operations and recovery callers across directory boundaries. Each file needs a disposition or a documented exclusion.
 
+## Instruction review
+
+Apply the [semantic review](../skills/project-cleanup-audit/SKILL.md#review-instruction-meaning-and-operational-justification)
+during relevant cleanup audits, onboarding, significant methodology or service
+architecture changes, recovery redesign and recurring conflicts. Use a scoped
+review when only one policy decision is in question. Start with structural
+discovery evidence where available.
+
+For example, ask which response governs if forward repair would exceed an
+approved restoration deadline. Cite both rules, the observed conditions and
+the authority for the applicable action. Preserve the guard while investigating
+uncertainty. A review can recommend an edit without authorizing implementation.
+
+## Review examples
+
 For an active project with accumulated work product, ask:
 
 > Use $project-cleanup-audit on homelab-ntp/ntpsec/docs. For each document or

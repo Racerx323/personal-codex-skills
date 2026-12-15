@@ -4,6 +4,19 @@
 Apply these defaults across projects. Respect scope, local safety requirements,
 required tests and approval boundaries. Stop on uncertain state or authority.
 
+## Workspace discovery
+
+When working in `$HOME/code` or any checkout beneath it, read
+`$HOME/code/AGENTS.md` before repository work if its contents are absent
+from the active context. Use the actual file, including when starting inside
+a repository or nested component. When moving into a project, read any
+missing repository and service instructions along the path to the work.
+Apply workspace tooling, discovery order, storage and operational constraints
+alongside local safeguards. If unavailable, report the gap before affected
+work. Never infer live authority from instructions. After changing installed
+global or workspace instructions, reconcile the private snapshots using
+the workspace procedure.
+
 ## Chisle default
 
 At the start of each session, resolve `chisle:chisle` from the current skill

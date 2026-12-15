@@ -53,6 +53,28 @@ a named exclusion. Split mixed groups until each recommendation is actionable.
 For any unresolved family, state exactly what evidence or owner decision is
 missing. Sampling can support a finding but cannot establish whole-root coverage.
 
+## Review instruction meaning and operational justification
+
+Include this review in applicable project audits. For an instruction-only
+request, stay within the named policies and their supporting evidence.
+Compare active global, workspace, repository and service instructions with
+the owning runbook, implementation and acceptance record. Distinguish rules
+actually loaded from rules available on disk. Respect the review boundary.
+
+For each conflicting, duplicated, stale or disproportionate requirement,
+cite both passages and the affected operation. Name the decision each would
+produce, which rule governs and why. Check authority, phase, failure impact,
+current consumers and whether a smaller check preserves required protection.
+A local recovery deadline can constrain fail-forward. Brevity cannot remove
+evidence. A passing fixture cannot demonstrate another host's capacity.
+Trace permanent manual fixes into fresh provisioning.
+
+Recommend retain, reconcile, simplify, relocate, remove or investigate.
+Give the owner, proposed correction, risk of changing it and smallest
+confirming check. If evidence or authority is uncertain, preserve protection,
+flag the decision and state what would settle it. Report only. Never apply
+a correction during the audit.
+
 ## Check that accepted fixes survive a fresh installation
 
 For installation or change-record reviews, trace in-scope accepted corrections

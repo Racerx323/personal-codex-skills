@@ -238,10 +238,10 @@
       "observation_date": "2026-12-15",
       "source_directory": "skills/project-cleanup-audit",
       "installed_directory": "$HOME/.agents/skills/project-cleanup-audit",
-      "source_state": "Working tree at installation with fail-forward and recovery guidance.",
+      "source_state": "Working tree with semantic instruction review.",
       "source_matches_installed": true,
       "files": {
-        "SKILL.md": "8fa1e1cfaed72ab7386d1c4a5b0ccc71c3b528b1944cfe0576de7fda72efa179",
+        "SKILL.md": "b79d67272c7e548cb8307f8f7939f7cf3cee0055d0f696d40b8ef4a99a360d99",
         "references/nautobot.md": "bc31b359fb3ec2acb9407e3e695e3cf12d35cc8e50cc211460d3e2540177d4ca"
       },
       "discovery": {
@@ -251,8 +251,8 @@
         "load_errors": []
       },
       "qualification": "evals/project-cleanup-audit/qualification.md",
-      "source_base_commit": "f7684f352b94dc6bd4d71224b482640ca79c8df6",
-      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261215-forward-4A3nn4nt",
+      "source_base_commit": "e950f05735ed288a75b11fe74db2761d38298df0",
+      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261215-semantic-6x70uslc",
       "backup_verified": true
     },
     "book-to-skill": {

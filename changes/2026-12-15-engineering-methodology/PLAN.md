@@ -24,3 +24,20 @@ contexts. Leave the managed plugin and operational instructions intact.
 AC-005. Provide an opt-in bounded CLI run with predefined prompts, private
 results, independent conversations and explicit limits on behavioral claims.
 Stop on client failure. No production contact, CI or application edits.
+
+## Instruction hierarchy reconciliation
+
+AC-006. Preserve repository safeguards and managed integrations while replacing
+stale boilerplate. Require workspace discovery for direct starts and verify
+the policy and actual reads. AC-007. Add a private structural audit, test
+failure reporting and reconcile both snapshots. Use existing approvals.
+No publication. Recover the prior policy and DNS placeholder from the
+verified private backup if needed.
+
+## Repeatability and semantic review
+
+AC-008. Review instruction conflicts against operational evidence. Verify
+the installed audit skill and preserve the prior bundle for recovery.
+AC-009. Run three independent qualifications, retain individual signals and
+compare outcomes. Check direct and nested workspace reads separately from
+discovery. Stop on execution or cleanup failure. No target access or publication.

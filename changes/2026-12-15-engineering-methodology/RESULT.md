@@ -66,3 +66,40 @@ Accepted for the bounded Ubuntu/WSL evaluation. The [baseline](../../evals/engin
 preserves the initial measurement gap and the second run. The command checks
 observable signals and leaves interpretation of technical quality to review.
 All four evaluation threads were archived. No production access was required.
+
+## AC-006 Instruction hierarchy
+
+Pass for local CLI discovery. The updated global rule directs checkout
+sessions to read missing workspace guidance. An untracked nested Git marker
+containing only an empty placeholder was moved to private backup. The DNS
+parent and installer instructions now both reach a fresh nested session.
+The session answered from those instructions without a separate workspace
+read. A second probe in NTP returned workspace file content and correctly
+applied the Podman wrapper requirement. Both probes were archived. Automatic
+compliance on every turn remains unproven.
+
+All 13 behavioral signals matched and both evaluation threads were archived.
+Five generic policies now point to actual validation sources. The managed
+vexp sections and following service rules matched the original contents.
+Private snapshot verification passed. No service or live recovery changes.
+
+## AC-007 Structural audit
+
+Pass. The private command checked the workspace, eleven checkout roots and
+seven nested scopes with zero findings or diagnostic errors. Five local
+tests passed including nested marker detection and broken reference checks.
+The workspace-level vexp completion helper still lacks a Git change set.
+Semantic review remains manual. See the [architecture](../../docs/engineering-methodology.md#discovery-across-repositories).
+
+## AC-008 Semantic review
+
+Accepted locally. Both installed audit files match source. Three independent
+cleanup responses selected the narrower service safeguard and preserved
+the sole recovery copy. No live guard was exercised.
+
+## AC-009 Trial comparison
+
+Accepted for the [bounded CLI sample](../../evals/engineering-methodology/qualification.md#december-15-repeatability-baseline).
+All 45 signals matched, including six workspace reads. Local checks covered
+mixed, repeated and incomplete outcomes and command forwarding. The workspace
+vexp helper remains unavailable outside a Git root. No publication occurred.

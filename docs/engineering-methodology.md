@@ -12,11 +12,24 @@ in the active Codex home. Keep the rest of the workstation file private.
 | Workspace `~/code/AGENTS.md` | Discovery order, tooling, trusted destinations, bundle provenance, host continuity and private storage |
 | Repository and service instructions | Mandatory checks, local exceptions, availability, data integrity, recovery and rollout requirements |
 
-These are ownership boundaries. A direct checkout start can skip the parent
-workspace. Check the active rules before operations. Start from the workspace
-or read its applicable instructions explicitly when its tooling or storage
-rules matter. Keep deployment exceptions with the service owner. For example,
-a forward fix cannot delay an NTP guard or bypass a database checkpoint.
+## Discovery across repositories
+
+The [global discovery rule](../templates/engineering-methodology.md#workspace-discovery)
+connects four levels. Codex loads global instructions. A session at the
+workspace parent sees the workspace file. A direct Git checkout start can
+skip that file, so the rule calls for reading it before repository work.
+Within a checkout, apply the root instructions and then the instructions
+for the nested service. Read any missing levels when switching projects.
+If required instructions are unavailable, identify the gap before affected
+work. A forward fix cannot delay an NTP guard or bypass a database checkpoint.
+
+For a new checkout, keep local commands and constraints at its root. Add a
+service file only for narrower requirements. Avoid placeholder Git markers.
+Run `codex-config audit --report` to check discovery and links, then verify
+a representative workspace-dependent request in a fresh session. Inspect
+tool evidence of the read. A loaded rule alone cannot prove compliance.
+The private configuration README documents audit scope and exit codes.
+Repeat after project moves, routing changes or material CLI upgrades.
 
 Install [personal skills](installation.md) separately. The global rule selects
 Clear Writing for prose and Change Control for substantial or resumed changes.
@@ -67,10 +80,15 @@ From the root of this repository, run the following command when the policy,
 Chisle or Codex changes materially, or when behavior appears to drift.
 
 ```bash
-python3 evals/engineering-methodology/run.py --run
+codex-config verify --behavioral --repeat 3
 ```
 
-Omit `--run` to check the installed policy and case definitions offline.
+Use `codex-config verify --behavioral` for one short run. Use
+`python3 evals/engineering-methodology/run.py` for offline case validation.
+Run `codex-config audit` after instruction edits or checkout changes.
+For onboarding, deployment architecture or recovery changes, and repeated
+conflicts, include [semantic review](project-cleanup-audit.md#instruction-review).
+Use a targeted review for an unexpected operational decision.
 The live command uses your configured model and consumes usage. See the
 [operator notes and baseline](../evals/engineering-methodology/qualification.md)
 for what the checks establish, where answers are stored and how to interpret

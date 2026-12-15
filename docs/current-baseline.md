@@ -240,3 +240,8 @@ The [global installation](engineering-methodology.md) supersedes earlier
 workspace routing observations for Clear Writing and Change Control.
 Historical skill snapshots retain their original hashes. See the
 [discovery results](../changes/2026-12-15-engineering-methodology/RESULT.md).
+
+## December 15 semantic instruction review
+
+The installed cleanup skill matched both maintained files after a verified
+backup. See the [observed precedence decisions](../evals/project-cleanup-audit/qualification.md#semantic-precedence).

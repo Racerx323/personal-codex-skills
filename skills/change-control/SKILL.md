@@ -175,6 +175,25 @@ authority; ordinary implementation notes belong in the ledger. Preserve failed
 attempts and verify current state before deciding on a retry. Never replay a
 consumed operation merely to get a clean result.
 
+### Apply corrective authority
+
+Classify by consequences. Local work uses task authority. For routine live
+changes ask once. For controlled changes include limits and recovery triggers.
+For irreversible effects or loss of access preserve explicit stage gates.
+Present the candidate, targets, exclusions, expiry, attempt limits and allowed
+corrections together. A fleet approval must specify inventory, pilot, sequence,
+minimum healthy capacity and halt criteria. Respect stricter local boundaries.
+
+Bind the actual reply to the reviewed proposal. Supply required hashes from
+that record automatically when allowed. Compare independently before use.
+A mismatch stops execution. A planned correction may inherit approval only
+if its class and effects were explicitly allowed and authority remains valid.
+Review the delta, update maintained sources, revalidate affected paths and
+link the new immutable candidate to the decision. After partial execution
+establish effects and consumption first. Stop on unknown state. Seek focused
+approval once for any material difference, expired scope or exact gate that
+requires it. Retain raw identities privately and link sanitized references.
+
 ## Close with evidence
 
 Before claiming completion, reconcile every acceptance criterion and ledger

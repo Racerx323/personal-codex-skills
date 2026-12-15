@@ -53,6 +53,9 @@ Choose by phase. A sentence suffices for a simple change.
 
 - Work authorized now:
 - Concrete live operation requiring approval, if any:
+- Consequences and approval level, targets, order and exclusions:
+- Allowed corrections, limits, expiry, consumption and renewal triggers:
+- Integrity check and owner-specific gates:
 - Included preflight, change, acceptance, and recovery:
 - Separately governed actions:
 

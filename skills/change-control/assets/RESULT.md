@@ -13,6 +13,10 @@ review or closeout. Pending is a working state only.
 
 ## Work products and evidence
 
+- Approval count and reasons for renewal, corrections and affected checks:
+- Integrity verification, partial effects, fleet and recovery outcomes:
+- Scanner findings and private evidence references without raw receipts:
+
 | Task or attempt ID | Deliverable or observation | Source, revision, scope and date | Artifact or evidence reference |
 | --- | --- | --- | --- |
 

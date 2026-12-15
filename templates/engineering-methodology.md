@@ -68,6 +68,27 @@ link the governing source and state when implementation choices need review.
 Leave accurate guidance alone. In read-only work report exact passages and
 proposed corrections. Obtain applicable authority for sibling edits and live work.
 
+## Operational authorization
+
+Ask once for a specific operational outcome, proportionate to its consequences.
+Present the reviewed candidate, targets and order, allowed effects, diagnostics,
+correction classes and limits, exclusions, window, acceptance, recovery and
+stops together. Include preflight through verification and conditional recovery.
+A clear reply to that proposal suffices where local rules permit. No routine
+checksum transcription. Verify integrity automatically against the independently
+reviewed identity before use. Keep generated receipts and hashes private.
+An identifier or newly computed digest alone grants no authority.
+
+Reconcile state and remaining authority before continuing. Only explicitly
+covered corrections may proceed under the same approval. Review the delta,
+requalify affected paths and bind a fresh candidate to the decision. Never
+modify sealed inputs. Preserve exact gates and consumption limits. Stop on
+unexpected drift, ambiguity or expiration. For material changes request only
+the affected decision after review. This includes changes to targets, release,
+dependencies outside scope, privileges, data effects, availability, resource
+limits, security, recovery or acceptance. Preserve separate send, publication
+and destructive action requirements.
+
 ## Failure handling and reassessment
 
 Default to fail-forward. Preserve failures, reconcile state and correct maintained

@@ -74,6 +74,13 @@ workspace Chisle section from the same private backup under
    [migration results](../changes/2026-12-15-engineering-methodology/RESULT.md).
    Discovery alone cannot guarantee model decisions.
 
+## Operational approvals
+
+Use the [approval decision flow](change-control.md#approval-decision-flow)
+for risk levels, corrective authority, fleet progression and renewal.
+Keep application exceptions in their owner’s procedure. Review approval
+friction and scanner findings in the existing result after the first pilot.
+
 ## Run the behavioral evaluation
 
 From the root of this repository, run the following command when the policy,

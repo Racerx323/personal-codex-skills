@@ -2,11 +2,11 @@
 
 ## Current position
 
-Local qualification complete December 15 at 18:29 UTC. No blockers.
+December 15 20:38 UTC. W-011 and W-016 passed local qualification. W-014 awaits a separately authorized routine deployment.
 
 ## Next action
 
-None. See [qualification results](RESULT.md#ac-009-trial-comparison).
+W-014. At the next separately approved routine deployment, the deployment owner will record the [pilot comparison](../../docs/change-control.md#decide-what-changed) in that deployment’s result and link it here.
 
 ## Tasks and findings
 
@@ -21,3 +21,10 @@ None. See [qualification results](RESULT.md#ac-009-trial-comparison).
 | W-007 | AC-007 | Resolved | [Structural checks](RESULT.md#ac-007-structural-audit) |
 | W-008 | AC-008 | Resolved | [Semantic decisions](RESULT.md#ac-008-semantic-review) |
 | W-009 | AC-009 | Resolved | [Trial comparison](RESULT.md#ac-009-trial-comparison) |
+| W-010 | AC-010 | Resolved | Compare installed instructions and skills with source and verify snapshots. |
+| W-011 | AC-011 | Resolved | Reopened after the initial review missed executable coverage. [Classified all 60 paths and checked the revised approval controls](RESULT.md#w-011-executable-follow-up). |
+| W-012 | AC-012 | Resolved | Verify local checks and inspect three independent trials. [Review](RESULT.md#ac-012-qualification). |
+| W-013 | AC-013 | Resolved | Check the authenticated report against source and distinguish digest alerts from other findings. [Review](RESULT.md#ac-013-field-evaluation). |
+| W-014 | AC-013 | Open | Operator approved the comparison on December 15, 2026. Close after the deployment owner links the result comparing prompts, corrections, stops and scanner findings, with any baseline gaps identified. |
+| W-015 | AC-013 | Deferred | Workflow and notification owners to review action pins and transport at the next security review. See private review under approval-O4r7vpSw. Close on documented disposition and rescan. |
+| W-016 | AC-011 | Resolved | Removed manual digest entry in the extensionless NTP launcher. [Offline prompt, worker binding and recovery checks](RESULT.md#w-011-executable-follow-up). |

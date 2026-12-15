@@ -26,6 +26,100 @@ on resumed work too. At closeout, compare similar entries for repeated work
 after the question was settled. Consider a targeted CI check only if the
 records show a recurring violation that automation can distinguish reliably.
 
+## Operational approval
+
+Use the [global rule](../templates/engineering-methodology.md#operational-authorization)
+and [correction procedure](../skills/change-control/SKILL.md#apply-corrective-authority).
+The operator approves the outcome and its limits. The launcher verifies
+identity. The execution record ties each attempt to that decision.
+
+| Level | Consequences | Request |
+| --- | --- | --- |
+| 0 | Local build or disposable test within scope | Use task authority. |
+| 1 | Routine reversible service change | Ask once for the bounded operation. |
+| 2 | Production upgrade, restart or fleet wave | Include permitted repairs, capacity, outage, checkpoints and recovery limits. |
+| 3 | Irreversible data changes, management access or last critical instance | Assess explicitly. Keep required stage and exact candidate controls. |
+
+Choose by actual conditions. A dashboard edit might be routine. A database
+migration in the same release could require separate restoration proof.
+Keep owner-specific controls for new services and reassess when their
+runner, storage, redundancy or authorization contract changes.
+
+### Example request
+
+> Approve the reviewed release for nodes A then B during the agreed window,
+> one node at a time. Include preflight, install, restart, acceptance and
+> required recovery. Allow local build path fixes and requalified replacement
+> builds before mutation. Exclude new dependencies and policy changes.
+> Give each node one mutation attempt. Stop if the independent peer cannot
+> carry service, the outage limit is reached or the pilot fails acceptance.
+> Continue to B only after A and remaining capacity pass.
+
+Supply concrete inventory, candidate, timing, checks and thresholds before
+asking. A clear “Approved. Proceed.” to one unambiguous proposal suffices
+where the owner permits it. A simultaneous choice between candidates needs
+clarification. Never infer authority from an example, ID or recorded hash.
+Keep separate owner, send, publication and sandbox decisions intact.
+
+### Approval decision flow
+
+```mermaid
+flowchart TD
+    A[Define objective and boundaries] --> B[Prepare and validate candidate]
+    B --> C{Operator approves the proposal?}
+    C -->|No| Q[Stop and report]
+    C -->|Yes| D{Scope, state and integrity verified?}
+    D -->|No| Q
+    D -->|Yes| E[Execute authorized operation]
+    E --> F{Issue encountered?}
+    F -->|No| G[Check acceptance and record results]
+    F -->|Yes| H[Hold fleet and reconcile effects and authority]
+    H --> I{Mandatory recovery trigger?}
+    I -->|Yes| J[Honor approved recovery and deadline]
+    J --> R[Verify recovery and record remaining work]
+    I -->|No| S{State and remaining authority known?}
+    S -->|No| Q
+    S -->|Yes| K{Second tooling or procedure failure?}
+    K -->|Yes| L[Reassess entire deployment procedure]
+    K -->|No| M{Correction covered and attempt allowed?}
+    L --> M
+    M -->|Yes| N[Correct maintained implementation]
+    N --> O[Review and requalify new candidate and record revision]
+    O --> D
+    M -->|No| P[Prepare and validate the proposed differences]
+    P --> T{Operator approves revised scope?}
+    T -->|Yes| D
+    T -->|No| Q
+```
+
+Mandatory safeguards run throughout. Never guess at recovery in unknown
+state. Escalate when no safe authorized branch exists. Hold the fleet on
+failed acceptance. Recovery does not establish deployment success.
+Reassess the second procedural failure even if recovery took precedence.
+
+### Decide what changed
+
+| Situation | Decision |
+| --- | --- |
+| Appended results, documentation outside the bundle or permitted diagnostics | Continue within limits. |
+| Declared prerequisite, path fix, render correction or evidence repair | Check the approved class and effects. Repair maintained sources, revalidate and bind the replacement if permitted. |
+| Exact gate, consumed attempt, expired window or expanded scope | Stop. Review the changed candidate or limits and request the affected decision once. |
+| Unknown writes, unexpected digest or drift | Freeze progression. Establish actual state, effects and identity before deciding. |
+| New target, release, unapproved package, privilege, persistent effect, outage, resource or acceptance change | Explain the impact and request renewed authority. |
+
+Preserve the original approval and manifest privately. Pass any required
+digest from the reviewed record, never from an unreviewed recomputation.
+The runner must independently compare actual inputs. Keep required source
+pins and sanitized history contracts. Record only decision references,
+scope, expiry and consumption in the ledger. Link private receipts from
+the result. Investigate scanner matches against their source before any
+narrow exception. Keep integrity failures and vulnerability findings separate.
+
+At the first authorized pilot, compare prompts per operation, repeat prompts
+for unchanged scope, accepted corrections, stops, scanner alerts and verified
+false positives with a comparable previous operation. Record missing baselines
+and any excess authority in the existing result. Review before expanding.
+
 ## Failure handling
 
 Default to **fail-forward**. Correct the maintained source and carry permanent
@@ -60,8 +154,8 @@ flowchart TD
 
 Mandatory safeguards and deadlines continue throughout. A failed check
 stops rollout. Reconcile state and apply the existing reassessment rule
-before proposing another attempt. A changed approved artifact needs a newly
-authorized candidate. Never replay a consumed operation.
+before proposing another attempt. A replacement needs verified authority under the
+[approval decision flow](#approval-decision-flow). Never replay a consumed operation.
 
 ### Choose by environment and phase
 

@@ -53,6 +53,27 @@ the protection lost, applicable replacement and smallest sufficient check.
 Retain all existing NTPsec guards pending separate review and authorization.
 Do not treat a successful upgrade as proof that rollback works or is unnecessary.
 
+## W-014 approval baseline
+
+Check [W-014](../changes/2026-12-15-engineering-methodology/WORK.md#tasks-and-findings).
+If the pilot is pending, use the [approval decision flow](../docs/change-control.md#approval-decision-flow)
+to review one comparable prior routine NTPsec operation. Identify the operation,
+scope and evidence supporting the comparison. Apply the rules in force at the
+time when judging compliance.
+
+Return a short baseline table in chat. Count operator prompts, repeat requests
+for unchanged scope and manual checksum confirmations separately. Distinguish
+automatic integrity checks from operator decisions. Identify covered corrections,
+material changes, stops, recovery safeguards, fixture work and scanner findings.
+Separate verified false positives from unresolved alerts. Cite sanitized evidence
+references. Mark missing measurements unknown. If no comparable operation exists,
+explain the gap without expanding the audit.
+
+This audit cannot complete W-014 or authorize deployment. At the next separately
+approved routine deployment, the deployment owner should compare like operations,
+record results and baseline gaps in that deployment’s result, then link it from
+W-014 before closure. If W-014 is already resolved, skip this baseline review.
+
 ## Deliverables
 
 Return a findings matrix with ID, priority, original problem and resolution,

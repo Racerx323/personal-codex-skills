@@ -103,3 +103,91 @@ Accepted for the [bounded CLI sample](../../evals/engineering-methodology/qualif
 All 45 signals matched, including six workspace reads. Local checks covered
 mixed, repeated and incomplete outcomes and command forwarding. The workspace
 vexp helper remains unavailable outside a Git root. No publication occurred.
+
+## AC-010 Installation
+
+Pass. Compared private backups before installation, preserved the surrounding
+global text and verified both installed skills against maintained source.
+Reviewed and captured both instruction changes. Snapshot verification passed.
+Recovery uses the private configuration backup named approval-wel1k8NS.
+Fresh setup uses the policy template, captured workspace and skill sources.
+
+## AC-011 Approval controls
+
+Initial pass for instructions and selected source only. The [decision flow](../../docs/change-control.md#approval-decision-flow)
+covers new proposals, corrections and focused renewal. Reviewed 18 instruction
+files across 11 repositories. Simplified the server default, clarified exact
+service identity handling and allowed individually scoped monitoring stages
+in one proposal. Existing launcher arguments, immutable history, source pins
+and verification checks remain required. No application installation changed.
+The private review under approval-O4r7vpSw records inventory and owner decisions.
+
+### W-011 executable follow-up
+
+The first inventory used Python and shell extensions and included offline
+tests. The private review under approval-O4r7vpSw now maps all 60 paths to
+their role, original line and disposition. The follow-up also inspected
+extensionless release launchers and the foundation and Caddy verifiers.
+
+| Owner | Inventory paths | Decision |
+| --- | --- | --- |
+| DNS | 4 | Retain paired admission, expiry, rollback and replay checks. |
+| Monitoring | 5 | Retain frozen archives and package comparison. Reuse the reviewed identity within a stage. |
+| Network | 6 | Retain separate profile writes, route authority and receipt checks. |
+| Time service | 18 | Retain stage and inspection seals. Retire hash transcription in the additional workstation launcher. |
+| Server configurations | 27 | Simplify four Nautobot review paths. Retain remaining checks, including credential rotation, hardware, panic and destructive recovery. |
+
+Relocate future transient command identities to private records. Preserve
+release pins, terminal history, consumed inputs and required stage boundaries.
+No existing bundle receives new authority. The current Nautobot slot was
+clean. New operations must use newly qualified inputs.
+
+Fresh setup uses the maintained workstation launcher and the upgrade section
+of the NTP operator guide. One interactive reply names the host, releases and
+redirect peer. The worker still compares the full preview identity. The
+launcher was initially outside PATH. On December 15 the operator authorized
+installation and publication. Verified the workstation symlink against the
+maintained executable and checked help without contacting either host.
+
+For Nautobot the operator guide and both Restic procedures now distinguish
+pending review from authority. Preflight, initialization, runtime and startup
+can prepare the exact argument list with `show-request`. Execution remains a
+separate action under the single reviewed decision. The draft cannot grant
+approval. Other launchers retain their exact inputs. Munin and Netdata guides
+explain how to reuse the approved identity on fresh installations.
+
+Offline checks covered wrong versions and peers, candidate drift, corrected
+inputs, service acceptance, failed acceptance and recovery. The Restic
+launcher tests covered pending output, mismatch and cleanup. The other three
+draft formats matched their existing hash outputs using substituted local
+prerequisites. The Nautobot startup and two runtime suites passed 79 tests.
+Focused tests covered storage, watchdog, SMART, B2, DNS, Munin, Netdata,
+network, foundation, image, credential and reboot gates. Caddy passed its
+neutral successor policy check. No live behavior or production acceptance
+was tested. The workspace verification helper could not identify a Git root.
+
+The first Restic run failed to start sandboxed Ansible RPC. All 14 tests
+passed with local substitutions outside the sandbox. The initial NTP suite
+hit a sandbox socket restriction. A private umask on the retry accidentally
+made a deliberate public-directory test private. The subsequent run used
+the normal workstation umask with logs inside a private directory.
+The full NTP pre-commit suite passed. Changed-file secret scans and
+whitespace checks passed. AC-011 passed for local implementation.
+
+## AC-012 Qualification
+
+Pass after [review of the retained trials](../../evals/engineering-methodology/qualification.md#december-15-operational-approval-trials).
+The initial scorer requested review. Rechecked the four wording differences
+against the answers. Both skills validated. The private recovery suite passed
+five tests. The sandboxed discovery client failed. The normal workstation
+audit then verified 19 contexts with no findings or errors. The diagram
+rendered locally. Workspace vexp verification was unavailable outside a Git
+root and supplied no tests. Used the owning repository checks.
+
+## AC-013 Field evaluation
+
+Partial. Reviewed current authenticated security summaries and sampled source
+locations. No observed scanner description established the reported deployment
+digest attribution. The private review distinguishes scanner exceptions,
+workflow integrity and transport findings. No suppression or external change.
+The deployment pilot and comparison are untested. See [W-014](WORK.md#tasks-and-findings).

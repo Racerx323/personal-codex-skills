@@ -91,6 +91,18 @@ and smallest confirming check. Identify repeated omissions for review in the
 owning ledger. Report inaccessible dependencies as unknown. Preserve unique
 evidence and keep the audit read-only.
 
+## Review deployment approvals
+
+Trace the proposal through instructions, launcher, verification and receipt.
+Classify each gate as retain, simplify, relocate or retire with its risk and
+owner. Flag duplicate prompts, manual hash entry, unjustified restrictions,
+overbroad correction rights, missing integrity checks, expired or replayed
+authority and unnecessary approval or recovery fixtures. Check fleet limits
+and partial execution. Locate generated hashes in tracked records and review
+scanner exceptions against their source. Separate verified nonsecret matches
+from real drift, exposed secrets and vulnerable releases. Preserve historical
+evidence and mandatory gates. Report gaps without exercising live operations.
+
 ## Review recovery cost and coverage
 
 For in-scope recovery paths, identify the failure, phase, protected state,

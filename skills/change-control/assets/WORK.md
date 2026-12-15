@@ -65,6 +65,9 @@ will settle the question. Link the result and stop when answered.
 ## Execution record
 
 - Candidate revision or bundle identity:
+- Actual decision reference, approved corrections, expiry and remaining scope:
+- State reconciliation, material differences and authority for each revision:
+- Private manifest reference and verified candidate linkage:
 - Approval scope and reference, if required:
 - Operation state (not approved / approved / consumed / not applicable):
 - Attempt ID and link to the result entry:

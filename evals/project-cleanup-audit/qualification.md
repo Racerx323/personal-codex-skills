@@ -82,3 +82,18 @@ root with a scripts-only inventory after the cleanup. Both returned the same 63
 existing files under ntpsec/scripts and matched a recursive filesystem listing.
 This checks enumeration. Independent assessment of the proposed dispositions
 from the parent-only prompt remains untested.
+
+## Fresh installation review
+
+December 15, 2026 author walkthrough. For a resolved incident where only
+the upgrade path installs a required package, the revised review traces the
+fresh consumer and reports the missing prerequisite even if the runbook
+mentions it. An inconclusive receiver experiment supplies no accepted default.
+This checks instruction coverage only. No target or retrospective audit ran.
+
+## Recovery coverage review
+
+December 15 author walkthrough. Evidence that a guard armed and cancelled
+leaves expiry and restoration unverified. The reviewer should retain the
+guard and name the evidence needed to assess simplification. The NTPsec
+prompt is prepared for a separate review. No live guard was exercised.

@@ -14,6 +14,17 @@ For an active project with accumulated work product, ask:
 > maintenance, what evidence or open work needs retaining, and what project
 > work product can retire. Name the destination and inbound links to preserve.
 
+For a [fresh installation review](../skills/project-cleanup-audit/SKILL.md#check-that-accepted-fixes-survive-a-fresh-installation),
+identify the accepted corrections and the repositories in scope. Ask for
+each correction's maintained implementation, operator instructions and
+remaining verification gaps. The reviewer reports findings without changing
+the ledger or exercising a live installer.
+
+For a [recovery review](../skills/project-cleanup-audit/SKILL.md#review-recovery-cost-and-coverage),
+compare guards with the [failure strategy](change-control.md#failure-handling).
+The [NTPsec audit prompt](../templates/ntpsec-reproducibility-audit.md)
+combines installation and recovery questions in a bounded read-only review.
+
 For a completed project, request a post-production closeout and identify its
 promotion record. The reviewer can then reconcile acceptance criteria and decide
 which work products have served their purpose.

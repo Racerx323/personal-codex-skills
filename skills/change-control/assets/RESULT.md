@@ -1,11 +1,24 @@
 # Change result: CHANGE TITLE
 
+Start at the first work product or check. Update this record as evidence
+arrives. Keep tasks and the next action in `WORK.md`. Assess the verdict at
+review or closeout. Pending is a working state only.
+
 ## Outcome
 
-- Verdict: Accepted / Partial / Failed / Rolled back
+- Verdict: Pending / Accepted / Partial / Failed / Rolled back
 - Date and observed target scope:
 - Executed revision or bundle and execution-record reference:
 - Summary of actual changes:
+
+## Work products and evidence
+
+| Task or attempt ID | Deliverable or observation | Source, revision, scope and date | Artifact or evidence reference |
+| --- | --- | --- | --- |
+
+Link implementation files and approved evidence locations. Summarize each
+observation once. Preserve failed attempts alongside later checks. Keep raw
+logs and sensitive receipts private. Reference these entries by ID below.
 
 ## Acceptance results
 
@@ -15,10 +28,20 @@
 Account for every AC identifier in the plan. Use Pass, Fail, Not tested, or Not
 applicable with justification. Separate local qualification from target results.
 
+## Fresh installation and reproducibility
+
+For affected criteria, link the work product IDs for installer code,
+prerequisites, configuration and instructions. Identify which fresh, upgrade
+or recovery paths were checked and what remains unverified. Distinguish
+source review, local execution and a clean-host observation. Link unresolved
+ledger IDs. If installation was unaffected, give the reason briefly.
+
 ## Failure and recovery
 
-Record any failure, recovery action and verification, or state that recovery
-was not exercised. Preserve initial observations and links to later readback.
+Link failed attempts and subsequent checks by ID. Identify the actual response
+(forward correction, restoration, containment, rebuild or stop) and observed
+service state. Distinguish verified recovery behavior from safeguards retained
+but unexercised. State what remains unknown or say if no failure occurred.
 
 ## Residual work and permanent documentation
 

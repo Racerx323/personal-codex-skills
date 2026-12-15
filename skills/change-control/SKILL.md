@@ -23,9 +23,9 @@ adds no deployment authority, mandatory approval stages, or external services.
    at the top of the work ledger. Do not create parallel plans, issue trackers,
    or handoff documents, or reorganize historical records without scope to do so.
 4. Copy the [plan](assets/PLAN.md) and [work ledger](assets/WORK.md) templates.
-   Fill them with observed facts and explicit unknowns. Use the
-   [result](assets/RESULT.md) template only at closeout. An advisory request can
-   describe this structure without writing it; respect read-only boundaries.
+   Start the [result](assets/RESULT.md) with the first work product or check,
+   including a failed check. Leave the verdict pending until assessment.
+   For advisory requests, describe the workflow within read-only boundaries.
 
 Do not make the user choose routine filenames or implementation details. Ask
 only when missing information changes the objective, acceptance, or authority.
@@ -39,9 +39,11 @@ only when missing information changes the objective, acceptance, or authority.
 - `WORK.md` owns current status, the next action, every task and actionable
   finding, and their disposition. Keep one ledger, including decisions that
   explain why an item was resolved or deferred. It is not a command diary.
-- `RESULT.md` owns observed outcomes against the plan, the executed revision or
-  bundle, recovery results, limitations, and follow-up. Never turn local
-  qualification into a claim of deployment or target acceptance.
+- `RESULT.md` owns work products, evidence references, observations, failures,
+  recovery and acceptance. Update it as work happens. Link artifacts in place
+  and identify the tested revision, scope and date. Reference the entry from
+  the ledger by criterion or attempt ID. Never claim target acceptance from
+  local qualification. Keep remaining tasks in the ledger.
 - Existing operations documentation owns repeatable operating procedures;
   architecture documentation owns the enduring design. The change record owns
   this transition. Link these sources rather than duplicating their content.
@@ -67,13 +69,74 @@ only these item states:
 | Deferred | Reason, responsible owner, and durable follow-up destination are recorded. |
 
 Preserve each item's original issue and ID; append its disposition. Do not erase
-a failed observation when a later check passes. Split newly discovered work
+the link to a failed observation when a later check passes. Split newly discovered work
 into new rows. A decision that changes acceptance or authorized scope requires
 the user's agreement; routine implementation decisions do not.
 
-Update the ledger after meaningful findings or validation, and before pausing,
-switching projects, or handing off. Keep status and next action at the top.
-Write any required handoff summary there rather than creating another document.
+On resume, reconcile **Current position** and **Next action** against the
+latest tasks, approvals and results before continuing. In the same update as
+a finding, validation, state change or approval, replace both summaries.
+Timestamp the current status, active item and blocker. Give one next step
+with its ID, owner and prerequisite. If blocked, identify who can unblock it.
+
+Before pausing, switching projects, handing off or closing, check both
+sections against the latest entries. Replace completed or superseded steps.
+When finished, write `None` and link the completion decision. Keep one
+handoff in the ledger. In editable records, consolidate duplicate observations
+in the result and leave links. Preserve approved and historical records.
+
+### Check fresh installation before resolving a finding
+
+When a fix, manual step or prerequisite emerges, ask whether a clean checkout
+with declared artifacts and approved inputs reproduces the accepted behavior.
+Follow the actual entrypoint through its owners, including dependencies,
+inventory, rendering, service startup, verification and recovery as relevant.
+Compare fresh and upgrade paths. Check the operator guide against the code.
+Correct both within scope and use the smallest check that exercises the
+affected path. A repaired host alone cannot establish fresh installation.
+
+Record one determination per affected path in the existing disposition.
+Keep the task state separate. Link evidence in `RESULT.md`.
+
+- **Updated** — identify the maintained correction and its verification.
+- **Already covered** — cite the existing implementation and supporting check.
+- **Not applicable** — explain why the change is temporary or outside the
+  supported installation. Record any removal or adoption condition.
+- **Outstanding** — keep an open or blocked item with the owner, missing
+  implementation or evidence and closure condition. Link a separate item
+  if the operational incident can close independently.
+
+At closeout, reconcile these decisions against the plan. Preserve unknowns
+and required acceptance gaps. Never promote an experiment into a default.
+
+When the same omission recurs, link the earlier item in the owning ledger.
+Record the invariant, a known failure, a valid counterexample and the nearest
+existing test or validation command. Assign an owner and review trigger.
+At review, try the smallest deterministic check against both examples.
+Record whether to adopt, defer or decline it and why. Prefer a focused
+repository test. Suggest shared CI only for a proven shared contract.
+
+### Select the failure strategy before implementation
+
+Default to fail-forward by phase. Preserve evidence and reconcile state first.
+Correct maintained sources within scope when data, access, security and service
+limits permit. Stop on uncertain state or authority. Honor required fail-back
+or containment triggers. Rebuild only when simpler, reproducible and safe for
+retained data. Respect existing guards, time limits and reassessment rules.
+Only approved branches can change a live target. Never replay a consumed
+operation. Verify acceptance after correction and reconcile installer impact.
+
+For fleet operations, use the service owner's inventory and rollout order.
+Check shared dependencies, healthy independent capacity and minimum service
+before each batch. Halt progression on failure until the affected target and
+remaining service meet the approved criteria. A fleet policy grants no host
+authority. Record local exceptions in the owning procedure.
+
+Before adding recovery tooling or fixtures, use the relevant ledger row to
+identify the failure, consequence, gap in existing protection and smallest
+decisive check. Prefer native recovery and verified retained inputs. Reuse
+evidence only when the relevant implementation and environment still match.
+Keep mandatory tests. Stop simulation at the limit of what it can establish.
 
 ### Decide whether a fixture can answer the question
 
@@ -121,7 +184,7 @@ and every item to be Resolved or explicitly Deferred. A deferral cannot silently
 waive required acceptance: record any user-agreed scope change in the plan.
 Do not move unresolved work into an untracked final-chat caveat.
 
-Write `RESULT.md` with an honest verdict: Accepted, Partial, Failed, or Rolled
+Update `RESULT.md` with an honest verdict: Accepted, Partial, Failed, or Rolled
 back. Report each criterion as Pass, Fail, Not tested, or Not applicable with a
 reason and evidence. Failed or partial attempts can be documented without
 claiming project completion; keep their remaining work and next action in the

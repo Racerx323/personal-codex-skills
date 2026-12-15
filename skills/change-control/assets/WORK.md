@@ -2,40 +2,72 @@
 
 ## Current position
 
-- Status:
-- Last updated:
-- Next action:
-- Blocker, if any:
-- Canonical plan: `PLAN.md`
-- Canonical result: `RESULT.md` (created at closeout)
-- Implementation and private evidence locations:
+- Status and active task ID:
+- Last updated (date, time and zone):
+- Blocker or pending decision, if any:
 
-If equivalent documents already exist, replace the canonical paths with those
-paths. Keep one owning record across repositories.
+## Next action
+
+- Task ID and one concrete step:
+- Owner:
+- Prerequisite or authority needed:
+
+If blocked, name the unblock condition and who can resolve it. When no work
+remains, write `None` and link the completion decision.
+
+## Managing the change record
+
+Use the paths below or substitute the project's equivalent documents.
+Keep one owning record across repositories.
+
+- `PLAN.md` defines scope, baseline, acceptance criteria and recovery.
+  Preserve approved revisions. Keep progress and test results out of the plan.
+- `WORK.md` tracks tasks, decisions, authority and attempts. Link to the
+  relevant result entry by criterion or attempt ID instead of copying evidence.
+- `RESULT.md` collects work products, observations, evidence references and
+  recovery outcomes from the first deliverable or check onward. Keep raw
+  evidence in approved storage. Leave the verdict pending until assessment.
+
+On resume, compare both sections above with the latest rows and results.
+Replace stale text before continuing. Refresh both sections in the same edit
+as any change to task state, findings, validation, blockers or authority.
+Before pausing, handing off or closing, verify that the next step is still
+open and within scope, or explicitly identify the authority it needs.
 
 ## Tasks and findings
 
-| ID | Task or finding | Acceptance/scope link | State | Closure requirement | Resolution / evidence / follow-up |
+| ID | Task or finding | Acceptance/scope link | State | Closure requirement | Disposition / result link / follow-up |
 | --- | --- | --- | --- | --- | --- |
 
 Use W-001 identifiers and Open, In progress, Blocked, Resolved, or Deferred.
-Capture actionable findings when discovered. Resolved needs evidence or a
+Capture actionable findings when discovered. Resolved needs an evidence link or a
 reasoned disposition. Deferred needs a reason, owner, and durable destination.
-Preserve initial failures and item identity when appending the resolution.
+Keep failed attempt links and item IDs when appending the resolution.
 Include required operations/architecture documentation updates here.
 
 For a proposed deployment fixture or extension, use the relevant row above.
 Record the question, limits of existing checks, what the fixture can prove,
 the result that changes the next action and the stopping point. If only the
 target can answer, record the smallest observation needed and its authority.
-Append the outcome and any work beyond the stopping point at review.
+Link the outcome and note any work beyond the stopping point at review.
+
+For each relevant correction, record [fresh-install impact](../SKILL.md#check-fresh-installation-before-resolving-a-finding)
+in the disposition. Use Updated, Already covered, Not applicable or
+Outstanding with a reason and result reference. Keep gaps open with an owner
+and closure condition even if service recovered. For repeat omissions, link
+prior items and record the proposed check, owner and review trigger here.
+
+Before adding rollback code, timers, coordinators, backup tooling, recovery
+fixtures or environments, use the relevant row to explain the consequence,
+why forward correction and existing safeguards fall short, and which check
+will settle the question. Link the result and stop when answered.
 
 ## Execution record
 
 - Candidate revision or bundle identity:
 - Approval scope and reference, if required:
 - Operation state (not approved / approved / consumed / not applicable):
-- Attempt and receipt/evidence references:
+- Attempt ID and link to the result entry:
 
-Record actual authorization only. Preserve prior attempt identities and results;
+Record actual authorization only. Preserve prior attempt IDs and result links;
 a consumed operation is not permission to retry it.

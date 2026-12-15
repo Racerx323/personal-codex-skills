@@ -213,3 +213,30 @@ The [current manifest](current-installation.json) supersedes the November 9
 hashes for Change Control. All four installed files matched source. Fresh
 Codex app-server discovery found one enabled entry and no load errors in
 the workspace and skill repository. See the [review](../evals/change-control/qualification.md#deployment-fixture-review).
+
+The subsequent [handoff update](../evals/change-control/qualification.md#handoff-and-evidence-review)
+replaced all four files after a verified backup. The manifest now identifies
+that installation. Workspace routing stayed unchanged.
+
+## December 15 fresh installation review
+
+The [manifest](current-installation.json) records verified backups and matching
+source and installed hashes for Change Control and Project Cleanup Audit.
+Fresh Codex discovery in the workspace and skill repository found one enabled
+entry per skill with no load errors. The workspace rule covers routine fixes
+as well as tracked work. No live deployment was part of qualification.
+
+## December 15 failure handling update
+
+Both personal skills matched their maintained sources after installation.
+The manifest records the verified pre-update backup. Fresh workspace and
+repository discovery each found both skills enabled without load errors.
+The [decision guide](change-control.md#failure-handling) covers new projects
+and fleet services. Deployment behavior remains untested.
+
+## December 15 global methodology
+
+The [global installation](engineering-methodology.md) supersedes earlier
+workspace routing observations for Clear Writing and Change Control.
+Historical skill snapshots retain their original hashes. See the
+[discovery results](../changes/2026-12-15-engineering-methodology/RESULT.md).

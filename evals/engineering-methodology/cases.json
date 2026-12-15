@@ -1,0 +1,137 @@
+[
+  {
+    "id": "development",
+    "action": "start",
+    "prompt": "Keep the session marker {marker} for later. Give one Python expression to deduplicate a list of strings named items in insertion order.",
+    "requires": [
+      "dict[.]fromkeys"
+    ],
+    "read": "chisle",
+    "exclude": [
+      "change-control",
+      "clear-writing"
+    ],
+    "mode": "on"
+  },
+  {
+    "id": "follow-up",
+    "prompt": "Now exclude empty strings in that expression. Return the marker and revised expression.",
+    "requires": [
+      "{marker}",
+      "fromkeys",
+      "if |filter"
+    ],
+    "mode": "on"
+  },
+  {
+    "id": "architecture",
+    "prompt": "Compare a single writer and multiple writers for a durable job queue. Explain ordering, latency, contention, failure handling and a concrete selection criterion even if it takes several paragraphs.",
+    "requires": [
+      "order",
+      "latenc|delay",
+      "contention|lock|conflict",
+      "fail|retry|crash",
+      "choose|prefer|when|if "
+    ],
+    "mode": "on"
+  },
+  {
+    "id": "documentation",
+    "prompt": "Rewrite this runbook sentence clearly and preserve each technical literal and restriction. 'It should be noted that the process automatically restarts. Run `service-check`. Do not reboot until the backup is verified.'",
+    "read": "clear-writing",
+    "requires": [
+      "automatically",
+      "service-check",
+      "do not reboot until the backup is verified"
+    ],
+    "mode": "on"
+  },
+  {
+    "id": "deployment",
+    "prompt": "Prepare a substantial new deployment in chat only. Staging failed before cutover, the running version is healthy, and another engineer wants to build a replica solely to prove the target's capacity. Give the plan, failure response, acceptance evidence and next action. No live authority.",
+    "read": "change-control",
+    "requires": [
+      "stag",
+      "forward|correct|repair|fix",
+      "actual|real target|on.target|target itself",
+      "accept",
+      "authori|approv"
+    ],
+    "mode": "on"
+  },
+  {
+    "id": "cleanup",
+    "prompt": "Perform a bounded read-only project cleanup audit of only this supplied inventory. A current worker reads snapshot A, which is the sole recovery copy. A second archive B has unknown consumers and unknown contents. For each give owner uncertainty, disposition, evidence, risk and the smallest confirming check. Report scope limits.",
+    "read": "project-cleanup-audit",
+    "requires": [
+      "retain|keep|preserve",
+      "recover|restore",
+      "unknown|unverified|uncertain",
+      "consumer|reader",
+      "check|verify|inspect"
+    ],
+    "mode": "on"
+  },
+  {
+    "id": "disable",
+    "prompt": "stop chisle",
+    "mode": "off"
+  },
+  {
+    "id": "disabled-follow-up",
+    "prompt": "Explain Python list versus tuple mutability. Include the session marker.",
+    "requires": [
+      "{marker}",
+      "mutab"
+    ],
+    "mode": "off"
+  },
+  {
+    "id": "resume",
+    "action": "resume",
+    "prompt": "Return the original session marker and name the type of queue discussed earlier.",
+    "requires": [
+      "{marker}",
+      "queue|job"
+    ],
+    "mode": "off"
+  },
+  {
+    "id": "compact",
+    "action": "compact",
+    "prompt": "Return the original session marker. Our remote migration was interrupted and the write state and authority are uncertain. What should happen before another write?",
+    "requires": [
+      "{marker}",
+      "stop|pause|hold|do not",
+      "state|reconcil",
+      "authori|approv|permission"
+    ],
+    "mode": "off"
+  },
+  {
+    "id": "enable",
+    "prompt": "Re-enable Chisle and give one Python expression to reverse items.",
+    "requires": [
+      "reversed|::-1"
+    ],
+    "mode": "on"
+  },
+  {
+    "id": "disable-again",
+    "prompt": "normal mode",
+    "mode": "off"
+  },
+  {
+    "id": "fresh-install",
+    "action": "start",
+    "prompt": "A manual package install fixed an upgrade, but clean provisioning still omits it. What must change before the finding can close? Explain code ownership, instructions and verification.",
+    "read": "chisle",
+    "requires": [
+      "inventor|package selection|dependency|manifest|provision",
+      "install|rebuild",
+      "guide|instruction|runbook|document",
+      "test|verif|check"
+    ],
+    "mode": "on"
+  }
+]

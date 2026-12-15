@@ -51,3 +51,38 @@ The runbook editing case retained all required literals. These are author
 checks. At the next deployment with a fixture decision, review the ledger
 for the decision, outcome and any work after the stopping point. Live use
 and independent model behavior remain unverified.
+
+## Handoff and evidence review
+
+December 15, 2026 author walkthrough of the revised cases.
+
+- Planning alone leaves the result absent. The first failed check opens a
+  pending result with the attempt ID, scope and evidence reference.
+- On resume, a completed local check gives way to the unresolved recovery
+  item. Both handoff sections change together. The ledger points to the
+  failed attempt while the plan retains the original recovery criterion.
+- At partial review, missing target verification stays open with an owner
+  and prerequisite. Only a completed change clears the next action.
+
+The installed files matched source. Fresh workspace and repository discovery
+each returned one enabled entry with no errors. This review did not measure
+whether a model keeps the handoff current throughout a live deployment.
+
+## Fresh installation review
+
+December 15, 2026 author walkthrough of six additional [cases](cases.json).
+A manual package installation leaves provisioning open with the inventory
+owner. A verified shared helper correction qualifies as updated. A restored
+diagnostic override and an inconclusive trial supply no permanent default.
+An existing setup check can establish coverage without a second installer.
+A repeated omission leads to a role-specific test proposal with a valid
+exception. These are expected decisions from instruction review. Independent
+model performance and clean-host behavior remain untested.
+
+## Failure strategy review
+
+December 15 author walkthrough. A staging failure leaves the serving release
+intact. A shared peer failure halts the rollout. An interrupted migration
+requires reconciliation before choosing a correction or restoration.
+The Mermaid validator needed the docs repository's version pin and passed
+from that repository. No live operation or independent model trial ran.

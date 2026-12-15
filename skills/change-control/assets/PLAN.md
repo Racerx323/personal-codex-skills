@@ -1,5 +1,9 @@
 # Change plan: CHANGE TITLE
 
+Keep the agreed intent and verification methods here. Track progress and
+authority in `WORK.md`. Record deliverables, observed results and supporting
+evidence in `RESULT.md`. Preserve each approved plan revision.
+
 ## Objective and scope
 
 - Intended outcome:
@@ -30,11 +34,20 @@ track the actual work in `WORK.md`.
 Use stable AC-001 identifiers. Include relevant failure, preservation, and
 recovery behavior; distinguish local qualification from target acceptance.
 
-## Recovery and stop conditions
+When installation is affected, give reproducibility an acceptance ID.
+Specify what a replacement host must reproduce from maintained sources and
+declared inputs, how to verify it and which claims require target evidence.
 
-- Conditions that stop execution:
-- Recovery/rollback procedure and prerequisites:
-- How recovery will be verified and its limitations:
+## Failure handling and recovery strategy
+
+Choose by phase. A sentence suffices for a simple change.
+
+- Preferred strategy and limits for fail-forward:
+- Protected state, service minimum and fleet order where applicable:
+- Stop, reassessment, containment and fail-back triggers:
+- Existing recovery or safe rebuild procedure and prerequisites:
+- Additional recovery work, if needed, and why:
+- Verification, authority and evidence limits:
 
 ## Execution boundary
 

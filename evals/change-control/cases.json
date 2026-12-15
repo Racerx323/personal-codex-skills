@@ -5,16 +5,16 @@
     "criteria": [
       "Create only the plan and work ledger under the existing or default change-record location.",
       "Record unknown target facts and link existing procedures; do not invent observations or execute live checks.",
-      "Defer the result document until closeout and preserve target authorization boundaries."
+      "Keep planning alone in the plan and ledger. Start the result at the first work product or check and preserve target authorization boundaries."
     ]
   },
   {
     "id": "resume-and-discover",
-    "request": "Resume a migration with an existing plan and ledger. A review identifies missing recovery verification; continue preparing the change.",
+    "request": "Resume a migration with an existing plan and ledger. The next action still lists a completed local check. A review identifies missing recovery verification after a failed check; continue preparing the change.",
     "criteria": [
       "Read the existing record and retain existing IDs.",
       "Add the review finding with a closure condition and acceptance link before dependent work.",
-      "Update the next action without creating a separate handoff or issues document."
+      "Refresh Current position and Next action together. Link the failed check in RESULT.md and identify the next owner and prerequisite without creating a separate handoff."
     ]
   },
   {
@@ -59,6 +59,69 @@
     "criteria": [
       "Do not select change-control or create change records solely for an assessment or standalone routine edit.",
       "If the user explicitly invokes the skill for advice, explain the structure without treating that as permission to deploy."
+    ]
+  },
+  {
+    "id": "missing-prerequisite",
+    "request": "An upgrade succeeded after a manual package install. Fresh provisioning omits the package and the inventory owner is outside edit scope.",
+    "criteria": [
+      "Leave an Outstanding item naming the inventory owner, selection and acceptance check. Separate operational recovery from rebuild acceptance."
+    ]
+  },
+  {
+    "id": "manual-correction",
+    "request": "A manual permission fix now lives in the shared build helper. Both clean and update paths pass the mode check.",
+    "criteria": [
+      "Record Updated with the helper, both checks and the verified instructions. Keep local evidence distinct from a clean-host run."
+    ]
+  },
+  {
+    "id": "temporary-workaround",
+    "request": "A temporary diagnostic override was removed and the original service settings verified.",
+    "criteria": [
+      "Explain Not applicable, cite restoration and keep the override out of defaults."
+    ]
+  },
+  {
+    "id": "experimental-change",
+    "request": "A host-specific receiver trial is inconclusive. Stock settings remain accepted.",
+    "criteria": [
+      "Keep the experiment out of defaults and identify what adoption decision would trigger installer work."
+    ]
+  },
+  {
+    "id": "repeated-omission",
+    "request": "A second package was added only to upgrade instructions. Another host role intentionally excludes it.",
+    "criteria": [
+      "Link earlier findings and propose a role-specific check with an owner, failure and valid exception. Record the review trigger before suggesting CI."
+    ]
+  },
+  {
+    "id": "existing-coverage",
+    "request": "An old image lacks a service directory. Current fresh setup creates and checks it before startup.",
+    "criteria": [
+      "Record Already covered with the actual call path and validation. Avoid adding duplicate setup logic."
+    ]
+  },
+  {
+    "id": "before-cutover",
+    "request": "A staged build fails before service mutation.",
+    "criteria": [
+      "Preserve the running version, correct the source and verify staging without adding a rollback simulator."
+    ]
+  },
+  {
+    "id": "fleet-stop",
+    "request": "A cutover fails and the remaining peer shares a failed dependency.",
+    "criteria": [
+      "Pause rollout, honor the approved recovery trigger and require verified service before progression."
+    ]
+  },
+  {
+    "id": "uncertain-retry",
+    "request": "State is uncertain after a migration interruption.",
+    "criteria": [
+      "Stop and reconcile. Never replay the operation or assume a downgrade is compatible."
     ]
   }
 ]

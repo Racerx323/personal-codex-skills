@@ -210,22 +210,22 @@
       "observation_date": "2026-12-15",
       "source_directory": "skills/change-control",
       "installed_directory": "$HOME/.agents/skills/change-control",
-      "source_base_commit": "865131f603e33237ed69252a4ec6ebfdab311dee",
-      "source_state": "Working tree with uncommitted deployment fixture guidance.",
+      "source_base_commit": "f7684f352b94dc6bd4d71224b482640ca79c8df6",
+      "source_state": "Working tree at installation with fail-forward and recovery guidance.",
       "source_matches_installed": true,
       "files": {
-        "SKILL.md": "1732ab227806ed7b0f2904feecda857136a8858b0d6fd1331a0bcdebf81179ae",
-        "assets/PLAN.md": "284f6f173da464bb9fabf78ab2ebfcb714f352068186d533c404d2bf02f52925",
-        "assets/RESULT.md": "81502b366b74db09143f33bdfda328ee419eafdab7450d6fcd6a22578d1b1c46",
-        "assets/WORK.md": "3cd5b233346f375f402659f6c97c86ac386b0ffeb631ecb18714a0400a9235f3"
+        "SKILL.md": "e9a8a6886572f912e5537dde60bb24ab8fc38a6e73e26abb702e4e074e65b121",
+        "assets/PLAN.md": "f02792dbf09ca9b89cbe9392c88d40036ab858561e4c574e6ed6c7e2c30f4fe6",
+        "assets/RESULT.md": "53944564c4a405091e6994c6bf428e72aa68f6c558085c2a86f31fdbb1628777",
+        "assets/WORK.md": "5e9c9adfd53116c26cab22e8c9dde733a86cc28eedc99dc9bc48376feecdf00b"
       },
-      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261215-change-control-Ip3xtcai",
+      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261215-forward-4A3nn4nt",
       "backup_verified": true,
       "prior_installation": "Previous four files matched the manifest before replacement.",
       "rollback_rehearsal": "Backup verified against prior manifest. Restore not exercised.",
       "workspace_routing_file": "$HOME/code/AGENTS.md",
-      "workspace_routing_before_sha256": "a81de3c28e731c6334c6b1f9526161d1da7e32f8c851c748fcf08a5552b25f70",
-      "workspace_routing_after_sha256": "77a87eca5d089a0b6e0b4bcde8818c893751f72e4fcdba219ac5b40dc630daf4",
+      "workspace_routing_before_sha256": "db7dc063329e6b7dd7d639d9d175ca6069a945b1d7d13d85d3279f2642e85dc7",
+      "workspace_routing_after_sha256": "e6641f2400d618f108e41a1b6269af8c9f7fa64b3c470de59da502965b55671f",
       "discovery": {
         "client": "Ubuntu/WSL fresh Codex app-server",
         "version": "codex-cli 0.177.4",
@@ -235,22 +235,25 @@
       "qualification": "evals/change-control/qualification.md"
     },
     "project-cleanup-audit": {
-      "observation_date": "2026-12-08",
+      "observation_date": "2026-12-15",
       "source_directory": "skills/project-cleanup-audit",
       "installed_directory": "$HOME/.agents/skills/project-cleanup-audit",
-      "source_state": "Working tree at 1ff2bfe20238ca8ff503fed045bc329610a824af. File hashes identify the installed revision.",
+      "source_state": "Working tree at installation with fail-forward and recovery guidance.",
       "source_matches_installed": true,
       "files": {
-        "SKILL.md": "bb5594f28846dee1fd5c9b31326784e7dd70ec96232d1b67a421a2ead7c11fda",
+        "SKILL.md": "8fa1e1cfaed72ab7386d1c4a5b0ccc71c3b528b1944cfe0576de7fda72efa179",
         "references/nautobot.md": "bc31b359fb3ec2acb9407e3e695e3cf12d35cc8e50cc211460d3e2540177d4ca"
       },
       "discovery": {
-        "client": "Ubuntu/WSL Codex CLI",
-        "version": "codex-cli 0.172.0",
+        "client": "Ubuntu/WSL fresh Codex app-server",
+        "version": "codex-cli 0.177.4",
         "enabled": true,
         "load_errors": []
       },
-      "qualification": "evals/project-cleanup-audit/qualification.md"
+      "qualification": "evals/project-cleanup-audit/qualification.md",
+      "source_base_commit": "f7684f352b94dc6bd4d71224b482640ca79c8df6",
+      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261215-forward-4A3nn4nt",
+      "backup_verified": true
     },
     "book-to-skill": {
       "observation_date": "2026-12-14",

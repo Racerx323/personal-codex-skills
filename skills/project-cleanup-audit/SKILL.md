@@ -53,6 +53,37 @@ a named exclusion. Split mixed groups until each recommendation is actionable.
 For any unresolved family, state exactly what evidence or owner decision is
 missing. Sampling can support a finding but cannot establish whole-root coverage.
 
+## Check that accepted fixes survive a fresh installation
+
+For installation or change-record reviews, trace in-scope accepted corrections
+from incident notes, manual steps and results to the current fresh-install
+entrypoint and its instructions. Follow relevant package selection, inventory,
+templates, generated inputs, service setup, validation and recovery across
+authorized owners. Compare upgrade-only behavior with a clean checkout.
+Check the actual consumer even when the ledger says the issue is resolved.
+
+Flag accepted behavior that depends on prior host state, undocumented commands
+or archived operation files. Distinguish temporary workarounds and experiments
+from permanent requirements. Cite the finding, owning path, missing evidence
+and smallest confirming check. Identify repeated omissions for review in the
+owning ledger. Report inaccessible dependencies as unknown. Preserve unique
+evidence and keep the audit read-only.
+
+## Review recovery cost and coverage
+
+For in-scope recovery paths, identify the failure, phase, protected state,
+consumer, trigger, deadline and consequences of loss. Compare safe forward
+correction, authorized fail-back, containment and reproducible rebuild.
+Verify redundancy assumptions from available evidence. Keep unknowns visible.
+
+Flag duplicate rollback implementations, wrappers around native recovery,
+obsolete fixtures and simulations that cannot answer the operational question.
+Check whether a historical failure still warrants its guard. Distinguish
+arming or cancellation from actual restoration. Identify what coverage would
+be lost, the smallest confirming check and any required replacement before
+recommending simplification. Retain guards when evidence is insufficient.
+Never disable or exercise live recovery during an audit.
+
 ## Review project documentation and change records
 
 Use this section on its own during an active project or after production

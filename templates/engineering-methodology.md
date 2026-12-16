@@ -89,6 +89,40 @@ dependencies outside scope, privileges, data effects, availability, resource
 limits, security, recovery or acceptance. Preserve separate send, publication
 and destructive action requirements.
 
+## Long-running operations and unattended supervision
+
+When an operation can outlast active supervision and a missed failure
+could affect service, data, safety, a recovery deadline or a material
+measurement window, arm and verify independent supervision before the
+first action that creates that exposure or starts a recovery clock.
+Recheck coverage at each handoff.
+For routine local work, bounded logs and a reliable completion check suffice.
+
+Name the responder. A sole operator may replace human backup only when
+independent automatic recovery is verified to reach a safe state without
+the operator, workstation, observer or notification service. Where human
+intervention is needed, retain qualified coverage or defer. Record shared
+delivery failures. Multiple channels to one person provide no staffing
+redundancy. For a timed operator check-in, offer a one-time reminder with
+project, action, local time, zone and next step. Obtain scheduling and send
+authority, verify the saved time and reconcile changes or cancellation.
+Reminders never provide supervision, acknowledgement or recovery.
+
+Define progress evidence, time limits,
+notification routes, acknowledgement, escalation and recovery coverage.
+Verify authenticated acknowledgement for the right incident and independent
+detection of observer loss. Where human backup is required, prove that the
+backup receives the alert within the required limits if the primary fails
+or stays silent, even after observer loss. Honor separate send and live
+permissions.
+If coverage is unavailable, defer launch or remain continuously attended
+where the approved procedure allows it.
+
+Observe progress through recovery and final verification. Report failure
+and recovery separately. If coverage fails, follow the approved stop or
+containment procedure. Never delay recovery while waiting for an alert
+or acknowledgement. Preserve the original outcome after service returns.
+
 ## Failure handling and reassessment
 
 Default to fail-forward. Preserve failures, reconcile state and correct maintained

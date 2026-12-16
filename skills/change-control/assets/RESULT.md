@@ -42,6 +42,11 @@ ledger IDs. If installation was unaffected, give the reason briefly.
 
 ## Failure and recovery
 
+For supervised work, link private evidence of independent detection,
+primary receipt and authenticated acknowledgement. Include timed escalation
+and verified backup receipt where required. Record solo recovery proof and reminder disposition where applicable.
+Identify untested paths.
+
 Link failed attempts and subsequent checks by ID. Identify the actual response
 (forward correction, restoration, containment, rebuild or stop) and observed
 service state. Distinguish verified recovery behavior from safeguards retained

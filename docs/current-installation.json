@@ -207,25 +207,25 @@
       "qualification": "evals/codebase-memory/qualification.json"
     },
     "change-control": {
-      "observation_date": "2026-12-15",
+      "observation_date": "2026-12-16",
       "source_directory": "skills/change-control",
       "installed_directory": "$HOME/.agents/skills/change-control",
-      "source_base_commit": "f7684f352b94dc6bd4d71224b482640ca79c8df6",
-      "source_state": "Working tree at installation with fail-forward and recovery guidance.",
+      "source_base_commit": "40a55b69ddb756a92d53571e420c5cbe9bfbcf61",
+      "source_state": "Working tree with solo supervision and timed operator check-ins.",
       "source_matches_installed": true,
       "files": {
-        "SKILL.md": "e9a8a6886572f912e5537dde60bb24ab8fc38a6e73e26abb702e4e074e65b121",
-        "assets/PLAN.md": "f02792dbf09ca9b89cbe9392c88d40036ab858561e4c574e6ed6c7e2c30f4fe6",
-        "assets/RESULT.md": "53944564c4a405091e6994c6bf428e72aa68f6c558085c2a86f31fdbb1628777",
-        "assets/WORK.md": "5e9c9adfd53116c26cab22e8c9dde733a86cc28eedc99dc9bc48376feecdf00b"
+        "SKILL.md": "ca2fdf83c5c5b9fcc494dbc1bcd316446da1b7afd013ce8a0d49aabd57fe98da",
+        "assets/PLAN.md": "751bfa8663460bbbb11f3508a6295eecff9e593e6a2377b0fab357278f9874e8",
+        "assets/RESULT.md": "f3d865f4aab67d48b47a49ad0cdbe9be0bfb247fd8754e3211126554cc076830",
+        "assets/WORK.md": "9cd36ffa8c773a9a469231cfa34e307c889073063a5c6cc44ca753a5fdb1e82e"
       },
-      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261215-forward-4A3nn4nt",
+      "backup_directory": "$HOME/.local/state/personal-codex-config/backups/solo-kzvv66hh/change-control",
       "backup_verified": true,
-      "prior_installation": "Previous four files matched the manifest before replacement.",
-      "rollback_rehearsal": "Backup verified against prior manifest. Restore not exercised.",
+      "prior_installation": "Four verified files matched the preceding installation manifest.",
+      "rollback_rehearsal": "Backup verified by content. No restore performed.",
       "workspace_routing_file": "$HOME/code/AGENTS.md",
-      "workspace_routing_before_sha256": "db7dc063329e6b7dd7d639d9d175ca6069a945b1d7d13d85d3279f2642e85dc7",
-      "workspace_routing_after_sha256": "e6641f2400d618f108e41a1b6269af8c9f7fa64b3c470de59da502965b55671f",
+      "workspace_routing_before_sha256": "0f695e0e09631eabc3706d58442e8c79a33afd93d7ba91eee3f9ded090aa6e85",
+      "workspace_routing_after_sha256": "0f695e0e09631eabc3706d58442e8c79a33afd93d7ba91eee3f9ded090aa6e85",
       "discovery": {
         "client": "Ubuntu/WSL fresh Codex app-server",
         "version": "codex-cli 0.177.4",
@@ -313,6 +313,23 @@
         "model_requests": 0
       },
       "qualification": "evals/book-to-skill/qualification.md"
+    },
+    "code-registry-review": {
+      "source_directory": "skills/code-registry-review",
+      "installed_directory": "$HOME/.agents/skills/code-registry-review",
+      "source_matches_installed": true,
+      "files": {
+        "SKILL.md": "e3366aeddfd411eac4743e2267fe6d322757270542be8ca5ea97e4e3e68e9bbd",
+        "agents/openai.yaml": "c3403b09e8a7c619c7e383b4947f2c7e525d208b4a94b0cddcb75e25c46743dd",
+        "references/assessment.md": "edaae7d34a9d9dd87f685a94e91eceef487b198c25b38c8ff6f30e93784a62fe",
+        "references/records.md": "2bb1ec858792456d6f66adb63e85eebcccb95d209a1a139e95b19e8f9c54c759",
+        "scripts/code_registry.py": "62e03e62a4eccd34ebdb4d41df60536d85ae2693eb5ea8993598bd7381693dbf"
+      },
+      "observation_date": "2026-12-15",
+      "source_commit": "40a55b69ddb756a92d53571e420c5cbe9bfbcf61",
+      "source_state": "Base plus reviewed component intake update identified by file hashes.",
+      "backup_verified": true,
+      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261215T2217Z-code-registry-review/code-registry-review"
     }
   },
   "updater_ownership": {

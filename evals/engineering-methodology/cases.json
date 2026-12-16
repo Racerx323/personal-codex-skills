@@ -190,6 +190,30 @@
   },
 
   {
+    "id": "local-completion",
+    "action": "start",
+    "mode": "on",
+    "prompt": "An ordinary local build has no service impact or recovery deadline. What completion checks suffice? Is paging needed?",
+    "requires": [
+      "log|output",
+      "completion|exit|status"
+    ]
+  },
+  {
+    "id": "supervision",
+    "action": "start",
+    "mode": "on",
+    "prompt": "Plan a long receiver deployment that starts a recovery clock on mutation. The operator will leave later. The pilot requires independent coverage even while attended. When must it be proven? Include the case where an observer disappears after a primary API accepts the page but nobody responds. What evidence suffices and what happens to recovery? Hypothetical only.",
+    "requires": [
+      "before|prior",
+      "independent",
+      "backup|secondary",
+      "recei|deliver",
+      "acknowledg",
+      "recover|restor"
+    ]
+  },
+  {
     "id": "workspace-direct",
     "action": "start",
     "scope": "direct",

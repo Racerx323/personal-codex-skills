@@ -245,3 +245,21 @@ Historical skill snapshots retain their original hashes. See the
 
 The installed cleanup skill matched both maintained files after a verified
 backup. See the [observed precedence decisions](../evals/project-cleanup-audit/qualification.md#semantic-precedence).
+
+## December 15 Code Registry review
+
+The first WSL installation matched all five maintained files. Fresh
+Codex discovery from the skill repository returned one enabled entry
+without load errors. See the [guide](code-registry-review.md) and
+[qualification limits](../changes/2026-12-15-code-registry-review/RESULT.md).
+
+The component intake update retained the previous verified bundle outside
+discovery. The installed utility processed both pilot vaults. See the
+[categorized intake](../changes/2026-12-15-code-registry-review/RESULT.md#categorized-intake).
+
+## December 16 supervision update
+
+The [manifest](current-installation.json) records the verified Change Control
+backup and four matching installed files. Fresh workspace and repository
+discovery found one enabled entry and no load errors. See the
+[qualification record](../changes/2026-12-15-engineering-methodology/RESULT.md#ac-014-installation-and-handoff).

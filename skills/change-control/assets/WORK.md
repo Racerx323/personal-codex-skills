@@ -10,6 +10,7 @@
 
 - Task ID and one concrete step:
 - Owner:
+- Timed check-in if applicable (date, zone, reminder status or handoff):
 - Prerequisite or authority needed:
 
 If blocked, name the unblock condition and who can resolve it. When no work
@@ -63,6 +64,9 @@ why forward correction and existing safeguards fall short, and which check
 will settle the question. Link the result and stop when answered.
 
 ## Execution record
+
+For supervised work, record the coverage decision before first exposure
+and again at handoff. Link verification in the result and identify gaps.
 
 - Candidate revision or bundle identity:
 - Actual decision reference, approved corrections, expiry and remaining scope:

@@ -55,3 +55,9 @@ Restore only the affected personal skill. Use supported Codex maintenance for
 system skills and plugins. LikeC4 updater ownership has a separate private lock
 backup recorded in the current manifest; restore only its relevant entry after
 checking for a conflicting live entry.
+
+## Code Registry review
+
+Install the complete [Code Registry Review bundle](../skills/code-registry-review/SKILL.md)
+and keep exports and decisions outside discovery and Git. The
+[operator guide](code-registry-review.md) covers collection and recovery.

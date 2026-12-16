@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Registry Review"
+  short_description: "Reconcile weekly Code Registry findings"
+  default_prompt: "Use $code-registry-review to reconcile the latest exports against source and prior decisions."

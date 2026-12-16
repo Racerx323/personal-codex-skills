@@ -51,6 +51,11 @@ Choose by phase. A sentence suffices for a simple change.
 
 ## Execution boundary
 
+Identify solo recovery evidence or required staffing and shared delivery risks.
+For work requiring supervision, define the first consequential action,
+progress limits, independent observer and timer, responders, fallback route,
+receipt and acknowledgement requirements and recovery deadline.
+
 - Work authorized now:
 - Concrete live operation requiring approval, if any:
 - Consequences and approval level, targets, order and exclusions:

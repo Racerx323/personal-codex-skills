@@ -153,6 +153,26 @@ condition. Use prior entries to identify repeated unnecessary work.
 
 ## Prepare once, approve the operation, execute and accept
 
+Apply the engineering methodology's unattended supervision rule. For
+covered work, put progress deadlines, observer independence, responders,
+escalation and recovery in the plan. Before the first consequential action
+or start of a recovery deadline, verify coverage and record the decision
+in the ledger. Recheck at handoff. Link the result showing primary receipt,
+authenticated acknowledgement bound to the incident and independent detection
+of observer loss. Where required, prove timed escalation and backup receipt
+on primary failure or silence even if the observer disappears. A successful
+send alone proves neither receipt nor acknowledgement. Defer if required
+coverage is unproven. Keep operation outcome, recovery and final acceptance
+separate in the result. Keep private receipts outside Git.
+
+For solo operations require evidence of independent automatic recovery
+without human or messaging dependencies. Keep human backup where needed.
+For timed check-ins prepare a one-time reminder keyed by project and task.
+Preview recipients, content and time with zone before scheduling. After
+approval verify the saved occurrence, track its private ID and reconcile
+it on reschedule or closeout. If unavailable, state who will check when.
+A reminder cannot wake a session, authorize action or replace a guard.
+
 Prepare the implementation and appropriate local qualification before presenting
 the concrete execution candidate. The plan must distinguish local checks, target
 observation, live mutation, and acceptance, and cover failure and recovery.

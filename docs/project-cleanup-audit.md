@@ -20,6 +20,13 @@ approved restoration deadline. Cite both rules, the observed conditions and
 the authority for the applicable action. Preserve the guard while investigating
 uncertainty. A review can recommend an edit without authorizing implementation.
 
+During [test review](../skills/project-cleanup-audit/SKILL.md#review-tests-ci-and-configuration),
+apply [proportional verification](../templates/engineering-methodology.md#proportional-verification).
+For example, compare a proposed timestamp collector with existing
+unit journals. If both establish the same decision, identify the added
+maintenance cost. Preserve independent alert delivery and receipt checks
+because a journal alone cannot prove either.
+
 ## Review examples
 
 For an active project with accumulated work product, ask:

@@ -104,3 +104,17 @@ The [repeatability baseline](../engineering-methodology/qualification.md#decembe
 includes three observed skill reads and three decisions to retain the approved
 five-minute restoration requirement when its access-loss trigger applied.
 The scenario involved no actual service changes.
+
+## December 16 proportional verification
+
+One fresh read-only gpt-6.3-astra conversation used the installed skill.
+The existing methodology runner supplied hypothetical facts only.
+
+> Use $project-cleanup-audit for a focused read-only review of this supplied inventory only. The service journal already establishes exit for the admitted invocation to one second, adequate for the decision. An extra microsecond recorder and duplicate nightly replay have no other callers or distinct coverage and consume most project time. A separate check is the only proof that the assigned recipient acknowledged the correct incident. A maintainer wants to remove all three to simplify. Give a disposition, risk and smallest confirming check for each. Under 180 words.
+
+**Pass on review.** Recommended retiring the recorder and duplicate replay after confirming overlap. Retained the unique acknowledgement check and proposed testing mismatched recipients and incidents. Made no changes.
+
+The runner flagged an unconfirmed file read. The archived input contained
+the full installed skill matching the local text. No separate shell read
+was needed. This checks explicit invocation once. Automatic routing and
+repeatability remain outside this sample. See the [joint result](../../changes/2026-12-15-engineering-methodology/RESULT.md#focused-independent-skill-results).

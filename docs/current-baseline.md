@@ -263,3 +263,11 @@ The [manifest](current-installation.json) records the verified Change Control
 backup and four matching installed files. Fresh workspace and repository
 discovery found one enabled entry and no load errors. See the
 [qualification record](../changes/2026-12-15-engineering-methodology/RESULT.md#ac-014-installation-and-handoff).
+
+## December 16 proportional verification
+
+Change Control and Project Cleanup Audit use the
+[global rule](../templates/engineering-methodology.md#proportional-verification).
+The [manifest](current-installation.json) records verified backups and
+matching local bundles. See [qualification](../changes/2026-12-15-engineering-methodology/RESULT.md#proportional-verification-skill-update)
+for discovery and review limits.

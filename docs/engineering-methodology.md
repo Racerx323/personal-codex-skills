@@ -119,3 +119,27 @@ only the previous verified block from `global.md`. Compare unrelated content
 against the backup and preserve subsequent changes. Verify fresh discovery
 again. The original private backup is under the personal skills backup root
 in the directory beginning `20261215-methodology-`.
+
+## Reminder ownership and proportional containment
+
+Follow the [global lifecycle](../templates/engineering-methodology.md#scheduled-check-ins-and-reminder-lifecycle).
+Change Control records approval scope in PLAN, pending actions in WORK,
+and delivery and retirement in RESULT. Project Cleanup Audit checks for
+unresolved or orphaned reminders. The [notification procedure](../../homelab-notification/supervision/README.md#retire-completed-codex-reminders)
+owns provider limits, naming, private receipts and the cleanup preview.
+
+Apply [proportional containment](../templates/engineering-methodology.md#proportional-containment)
+when a check fails. A missing sample leaves acceptance open. Determine
+actual service impact, preserve required guards and act at approved limits.
+See the [NTP example](../changes/2026-12-15-engineering-methodology/RESULT.md#w-021-serving-evidence).
+
+## Proportional verification
+
+Apply the [global rule](../templates/engineering-methodology.md#proportional-verification)
+by asking which result would change the decision. For an exit alert,
+start with the matching unit journal and authenticated receipt. If the
+exit timestamp is unavailable, measure from the last verified live
+observation of the same invocation. Include timing uncertainty. A worst
+case inside the limit establishes compliance. A longer upper bound
+alone leaves the outcome uncertain. Avoid adding precision after the
+decision is settled. See the [pilot review](../changes/2026-12-15-engineering-methodology/RESULT.md#w-021-and-w-022-qualification-readiness).

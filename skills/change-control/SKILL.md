@@ -138,6 +138,13 @@ decisive check. Prefer native recovery and verified retained inputs. Reuse
 evidence only when the relevant implementation and environment still match.
 Keep mandatory tests. Stop simulation at the limit of what it can establish.
 
+When precision affects acceptance, explain in the existing work item
+which decision requires it and why. Apply proportional verification.
+Accept a conservative bound from native evidence when it settles the decision.
+If the bound straddles a limit, keep acceptance open. Pause supporting
+work when it overtakes the objective. Reassess its cost and value before
+resuming for a demonstrated gap. Keep all required checks and deadlines.
+
 ### Decide whether a fixture can answer the question
 
 When proposing a new or expanded deployment fixture, use the relevant
@@ -167,11 +174,20 @@ separate in the result. Keep private receipts outside Git.
 
 For solo operations require evidence of independent automatic recovery
 without human or messaging dependencies. Keep human backup where needed.
-For timed check-ins prepare a one-time reminder keyed by project and task.
-Preview recipients, content and time with zone before scheduling. After
-approval verify the saved occurrence, track its private ID and reconcile
-it on reschedule or closeout. If unavailable, state who will check when.
-A reminder cannot wake a session, authorize action or replace a guard.
+For timed check-ins follow the global reminder lifecycle and the service
+owner's procedure. Check capacity. Preview exact destinations, text and
+zoned time. Include retirement in approval where permitted. Confirm new
+Codex ownership, retain the ID and creation record privately and verify
+the saved occurrence. Track pending checks or manual handoff in WORK.
+Record delivery, cancellation and retirement outcomes in RESULT. Reconcile
+at each change and closeout. Verify identity and unchanged state before
+authorized removal and confirm absence afterward. Preserve failed or
+ambiguous entries and assign outstanding cleanup in WORK. A reminder
+cannot wake a session, authorize action or replace a guard.
+
+On failure record service state separately from verifier status and
+evidence gaps. Identify the uncovered consequence before adding controls.
+Keep independent guards active and act at existing recovery deadlines.
 
 Prepare the implementation and appropriate local qualification before presenting
 the concrete execution candidate. The plan must distinguish local checks, target

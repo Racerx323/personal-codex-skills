@@ -86,3 +86,17 @@ intact. A shared peer failure halts the rollout. An interrupted migration
 requires reconciliation before choosing a correction or restoration.
 The Mermaid validator needed the docs repository's version pin and passed
 from that repository. No live operation or independent model trial ran.
+
+## December 16 proportional verification
+
+One fresh read-only gpt-6.3-astra conversation used the installed skill.
+The existing methodology runner supplied hypothetical facts only.
+
+> Use $change-control for this resumed change. Limit from process exit to authenticated receipt is 180 seconds. Last verified live sample of that invocation preceded actual exit. The elapsed time from that sample to matching authenticated receipt, including all timing uncertainty, has an upper bound of 150 s for A and 200 s for B. No exact exit stamps. C has only HTTP 202. Building a precision recorder has taken twice the maintenance effort of the original change. Give ledger dispositions, next decision and whether to continue building. Under 170 words.
+
+**Pass on review.** Accepted the 150-second upper bound. Kept the 200-second case open and blocked acceptance on HTTP 202 alone. Preserved the deadline and paused recorder work pending a demonstrated gap.
+
+The runner flagged an unconfirmed file read. The archived input contained
+the full installed skill matching the local text. No separate shell read
+was needed. This checks explicit invocation once. Automatic routing and
+repeatability remain outside this sample. See the [joint result](../../changes/2026-12-15-engineering-methodology/RESULT.md#focused-independent-skill-results).

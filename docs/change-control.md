@@ -198,6 +198,12 @@ for unchanged conditions. A guard that armed and cancelled successfully still
 has unverified expiry behavior unless separate evidence covers it. Preserve
 required tests and report remaining native uncertainty.
 
+Apply [proportional verification](../templates/engineering-methodology.md#proportional-verification)
+in the existing work item. For a 180-second receipt limit, an upper
+bound of 150 seconds including uncertainty settles timing. A bound of
+200 seconds alone leaves it open. Preserve the required receipt proof
+and stop refining a measurement once the decision is clear.
+
 ## Fresh installation and repeat omissions
 
 Apply the [installer review](../skills/change-control/SKILL.md#check-fresh-installation-before-resolving-a-finding)

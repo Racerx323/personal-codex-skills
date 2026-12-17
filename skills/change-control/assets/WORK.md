@@ -10,7 +10,7 @@
 
 - Task ID and one concrete step:
 - Owner:
-- Timed check-in if applicable (date, zone, reminder status or handoff):
+- Timed check-in if applicable (date, time, zone, reminder status or handoff, outstanding retirement owner):
 - Prerequisite or authority needed:
 
 If blocked, name the unblock condition and who can resolve it. When no work

@@ -103,10 +103,7 @@ independent automatic recovery is verified to reach a safe state without
 the operator, workstation, observer or notification service. Where human
 intervention is needed, retain qualified coverage or defer. Record shared
 delivery failures. Multiple channels to one person provide no staffing
-redundancy. For a timed operator check-in, offer a one-time reminder with
-project, action, local time, zone and next step. Obtain scheduling and send
-authority, verify the saved time and reconcile changes or cancellation.
-Reminders never provide supervision, acknowledgement or recovery.
+redundancy.
 
 Define progress evidence, time limits,
 notification routes, acknowledgement, escalation and recovery coverage.
@@ -123,6 +120,22 @@ and recovery separately. If coverage fails, follow the approved stop or
 containment procedure. Never delay recovery while waiting for an alert
 or acknowledgement. Preserve the original outcome after service returns.
 
+### Scheduled check-ins and reminder lifecycle
+
+Offer a one-time reminder through the established service for each timed
+operator check-in. Include project, action ID, date, local time, zone and
+required step. Check capacity first. Mark Codex ownership, use a unique
+ID and keep the creation receipt private. Where permitted, scope creation,
+verification, changes and retirement in the original approval. Respect
+separate send and deletion permissions. Verify the saved occurrence.
+
+Reconcile reminders when actions complete, change or are cancelled.
+Retire only verified Codex definitions within authority after checking
+ownership and current state. Preserve unrelated entries and unresolved
+failures. Review outstanding reminders at closeout and during cleanup
+audits. Track unresolved retirement in the existing ledger. Reminders
+cannot replace independent supervision, recovery or required acceptance.
+
 ## Failure handling and reassessment
 
 Default to fail-forward. Preserve failures, reconcile state and correct maintained
@@ -131,6 +144,16 @@ deadlines. Use authorized containment or fail-back to protect data, security,
 access and availability. Rebuild only when simpler, safe and authorized.
 Use only approved live branches. Never replay consumed operations or alter
 approved bundles in place. Material changes require fresh authority.
+
+### Proportional containment
+
+Distinguish service failure, degraded operation, verifier failure and
+missing evidence. Establish actual effects with native evidence. Correct
+the defect while preserving healthy service. Honor mandatory safeguards
+and deadlines throughout. Apply authorized containment when integrity,
+security, data or safety is threatened or cannot be established within
+approved limits. Stop if authority is unclear. Add isolation, rollback
+or recovery mechanisms only for risks existing controls cannot cover.
 
 Choose by phase and environment. Keep service exceptions with their owner.
 For fleets, identify inventory, shared dependencies, minimum capacity and
@@ -148,6 +171,18 @@ sealing another successor, qualify affected end-to-end transitions and remaining
 command and result checks with retained evidence and applicable native checks.
 State residual uncertainty. A patch or extra fixture passes alone cannot
 qualify the procedure. Use existing approvals and records.
+
+## Proportional verification
+
+Match precision to the consequence and the decision it supports. Prefer
+native evidence and conservative bounds. If greater precision would not
+change the decision, add no instrumentation, orchestration or qualification
+solely to obtain it. Preserve mandatory limits. When evidence cannot settle
+the decision, record the uncertainty and keep required acceptance open.
+
+When supporting infrastructure takes more effort than the original
+objective, pause its development. Reassess its necessity, complexity and
+operational value. Resume only to address a demonstrated gap.
 
 ## Evidence, fixtures and capacity
 

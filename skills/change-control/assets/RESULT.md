@@ -44,7 +44,7 @@ ledger IDs. If installation was unaffected, give the reason briefly.
 
 For supervised work, link private evidence of independent detection,
 primary receipt and authenticated acknowledgement. Include timed escalation
-and verified backup receipt where required. Record solo recovery proof and reminder disposition where applicable.
+and verified backup receipt where required. Record solo recovery proof and reminder delivery, cancellation or retirement outcome where applicable. Link private evidence by safe reference.
 Identify untested paths.
 
 Link failed attempts and subsequent checks by ID. Identify the actual response

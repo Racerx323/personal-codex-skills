@@ -210,50 +210,52 @@
       "observation_date": "2026-12-16",
       "source_directory": "skills/change-control",
       "installed_directory": "$HOME/.agents/skills/change-control",
-      "source_base_commit": "40a55b69ddb756a92d53571e420c5cbe9bfbcf61",
-      "source_state": "Working tree with solo supervision and timed operator check-ins.",
+      "source_base_commit": "b6d075c1388dd1eec05ec0f34444841c6cdb70f6",
+      "source_state": "Working tree with proportional verification.",
       "source_matches_installed": true,
       "files": {
-        "SKILL.md": "ca2fdf83c5c5b9fcc494dbc1bcd316446da1b7afd013ce8a0d49aabd57fe98da",
-        "assets/PLAN.md": "751bfa8663460bbbb11f3508a6295eecff9e593e6a2377b0fab357278f9874e8",
-        "assets/RESULT.md": "f3d865f4aab67d48b47a49ad0cdbe9be0bfb247fd8754e3211126554cc076830",
-        "assets/WORK.md": "9cd36ffa8c773a9a469231cfa34e307c889073063a5c6cc44ca753a5fdb1e82e"
+        "SKILL.md": "58970e2e7128518c75533f5498ebc6dbea65acd35a59d9bb8a06ef37f3c7c262",
+        "assets/RESULT.md": "7a7c1cf1a097ac89c1adca4501aabb51735d0dfac7fcc063215b02d2d7ceaf5b",
+        "assets/PLAN.md": "642d5781e1a51c2ac9abc68c8cb7cdeea713d103a7f5d2ed489685ce3377b5a1",
+        "assets/WORK.md": "057bc33635b95ae6cd0abf57ee2566ac3d2691bc3c9d5117eb244b9fd74ea9b5"
       },
-      "backup_directory": "$HOME/.local/state/personal-codex-config/backups/solo-kzvv66hh/change-control",
+      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261216-121307-proportional-l18xmx2a/change-control",
       "backup_verified": true,
-      "prior_installation": "Four verified files matched the preceding installation manifest.",
-      "rollback_rehearsal": "Backup verified by content. No restore performed.",
+      "prior_installation": "Full bundle verified against prior manifest.",
+      "rollback_rehearsal": "Baseline, candidate and restored baseline matched in private staging.",
       "workspace_routing_file": "$HOME/code/AGENTS.md",
       "workspace_routing_before_sha256": "0f695e0e09631eabc3706d58442e8c79a33afd93d7ba91eee3f9ded090aa6e85",
       "workspace_routing_after_sha256": "0f695e0e09631eabc3706d58442e8c79a33afd93d7ba91eee3f9ded090aa6e85",
       "discovery": {
         "client": "Ubuntu/WSL fresh Codex app-server",
-        "version": "codex-cli 0.177.4",
+        "version": "codex-cli 0.178.0",
         "enabled": true,
         "load_errors": []
       },
       "qualification": "evals/change-control/qualification.md"
     },
     "project-cleanup-audit": {
-      "observation_date": "2026-12-15",
+      "observation_date": "2026-12-16",
       "source_directory": "skills/project-cleanup-audit",
       "installed_directory": "$HOME/.agents/skills/project-cleanup-audit",
-      "source_state": "Working tree with semantic instruction review.",
+      "source_state": "Working tree with proportional verification.",
       "source_matches_installed": true,
       "files": {
-        "SKILL.md": "b79d67272c7e548cb8307f8f7939f7cf3cee0055d0f696d40b8ef4a99a360d99",
+        "SKILL.md": "44d06349880e600cba11b394edf4245cb9d666eb67eb70094ba83bd32b98efb1",
         "references/nautobot.md": "bc31b359fb3ec2acb9407e3e695e3cf12d35cc8e50cc211460d3e2540177d4ca"
       },
       "discovery": {
         "client": "Ubuntu/WSL fresh Codex app-server",
-        "version": "codex-cli 0.177.4",
+        "version": "codex-cli 0.178.0",
         "enabled": true,
         "load_errors": []
       },
       "qualification": "evals/project-cleanup-audit/qualification.md",
-      "source_base_commit": "e950f05735ed288a75b11fe74db2761d38298df0",
-      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261215-semantic-6x70uslc",
-      "backup_verified": true
+      "source_base_commit": "b6d075c1388dd1eec05ec0f34444841c6cdb70f6",
+      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261216-121307-proportional-l18xmx2a/project-cleanup-audit",
+      "backup_verified": true,
+      "prior_installation": "Full bundle verified against prior manifest.",
+      "rollback_rehearsal": "Baseline, candidate and restored baseline matched in private staging."
     },
     "book-to-skill": {
       "observation_date": "2026-12-14",

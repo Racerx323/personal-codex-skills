@@ -44,6 +44,7 @@ Choose by phase. A sentence suffices for a simple change.
 
 - Preferred strategy and limits for fail-forward:
 - Protected state, service minimum and fleet order where applicable:
+- Timed check-ins, capacity, delivery approval and retirement scope if applicable:
 - Stop, reassessment, containment and fail-back triggers:
 - Existing recovery or safe rebuild procedure and prerequisites:
 - Additional recovery work, if needed, and why:

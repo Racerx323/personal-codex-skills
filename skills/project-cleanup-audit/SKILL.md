@@ -118,6 +118,23 @@ be lost, the smallest confirming check and any required replacement before
 recommending simplification. Retain guards when evidence is insufficient.
 Never disable or exercise live recovery during an audit.
 
+### Proportional containment
+
+Check whether observed service impact or an unresolved risk at the
+approved limit justifies containment. Flag measures based solely on a
+failed verifier. Preserve mandatory recovery and existing deadlines.
+
+## Review scheduled reminders
+
+Compare pending and closed actions with private ownership records and
+authorized inventory. Identify missing, duplicate, orphaned, obsolete
+and failed reminders and capacity constraints. Distinguish cancellation
+from completed delivery. Names alone never establish ownership. Report
+unknown inventory and unresolved delivery separately. Preserve unrelated
+entries and disputed or failed records. Recommend exact scoped retirement
+and an owner for outstanding work. An audit grants no deletion authority.
+Keep IDs and receipts private.
+
 ## Review project documentation and change records
 
 Use this section on its own during an active project or after production
@@ -238,6 +255,14 @@ suppressions. Trace a representative violation to the check that would report
 it and whether its failure blocks the build. Compare Git and container ignore
 rules with packaged inputs and generated output. Match editor, formatter and
 tool configs to active callers, including developer workflows outside CI.
+
+Apply proportional verification. Flag excessive instrumentation,
+unnecessary precision, repeated qualification and support work that
+costs more than its operational benefit warrants. Identify the decision
+each check protects. Show whether existing native evidence or a
+conservative bound settles it. Recommend simplification only if required
+coverage survives. Report unresolved uncertainty and retain mandatory
+safeguards. An audit does not authorize removal.
 
 ## Simplify retained code
 

@@ -5072,3 +5072,10 @@ checks passed locally. The stream is clean. No deployment was replayed.
 
 Keep scheduled checks and reboot persistence open. Refresh W-015
 against the new baseline before considering credential staging.
+
+GitHub validation of the terminal and reset commits rejected three
+redundant historical overrides. The installer requires an override
+only when source and accepted bytes differ. [Correction 29b9539](https://github.com/Racerx323/homelab-server-configs/commit/29b9539ba36c5a0541d62172dd32ba942e4c2658)
+removed those entries after checking both roles. Local repository
+policy and both accepted bootstrap checks passed. Use the corrected
+checkout for rebuilds. The immutable tag preserves execution evidence.

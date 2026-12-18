@@ -2432,7 +2432,7 @@ requests, credential reads, assembly or operational changes occurred.
 
 The [sidecar unit and guard](../../../homelab-notification/apprise-api/docs/CONFIGURATION.md#stage-the-guarded-backend-under-separate-approval)
 load the Notification table before publishing the IPv4 socket. The
-sidecar checks peer, method and URI. The [edge template](../../../homelab-server-configs/Caddy/templates/apprise.caddy.in)
+sidecar checks peer, method and URI. The [edge template](../../../homelab-server-configs/Caddy/proposals/20-apprise.caddy)
 is classified as future source outside the live release. It restricts
 weekly requests, uses a separate private verifier on each proxy and
 removes authentication headers. The [weekly checker](../../../homelab-server-configs/Nautobot/ansible/scripts/check-releases.py)
@@ -4097,7 +4097,7 @@ on hold.
 ### W-015 edge and sender readiness
 
 December 16, 2026. Offline review only. The [commissioned backend](#w-015-backend-commissioned)
-supports both proxy paths. The [edge template](../../../homelab-server-configs/Caddy/templates/apprise.caddy.in)
+supports both proxy paths. The [edge template](../../../homelab-server-configs/Caddy/proposals/20-apprise.caddy)
 and [weekly checker](../../../homelab-server-configs/Nautobot/docs/OPERATIONS.md#weekly-checker-transport)
 agree on verified HTTPS, Basic authentication and a single POST to
 `https://apprise.local.theama.co/notify/apprise`. The route restricts
@@ -4154,7 +4154,7 @@ No tag, push or registry change is included here.
 
 The [checker installer](../../../homelab-server-configs/Nautobot/ansible/playbooks/install-release-check.yaml)
 checks credential metadata and refuses existing installations. It cannot
-provision the password or replace the running checker. The [edge template](../../../homelab-server-configs/Caddy/templates/apprise.caddy.in)
+provision the password or replace the running checker. The [edge template](../../../homelab-server-configs/Caddy/proposals/20-apprise.caddy)
 imports a separately managed file. Neither is an execution candidate.
 Identify and qualify the private provisioning commands, including
 interrupted staging and cleanup, before requesting live approval.
@@ -5079,3 +5079,270 @@ only when source and accepted bytes differ. [Correction 29b9539](https://github.
 removed those entries after checking both roles. Local repository
 policy and both accepted bootstrap checks passed. Use the corrected
 checkout for rebuilds. The immutable tag preserves execution evidence.
+
+### W-015 load and peer health
+
+December 17. Aaron authorized one read-only pass on A then B.
+Private receipt w015-load.Z6C50CD9 records pinned identity, boot
+continuity and stable Caddy invocation on each host. Selected revisions
+and manifests matched the accepted Netdata release. Start and reload
+commands use the selected Caddyfile. Each host recorded successful
+load events in the second of selection. Checked sources contained no
+weekly credential import. This correlates disk and journal evidence
+without inspecting live configuration contents.
+
+A held all four VIPs and B held none at both observations. Web health
+was healthy on each node. Recent web and synchronization checks exited
+successfully. This supports peer readiness at inspection time. No
+failover or capacity test occurred. Recheck at staging admission and
+refresh the coordinated candidate after the Caddy reset. The timers
+reported December 18 at 00:16:06 Central on B and 00:16:15 on A.
+
+### W-022 laptop isolation prerequisites
+
+December 17. Aaron reported MATCH and READY during the independent
+personal login check on j2-svpi3bmf. The audit UID matched the login
+and differed from the supervision account. Boot continuity held.
+The observer and required mount utilities were present. No matching
+active, transitioning or failed units appeared in the query.
+The host offers unshare with mount and network options and systemd-run.
+Bubblewrap is absent. These checks establish tool availability only.
+
+Before attendance, separately agree on a disposable service-owned
+database and a private mount namespace with isolated networking.
+Verify private propagation, the backing mount at the fixed state path,
+and login attribution through sudo. Stop if live state is visible.
+No namespace or incident was created and no attendance command ran.
+Retain signed replies pending qualification.
+
+### W-015 post-reset candidate
+
+Private review w015-refresh.xk3ohseo replaces the prior weekly draft.
+The isolated definition passed window, successor, installation and
+four sender staging tests. All retained input identities matched and
+the owner launcher reproduced the pending request byte for byte.
+The Caddy checkout remained clean and inactive. No credentials were
+created. Recheck for drift before registering the exact candidate and
+requesting coordinated staging. Keep publication and cutover separate.
+
+### W-022 isolation rehearsal and W-024 handoff
+
+The workstation reproduced the existing handoff test with unshare,
+private mount propagation, a separate network namespace and a temporary
+memory filesystem covering the test state. The observer matched the
+replacement receipt. The fixed pilot database was visible inside the
+namespace and the host path remained absent afterward.
+
+For a separately approved laptop exercise, isolate only the supervisor
+state directory on the timer host. Verify mount and network separation
+before creating disposable state. Preserve Aaron's personal login
+through sudo. Check wrong binding, one confirmation, replay rejection
+and unchanged hold. The rehearsal used substituted login and delivery.
+It does not establish target isolation or real login attribution.
+
+Aaron ended the wait before the December 18 timer window. No scheduled
+review ran or remains scheduled. At the next session obtain fresh scope
+and inspect retained results for both nodes, starting with B. Match
+the timer invocation to the service and both certificate entries.
+Do not start the service to substitute for missing scheduled evidence.
+
+### W-015 coordinated staging review
+
+Reviewed w015-refresh.xk3ohseo against server checkout 29b9539.
+All 22 retained inputs matched the private package. The only checkout
+differences were the operation definition, manifest lifecycle, coverage,
+stream and successor registries and the outer runner's operation pin.
+The owner reproduced both pending request identities. Its validation
+accepted the defined package and rejected the inactive checkout.
+The first temporary copy omitted the repository formatting helper.
+A full disposable checkout passed successor readiness, all four host
+serving-health tests and four weekly handoff tests. Private results
+are in w015-review.IgPqsCtd.
+
+Ready for registration only. Preserve the [owner sequence](../../../homelab-server-configs/Nautobot/docs/OPERATIONS.md#stage-the-inactive-weekly-password).
+Before execution compare both registered identities to the private
+request, confirm the loaded import is absent, and recheck peer health,
+VIP ownership, recording safeguards and the idle sender. The previous
+pass correlated load time with the selected source. It did not inspect
+live configuration or exercise live transport.
+
+Both proxies must pass admission before j2-svpi4mf creates the password.
+The sender checks service readability and returns only the recomputed
+and original verifier lines. After writer closure and controller release,
+both proxies repeat admission before staging A then B. Verify all three
+files privately and unchanged timers, services and ownership. Stop on
+drift, timeout, mismatch or partial state. Preserve restricted files for
+reconciliation without regeneration or replay. No route, reload, sends
+or sender activation. No execution approval requested.
+
+### W-022 agreed attendance scope
+
+Aaron agreed to scope only. Request separate execution approval for
+one 15-minute attended session from the independent laptop to
+j2-svpi3bmf. Verify trusted identity, boot continuity, the reviewed
+observer and idle units. Use private mount propagation and separate
+networking. Mask the fixed state directory with disposable memory
+storage and verify isolation before writing any test state.
+
+Use Aaron's personal login and normal sudo path. Reject a wrong
+binding without recording attendance. Accept one matching test
+response with the correct audit identity and a combined receipt and
+acknowledgement. Reject replay. Compare the original hold and
+deadlines after each attempt. Exit the namespace and verify teardown.
+Stop on uncertainty. No live incident, external delivery, installation,
+privilege or policy change. Keep signed replies until qualification.
+
+### W-015 credential registration
+
+Registered `20261217-weekly-post-reset` as the only defined Caddy
+operation on server baseline 29b9539. The six registration files
+match w015-refresh.xk3ohseo. Private record w015-register.nZmi2OOp
+retains their predecessors and check results.
+
+The initial independent calculation used digest-first rows and stopped
+before writes. Inspection of the owner's actual serialized bytes
+confirmed path-first order. The corrected nine-input calculation and
+the separate outer runner digest matched the original pending request.
+The owner reproduced the request byte for byte and validated the
+registered pair. All 22 inputs matched before and after validation.
+Window policy, successor readiness, the installation regression, four
+weekly handoff tests and 17 applicable hooks passed.
+
+This is a local definition. No host contact, credential generation,
+publication or execution occurred. Preserve the private request and
+recheck both identities after publication. Require separate attended
+approval for the [coordinated stage](#w-015-coordinated-staging-review).
+
+Published the six registration files in server commit `6f3bc28`.
+GitHub main, origin/main and the clean checkout matched. All 22
+published inputs matched the private review. The sender bundle and
+Caddy outer runner matched the retained pending request again.
+Credential staging remains unexecuted.
+
+### W-015 attended credential staging
+
+Aaron approved and attended one 30-minute window on December 17.
+Both GitHub checks passed for `6f3bc28`. Remote main, the clean
+checkout, all 22 inputs and both approval identities matched.
+The coordinated launcher ran once from 18:10:22 to 18:10:33 Central.
+
+Pinned SSH checks confirmed host identities, destination absence,
+recording settings, the selected releases and prior load correlation.
+Both proxies passed admission before j2-svpi4mf created and verified
+the password. Both repeated admission before staging A then B.
+Both verified their inactive files. The launcher, paired transaction
+and both payload dispositions recorded zero exit status. The enclosing
+shell reported 1. Its cause remains unknown. The separate status
+files and independent readback confirmed success. Do not replay.
+
+Readback confirmed all three restricted files, boot continuity,
+unchanged service identities, healthy web and sync checks and all four
+VIPs on A. The weekly timer remained active and the service idle with
+no credential binding. No route publication, reload, cutover or send.
+Private record w015-stage.hVszJZ8o includes verified outer receipts.
+
+The local Caddy stream is terminal-pending. Window and successor checks
+and scoped hooks passed. Preserve the executed definition through
+archive. Inactive staging uses the maintained owner launcher. A fresh
+installation still needs its own credential and separate activation.
+
+### W-015 archive and reset
+
+Published terminal commit `378964b` with annotated tag
+`caddy-weekly-credential-terminal-2026-12-17`. Verified the remote
+tag target before publishing reset `4501ef1`. The tag retains the
+executed definition and accepted result. Main matches the previous
+inactive baseline except for history and the archive reference.
+The deployment window and successor checks passed. The checkout
+matches remote main. No live changes, route publication or sender cutover.
+
+### W-015 offline edge review
+
+Hold publication. Reviewed server revision `4501ef1`. Both published
+commits passed CI. Neither workflow established live route behavior.
+
+The [edge template](../../../homelab-server-configs/Caddy/proposals/20-apprise.caddy)
+matches the [weekly sender](../../../homelab-server-configs/Nautobot/ansible/scripts/check-releases.py)
+on HTTPS host, exact POST path and Basic account. It limits source
+addresses to the approved sender pair, imports the local verifier,
+removes both authorization headers and sets backend Host and TLS name.
+The [sidecar](../../../homelab-notification/apprise-api/templates/apprise-sidecar.Caddyfile)
+permits the two proxy IPv4 sources. Its GET /status is a separate
+backend check. Prior 200 responses establish historical backend health.
+
+Two corrections are needed before preparing a release.
+
+1. The [payload builder](../../../homelab-server-configs/Caddy/scripts/run-serving-health-deployment-outer.sh#L63)
+   requires a numbered source matching the installed basename. The
+   future template cannot be supplied directly. Use one reviewed
+   `20-apprise.caddy` proposal outside accepted configuration. Bind
+   its source and identity through the existing application recipe.
+   Keep the verifier outside replication. Recheck its private binding
+   and validate the complete candidate on each node before use.
+2. The [transaction](../../../homelab-server-configs/Caddy/scripts/apply-serving-health-deployment.sh#L1224)
+   uses GET with failure on HTTP errors. Its [input check](../../../homelab-server-configs/Caddy/scripts/apply-serving-health-deployment.sh#L1672)
+   permits only 2xx or 3xx for additions. The route denies GET with
+   403. Scope exact 403 handling to this reviewed host, fragment and
+   path. Require successful TLS and transport. Preserve other route
+   checks. Align the [regression](../../../homelab-server-configs/Caddy/tests/application-onboarding-regression.py#L153)
+   with runtime. Check expected denial, unexpected success, transport
+   failure and rejection of 403 for ordinary additions.
+
+Under future authority, check backend TLS and GET /status from each
+proxy. Follow [primary-first onboarding](../../../homelab-server-configs/Caddy/docs/APPLICATION_ONBOARDING.md#routine-release-sequence).
+Resolve the client hostname directly to A, then B after replication,
+and the shared VIP over both families. Use credential-free GET
+/notify/apprise without redirects. Require 403 and unchanged existing
+routes. A generic denial can also return 403. Verify the intended
+fragment, successful load and healthy backend separately. Stop on
+drift and preserve the existing recovery procedure.
+
+Keep every POST outside non-sending scope, including negative cases.
+Separate authority must cover allowed-source missing and wrong
+credentials (401), wrong source (403), authenticated forwarding,
+header removal and recipient evidence. Confirm client DNS and TLS
+before cutover. No live requests, credential reads, release assembly,
+DNS changes or sends during this review.
+
+### W-015 offline route qualification
+
+The [numbered proposal](../../../homelab-server-configs/Caddy/proposals/20-apprise.caddy)
+matches the old template byte for byte. It remains outside the
+accepted release. The [onboarding guide](../../../homelab-server-configs/Caddy/docs/APPLICATION_ONBOARDING.md#qualify-the-weekly-route)
+records the recipe and the distinction between GET denial and delivery.
+
+The existing builder copied the exact proposal and rejected unsafe
+inputs. The transaction checks the Apprise host, fragment, path and
+expected 403 at admission and probe time. The regression exercised
+dual-stack denial, unexpected 200, transport failure and mismatched
+host, path and fragment. Two existing shell tests needed the explicit
+application scope used by the outer runner. The paired verifier now
+expects the reviewed denial for the Apprise addition.
+
+All 13 focused host tests and 18 applicable hooks passed. Native
+Caddy 2.11.4 validated the proposal with the shared Caddyfile and
+disposable TLS and account inputs. Verified HTTPS GET returned 403
+on IPv4 and IPv6 loopback. The container had no external network.
+Backend health was unreachable by design. Outer reporting returned
+1 despite zero recorded native and focused command statuses. The
+retained results and completion markers were checked separately in
+w015-probe.Y6cbmb3o.
+
+No active recipe, paired release qualification, live access, actual
+credential use, POST, publication or cutover. The Caddy stream remains
+clean. Review the exact candidate and installed validator before
+running the paired qualification. Keep live and send approvals separate.
+
+### W-024 December 18 timer results
+
+One approved read-only pass confirmed pinned host identities and boot
+continuity on B then A. The daily timer triggered at 00:16:07 CST on B
+and 00:16:15 CST on A. Each service started in the matching second and
+exited successfully with status zero. Both healthy journal entries
+matched the service invocation and execution interval on each host.
+
+Both local leaves and both Apprise backend checks reported January 19,
+2027 at 23:59:59 UTC. Both timers remained active. Private receipt
+w024-daily.AFjCAHVN retains the correlation evidence. No manual starts,
+new probes, sends or host changes. Alert delivery was untested.
+Verify persistence at the next approved reboot.

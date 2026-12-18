@@ -887,3 +887,10 @@ Verify W-022 state isolation offline without arming an incident.
 Reconcile the inactive Caddy checkout against the qualified W-024
 package. Register only the monitoring operation. Preserve unrelated
 work and verify the resulting definition without live execution.
+
+### Independent readiness reviews
+
+Correlate both proxy loads with native health and scheduled expiry
+times. Review the timer host's isolation prerequisites with Aaron on
+his independent laptop. Inspect scheduled expiry results separately
+after the daily window. No service transitions or live incidents.

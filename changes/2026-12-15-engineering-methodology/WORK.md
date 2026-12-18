@@ -3,20 +3,19 @@
 ## Current position
 
 [W-024 monitoring](RESULT.md#w-024-attended-deployment) passed on both
-proxies. The [archive and reset](RESULT.md#w-024-archive-and-reset) are published. Scheduled
-coverage and reboot persistence remain open.
-[W-015](RESULT.md#w-015-release-correlation)
-matches prior acceptance. Current runtime evidence remains open.
-[W-022 isolation](RESULT.md#w-022-isolated-state-verification) passed
-locally. Retain signed replies, manual renewal and the W-021 hold.
-W-023 and the NTP retry remain blocked.
+proxies. The [archive and reset](RESULT.md#w-024-archive-and-reset) are published. [Scheduled coverage](RESULT.md#w-024-december-18-timer-results) passed.
+Reboot persistence remains open.
+[W-015 inactive staging](RESULT.md#w-015-attended-credential-staging) passed.
+The [archive and reset](RESULT.md#w-015-archive-and-reset) are published. Both [edge corrections](RESULT.md#w-015-offline-route-qualification) passed offline checks. [W-022 scope](RESULT.md#w-022-agreed-attendance-scope)
+is agreed. Execution remains unapproved. Retain signed replies,
+manual renewal and the W-021 hold. W-023 and the NTP retry remain blocked.
 
 ## Next action
 
-W-024. Review both scheduled service results after the next daily
-timer window under separate read-only scope.
-W-015. Obtain separate read-only scope for load and peer health evidence.
-W-022. Seek an attended check with verified timer-host isolation.
+W-015. Review the candidate inputs and qualify the exact paired release before seeking deployment approval.
+Keep edge publication and sender cutover on hold.
+W-022. Seek separate approval and attendance for the isolated laptop
+test on j2-svpi3bmf.
 Do not arm a live incident.
 Keep edge publication and sender cutover on hold. Verify boot persistence
 at the next approved reboot. Preserve the empty auth file and outstanding
@@ -40,7 +39,7 @@ reminders for separately authorized cleanup. No further live work authorized.
 | W-012 | AC-012 | Resolved | Verify local checks and inspect three independent trials. [Review](RESULT.md#ac-012-qualification). |
 | W-013 | AC-013 | Resolved | Check the authenticated report against source and distinguish digest alerts from other findings. [Review](RESULT.md#ac-013-field-evaluation). |
 | W-014 | AC-013 | Open | Operator approved the comparison on December 15, 2026. At the next separately approved routine deployment record the [pilot comparison](../../docs/change-control.md#decide-what-changed). Close after the deployment owner links the result comparing prompts, corrections, stops and scanner findings, with any baseline gaps identified. |
-| W-015 | AC-013 | Blocked | Workflow and notification owners to review action pins and transport at the next security review. See private review under approval-O4r7vpSw. Close on documented disposition and rescan. [Local corrections and remaining acceptance](RESULT.md#w-015-security-review). Fresh workflows updated. Qualify the [ingress and sender controls](RESULT.md#w-015-guard-and-sender-implementation) before rollout. Require W-024 before closeout. Weekly installation blocked until the route is qualified. Publication, deployment and rescan require separate authority. |
+| W-015 | AC-013 | Blocked | Workflow and notification owners to review action pins and transport at the next security review. See private review under approval-O4r7vpSw. Close on documented disposition and rescan. [Local corrections and remaining acceptance](RESULT.md#w-015-security-review). Fresh workflows updated. Qualify the [ingress and sender controls](RESULT.md#w-015-guard-and-sender-implementation) before rollout. Require W-024 before closeout. Inactive [credential staging](RESULT.md#w-015-attended-credential-staging) passed. Weekly cutover awaits route qualification. Publication, deployment and rescan require separate authority. |
 | W-016 | AC-011 | Resolved | Removed manual digest entry in the extensionless NTP launcher. [Offline prompt, worker binding and recovery checks](RESULT.md#w-011-executable-follow-up). |
 | W-017 | AC-013 | Resolved | Shared audit missed step references. Detected twelve before pinning and zero after. See [results](RESULT.md#w-015-security-review). |
 | W-018 | AC-013 | Open | NTP owner to review the separate plaintext release checker after notification owner supplies a secure route. Close after source, installation, delivery and rescan checks. |
@@ -49,5 +48,5 @@ reminders for separately authorized cleanup. No further live work authorized.
 | W-021 | AC-014 | In progress | [Activation review](RESULT.md#w-021-and-w-022-activation-review). Monitoring owns detection, incident state and escalation timing. Verify the [candidate](RESULT.md#ac-014-installation-and-handoff) with an independent collector and scheduler. Demonstrate worker exit, monitor exit, stalled capture and observer loss within the pilot limits. |
 | W-022 | AC-014 | In progress | [One-time reminder confirmed](RESULT.md#w-022-live-reminder). [Route and reply decision](RESULT.md#w-021-and-w-022-route-and-reply-decision). Use the [installed observer](RESULT.md#w-022-inactive-replacement) and approved administrator model when qualifying the [solo session](RESULT.md#w-022-solo-session-implementation) and failure escalation separately. Review the [legacy definition](RESULT.md#w-022-reminder-retirement) before any cleanup. The SSH exception expired after this test. |
 | W-023 | AC-014 | Blocked | homelab-ntp to qualify [W-006](../../../homelab-ntp/changes/2026-12-13-serial-shm-trial/WORK.md#w-006-early-exit) after W-021 and W-022. Timestamp continuity and first joint timing rehearsal passed offline only. Require observed recovery and final disposition without erasing a failed measurement. Link the pilot result here. |
-| W-024 | AC-013 | In progress | [Deployment accepted](RESULT.md#w-024-attended-deployment). [Renewal guide](../../../homelab-notification/apprise-api/docs/CONFIGURATION.md#replace-the-apprise-sidecar-certificate) updated. [Both served chains matched](RESULT.md#w-015-published-archive-and-w-024-public-checks). Confirm [scheduled backend expiry coverage](RESULT.md#w-024-and-w-022-offline-adoption) before W-015 closeout. |
+| W-024 | AC-013 | In progress | [Deployment accepted](RESULT.md#w-024-attended-deployment). [Renewal guide](../../../homelab-notification/apprise-api/docs/CONFIGURATION.md#replace-the-apprise-sidecar-certificate) updated. [Both served chains matched](RESULT.md#w-015-published-archive-and-w-024-public-checks). [Scheduled checks passed](RESULT.md#w-024-december-18-timer-results). Verify persistence at the next approved reboot. |
 | W-025 | AC-013 | Open | Aaron to complete the [SSLs.com checklist](../../../homelab-docs/docs/ssls-wildcard-renewal-review.md) before the next reactivation or plan renewal, whichever comes first. Close on a [documented decision](RESULT.md#w-025-provider-review). Keep manual renewal meanwhile. Independent of W-015. |

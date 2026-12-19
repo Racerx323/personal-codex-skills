@@ -24,3 +24,26 @@ W-011. NTP reviewer to locate the original historical artifacts and metadata for
 | W-010 | AC-003 | Resolved | NTP maintainer corrected all three input boundaries locally. Existing tests missed post-check replacement. Focused checks now cover verified execution, drift and the historical recovery launcher as evidence only. Before use, rebuild and approve a fresh bundle. Publication and rescan remain pending. |
 | W-011 | AC-003 | Open | NTP owner to locate the historical installed tree, build logs and original package metadata or document gaps against the exact recorded revision. Do not substitute current hosts for past artifacts. |
 | W-012 | AC-003 | Resolved | Replaced two missing mirror URLs with dated Debian snapshot URLs. All 56 foundation packages passed fresh retrieval, verification and identity checks. Require fresh signed resolution against the new manifest before installation. |
+
+## Standing limits
+
+Preserve the plan’s acceptance and recovery requirements. No operational
+authority carries forward from a dated record.
+
+## Portfolio
+
+```json
+{
+  "schema": 1,
+  "project": "code-registry-review",
+  "owner": "personal-codex-skills",
+  "status": "in-progress",
+  "last_reconciled": "2026-12-19",
+  "next_action": "W-011",
+  "blocked_by": [
+    "W-011 original historical evidence missing"
+  ],
+  "decisions": [],
+  "reviews": []
+}
+```

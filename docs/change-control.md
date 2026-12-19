@@ -26,6 +26,45 @@ on resumed work too. At closeout, compare similar entries for repeated work
 after the question was settled. Consider a targeted CI check only if the
 records show a recurring violation that automation can distinguish reliably.
 
+Use the [ledger standard and conversion flow](engineering-ledger.md) for new and resumed projects.
+
+## Independent deliverables
+
+[Branching and return procedure](../skills/change-control/SKILL.md#when-work-branches)
+applies when work creates another outcome. A failed receiver trial can
+require independent monitoring. General SMTP migration can proceed on its
+own schedule. Return supervision evidence to the trial owner without
+requiring every mail client to migrate. Use the existing ledger for a
+single cleanup. Keep dated results out of operating instructions.
+
+```mermaid
+flowchart TD
+    A[Finding] --> B{Independent outcome?}
+    B -->|No| C[Record task or disposition with current owner]
+    B -->|Yes| D{Existing receiving ledger?}
+    D -->|Yes| E[Register with service owner]
+    D -->|No| F[Open a record for substantial work]
+    E --> G[Link both ways and define evidence]
+    F --> G
+    G --> H{Blocks acceptance?}
+    H -->|Yes| I[Origin reviews returned evidence before closure]
+    H -->|No| J[Continue independent work]
+```
+
+## Assess a new blocker
+
+Use the [decision flow](engineering-methodology.md#decide-whether-a-concern-should-stop-work).
+At resume, check whether inherited restrictions belonged to a diagnostic,
+pilot or permanent service. Include predictable checks and permitted
+corrections in the proposal. Keep single-use limits and separately
+controlled actions explicit. A new tooling error does not authorize
+a retry. Reconcile effects and remaining authority first.
+
+Use the actual comparison on equivalent and materially changed inputs.
+Normalize only documented equivalents. Preserve meaningful ordering,
+duplicates and types. Keep evidence collected before a verifier failed.
+If the service failed, report it independently of later recovery.
+
 ## Operational approval
 
 Use the [global rule](../templates/engineering-methodology.md#operational-authorization)
@@ -119,6 +158,11 @@ At the first authorized pilot, compare prompts per operation, repeat prompts
 for unchanged scope, accepted corrections, stops, scanner alerts and verified
 false positives with a comparable previous operation. Record missing baselines
 and any excess authority in the existing result. Review before expanding.
+
+For W-014, also compare avoidable stops, prerequisites moved to pilot
+acceptance, operator interventions and new maintenance obligations.
+Check that no necessary safeguard was lost. Use the existing result and
+identify any unknown baseline. A future event alone grants no authority.
 
 ## Failure handling
 

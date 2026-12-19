@@ -4228,7 +4228,7 @@ Workspace verify_done could not identify a Git change set at the parent.
 ### W-015 archive and credential qualification
 
 **Archive.** Verified that `ac646b4` is the terminal commit on main.
-The [accepted receipt](../../../homelab-server-configs/Caddy/manifests/serving-health-terminal-result.yaml)
+The [accepted receipt](https://github.com/Racerx323/homelab-server-configs/blob/caddy-netdata-route-terminal-2026-12-14/Caddy/manifests/serving-health-terminal-result.yaml)
 matches the operation, outer runner and transaction bytes at that commit.
 The registry and history agree on the action and intended tag. Created
 the local annotated tag `caddy-netdata-route-terminal-2026-12-14` and
@@ -5514,3 +5514,238 @@ GitHub main and local main matched after the push.
 and [CodeQL](https://github.com/Racerx323/homelab-server-configs/actions/runs/50512865353)
 passed. Unrelated checkout edits remain. No edge publication or sender
 cutover occurred.
+
+### W-015 attended edge scope review
+
+December 19. Server main at b2d35ff, Monitoring at 3469c1a and skills
+at 92a8626 were clean and matched their local origin/main references
+before this record update. No remote refresh. Since registration only
+the host regression and Jetson work changed on the server branch.
+All 23 trial inputs and the retained operation, transaction and runner
+identities matched. Window and successor policies passed. The sole
+definition remains unexecuted.
+
+**Admission before launch.** The [registered sequence](../../../homelab-server-configs/Caddy/manifests/serving-health-operation.yaml)
+requires both imports, HA health and backend status before mutation.
+The [outer runner](../../../homelab-server-configs/Caddy/scripts/run-serving-health-deployment-outer.sh#L1158)
+uploads to both nodes and skips trial admission for this permanent
+addition. It changes A before checking B at line 1218. The later B
+check protects replication. It cannot establish readiness before A.
+The edge denial probe does not exercise the backend.
+
+Include the existing checks in the same future attended scope before
+any upload. Verify trusted SSH identity, hostname and fresh boot on
+each proxy. Confirm the accepted parent, healthy peer and VIP ownership,
+both exact private imports and permissions, and verified TLS with GET
+/status returning 200 from both proxies to apprise-backend.local.theama.co
+on port 8443. Preserve the import restrictions and compare boot continuity
+through final readback. Stop before launch on missing evidence or drift.
+
+**Proposed scope only.** Reserve 30 attended minutes with the last
+ten for recovery and reconciliation. Bind one run to the reviewed
+outer runner. Activate A (.53), check the selected release and retained
+routes, then replicate to B (.54). Verify matching manifests, successful
+loads, continued HA and TLS GET denial (403) on both nodes and the VIP
+over both families. Preserve private evidence. Follow the runner’s local
+restoration on failure before exposure. On partial replication, lost
+contact or uncertain state stop, reconcile both selections and preserve
+healthy service. No replay or automatic reversal of verified A on B
+failure. Exclude DNS, POSTs, sends, sender cutover, credential or TLS
+changes, tool installation and failover. No live authority requested.
+
+### W-022 December 19 laptop readback
+
+The first HOST-HOLD came from the laptop shell. The next command left
+the remote username implicit and selected the local account name.
+Neither result establishes a timer-host mismatch. Both attempts stopped.
+For future checks use the original laptop profile, the explicit personal
+account `ama@10.1.3.75` and a single SSH command with the remote checks
+quoted together. Keep strict host-key checking and stop on uncertainty.
+
+Aaron reported two separate results in the fresh approved window.
+
+- Identity passed. The trusted connection reached the expected hostname.
+  The personal UID matched the audit login and differed from the service UID.
+- Idle check passed. No matching operation services or timers were active,
+  transitioning or failed. The boot ID stayed constant through the query.
+
+This was an attended point-in-time readback. No sudo, isolation, test
+write, incident, acknowledgement or send. The isolated attendance exercise
+can be considered under fresh authority. Recheck identity, installed
+observer and idle state, then prove private mount and network separation
+before any disposable write. Keep live state masked throughout.
+
+### W-022 isolated attendance exercise
+
+December 19. The first approved exercise stopped at PATH-HOLD before
+isolation. The separately authorized diagnosis confirmed identity, idle
+units, boot continuity and all four utilities. The state directory was
+absent. The [arming procedure](../../../homelab-monitoring-observability/supervision/README.md#incident-records-and-installation-boundary)
+does not require an incident database before arming. Do not provision
+live state to satisfy a test.
+
+Aaron approved a fresh attended exercise with the parent masked in
+a private mount namespace and a separate network namespace. Require
+private propagation and an empty temporary filesystem before creating
+test state. Use the installed observer and personal sudo attribution.
+The simulated accepted alert and recovery flag exercise the login
+path only. They provide no evidence of delivery or automatic recovery.
+
+Aaron reported a pass from the independent laptop within the fresh
+window. The installed observer matched the retained candidate and
+metadata. Personal identity and idle checks passed. Mount and network
+namespaces differed from the host and the private memory mount was
+empty before setup. The installed command rejected the wrong incident
+without changing the checked state, attributed one combined receipt
+and acknowledgement to the personal audit UID with one new history
+entry, then rejected replay. Hold, recovery time, operation end and
+alert deadline remained unchanged after each attempt.
+
+After the child exited, the parent confirmed boot continuity, original
+namespaces and filesystem device, and continued absence of the host state
+path. This qualifies the isolated login path only. No operational incident,
+delivery, activation or policy change. Retain signed replies for existing
+and paired operations. Keep live solo use pending operational qualification.
+
+### W-022 incident delivery and escalation review
+
+**Hold operational qualification.** The [weekly edge proposal](../../../homelab-server-configs/Caddy/proposals/20-apprise.caddy#L5)
+matches Nautobot’s two source addresses and requires its weekly Basic
+credential. The [timer host](../../../homelab-monitoring-observability/uptime-kuma/manifests/deployment.yaml#L7)
+is a different sender. The [dispatch unit](../../../homelab-monitoring-observability/supervision/operation-dispatch@.service)
+loads incident approval. The [adapter](../../../homelab-notification/supervision/delivery.py#L129)
+posts JSON over HTTPS without sender authentication. The approval
+authorizes an attempt but cannot authenticate it to Caddy. Even after
+W-015 publication the reviewed route would deny this sender.
+
+| Evidence | What it establishes | Remaining operational evidence |
+| --- | --- | --- |
+| [Reminder](#w-022-live-reminder) | Aaron confirmed Pushover, Discord and Mailgun email | The one-time SSH exception did not exercise timer HTTPS or incident delivery. |
+| [Isolated attendance](#w-022-isolated-attendance-exercise) | Personal attribution, combined receipt and acknowledgement, mismatch and replay rejection | Match an actual delivered challenge to the authorized attempt. Retain signed replies for existing and paired operations. |
+| [Monitoring handoff](../../../homelab-monitoring-observability/supervision/qualify_handoff.py) | Offline dispatch, receipt boundaries, failure escalation and no replay | Independently scheduled consumption after observer loss, actual receipt and escalation under silence remain unverified. |
+| [Recovery](#w-021-and-w-022-qualification-readiness) | A historical restart occurred | Independent safe-state verification on failure or timeout and attended acceptance remain open under W-021. |
+
+Local validation passed 18 Monitoring supervision tests, eight handoff
+tests and five Notification delivery tests. Transport was simulated.
+No live check, credential access, schedule, send or operational approval.
+
+**Next decision.** Review a distinct timer-host sender on the existing
+HTTPS service offline. Caddy owns source and account restrictions.
+Notification owns authenticated requests. Monitoring owns protected
+credential delivery separately from the approval. Do not share the
+weekly password, expand the registered pair or use plaintext fallback.
+Keep [both proxy and backend checks](#w-015-attended-edge-scope-review)
+before any future W-015 upload. Publication and cutover remain held.
+
+Before proposing a separate attended qualification, establish a usable
+route and a safe independent supervision scope. Reuse journals and
+private claim, attempt and response records. Correlate the same operation,
+incident and challenge with confirmed receipt. Report immediately on
+detection. Bound exit or observer loss to receipt within 180 seconds.
+Verify immediate escalation on failure and escalation by five minutes
+from the first critical event without acknowledgement. In solo mode
+check the retained hold without claiming a backup responder. The shared
+Apprise outage risk remains accepted. Where paired staffing is required,
+verify backup receipt within 60 seconds of escalation. Never replay an
+uncertain attempt. Preserve the 45-second admission receipt, escalation
+by minute 20 and attended final check by minute 32 from the original
+restart. Do not use the blocked NTP retry as a test.
+
+## Fleet sender onboarding
+
+Notification owns the [common procedure and diagram](../../../homelab-notification/apprise-api/docs/FLEET_SENDERS.md)
+and [sender register](../../../homelab-notification/apprise-api/configs/fleet-senders.json).
+Use separate accounts for attribution, rotation and revocation. Reuse the
+shared HTTPS service and existing deployment runner. The W-015 weekly
+credential is staged. The W-022 account is proposed only. Its addresses
+come from timer-host inventory. Actual egress remains unverified.
+
+The weekly-only import and runner cannot stage another account unchanged.
+Review a successor with isolated source and verifier bindings. Monitoring
+must supply a protected sender credential separately from the incident
+approval. Notification must add authenticated HTTPS to the dispatcher.
+Preserve signed replies and the [delivery and escalation criteria](#w-022-incident-delivery-and-escalation-review).
+
+Existing direct HTTP and SMTP paths remain exposed wherever reachable.
+Inventory callers and exceptions before restricting either listener.
+Changing the edge alone cannot protect those paths. No publication,
+cutover, secret access, live check or send occurred. W-021 remains held.
+
+The three offline registration tests, Notification scoped hooks and
+diagram validation passed. The Caddy source graph matched the retained
+pair. The workspace verifier had no Git checkout. These checks establish
+registration consistency only. Runtime rejection and delivery remain open.
+
+### Fleet migration tracking
+
+2026-12-19. Partial. The [fleet procedure](../../../homelab-notification/apprise-api/docs/FLEET_SENDERS.md)
+defines the default for new integrations. The [work ledger](WORK.md#tasks-and-findings)
+owns migration status. The register holds HTTPS identities only.
+
+Source review identified direct HTTP references in the NTP release checker,
+Caddy deployment manifest and Nautobot recurring protection manifest.
+The fleet msmtp Apprise account disables TLS and authentication. Mailrise
+also depends on an internal API path. These sources establish review
+targets. Actual usage, delivery and recovery remain unverified.
+
+W-024 covers the two proxy timers and W-026 covers the svmf backend.
+The historical pull receipt and legacy reminder reference identify cleanup
+scope only. Current presence is unknown. No live work occurred.
+
+## December 19 ownership reconciliation
+
+[Homelab Docs](../../../homelab-docs/changes/2026-12-19-engineering-portfolio/WORK.md) coordinates the [transfer map](WORK.md#service-handoffs).
+Historical next steps and dated approvals above describe their respective
+attempts. Use receiving ledgers before acting. No operational acceptance
+changed. W-015 security closure still requires the reviewed rescan.
+
+## AC-016 decision review
+
+December 19, 2026. W-035 reviewed the recurring incidents against the
+[methodology](../../docs/engineering-methodology.md#decide-whether-a-concern-should-stop-work),
+workspace and service rules. The initiating errors were phase confusion,
+design choices treated as requirements, repeated verification without a
+decision and environment assumptions. Updated both skills and all three
+templates in place. No new approval stage or runtime dependency.
+
+| Owner and decision | Evidence and disposition |
+| --- | --- |
+| NTP observation | Reproduced public directory rejection failure under mask 077. The [fixture](../../../homelab-ntp/ntpsec/tests/test_service_observation.py) now sets its own mode. Passed under 077 and 022. Production permissions unchanged. Loopback denial affected two checks in the sandbox. Outside it, 57 tests ran with six skips and no failures. |
+| [Netdata W-051 and W-052](../../../homelab-monitoring-observability/changes/2026-12-14-netdata/WORK.md) | Keep enrollment and measurements. Workload continuity belongs to pilot acceptance. No bespoke sampler or diagnostic teardown. Require evidence before expansion. |
+| [Monitoring W-021](../../../homelab-monitoring-observability/changes/2026-12-19-independent-operation-supervision/WORK.md) | Retain the freeze, native restart deadline, independent recovery and attended acceptance. Neither a 56-hour drift proof nor exact exit reconstruction is a separate deliverable. Use conservative bounds for the 180-second limit. Missing proof keeps the hold. |
+| [Notification W-022](../../../homelab-notification/changes/2026-12-19-fleet-notification-security/WORK.md) | Keep trusted administrator login, incident binding, expiry and replay rejection. Preserve signed replies and require independent delivery proof. No additional sudo restriction. |
+| [Caddy W-015 and W-024](../../../homelab-server-configs/changes/2026-12-19-caddy-notification-integration/WORK.md) | Preserve production ingress and HA checks. The attended trial exception does not extend to production. No additional swap gate, unrelated release runner or unscheduled reboot. Keep publication before archive cleanup. |
+| [Nautobot pilot](../../../homelab-server-configs/Nautobot/docs/ROADMAP.md#december-19-pilot-evidence-review) | Headroom samples cannot prove seven days. Keep the evidence gap with the service owner. |
+| Deployment owners | Compare like representations before judging drift. Retain valid restart evidence. Include authorized native diagnostics in the original scope. Preserve Caddy exact runner binding, NTP approved manifests and Monitoring stage limits. |
+
+The review found no conflict between these local exceptions and the global
+default. Never infer authority from a successful test. W-011 owns wider
+documentation review. W-014 owns effectiveness at the next eligible
+approved deployment. No service changes or release activity.
+
+### Installation and independent decisions
+
+Verified previous skill trees and both instruction backups under the
+private installation backup root. Compared the global block and preserved
+surrounding bytes. Installed both skills and verified their complete file
+maps. Captured and verified both private snapshots. All five configuration
+tests passed. The sandbox could not run prompt diagnostics. Normal client
+discovery passed across 19 contexts. Both skill validators passed.
+
+The first automatic review rejected sending incident prompts externally.
+Aaron approved the scoped OpenAI evaluation before execution. The
+[qualification record](../../evals/engineering-methodology/qualification.md#incident-decisions)
+distinguishes original signals from offline rescoring. Both skill routes
+were observed. No independent production acceptance is inferred.
+
+The NTP offline hook passed with local sockets available. The diagram
+rendered and the Docs hooks passed. The runbook prose check preserved
+the command, automatic restart, backup prerequisite and local-only scope
+in author review. A stale link to the retired Caddy receipt now points
+to the verified archive tag. No historical outcome changed.
+
+Workspace vexp checked the explicit AC-016 paths across Skills, Docs
+and NTP. It reported no parsing errors or pending dependents and named
+the observation suite above. Separate JSON, installed bundle, relative
+link and snapshot checks covered non-indexed inputs. Skills hooks and
+the scoped redacted secret scan passed.

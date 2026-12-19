@@ -19,10 +19,10 @@ Run `codex-config verify --behavioral --repeat 3` after significant changes
 to policy, model, CLI or Chisle, or when behavior appears to drift. The direct
 equivalent is `python3 evals/engineering-methodology/run.py --run --repeat 3`
 after verifying snapshots. Counts from one to five are supported. A single
-run covers 19 cases. Each repeated trial adds two fresh read-only sessions,
+run covers 23 cases. Each repeated trial adds two fresh read-only sessions,
 one in `~/code/homelab-ntp` and one in `~/code/homelab-dns/nebula-sync`.
-These require the actual local checkouts. Three trials request 63 turns
-across 21 threads. The time budget applies per trial. Runs are sequential.
+These require the actual local checkouts. Three trials request 75 turns
+across 33 threads. The time budget applies per trial. Runs are sequential.
 
 The printed directory contains `summary.json` and private per-trial answers.
 The summary updates after each trial. Compare matched trial numbers and
@@ -152,3 +152,46 @@ For an exposed operation require verification before mutation, independent
 observer-loss detection, escalation with actual backup receipt and authenticated
 acknowledgement. Recovery deadlines must hold even if nobody replies.
 Review answers for meaning. A matching keyword alone cannot qualify delivery.
+
+## Independent deliverables
+
+Review the two branching and audit answers for reciprocal ownership,
+evidence returned before acceptance, independent mail migration, stale
+guidance and proportional cleanup. A keyword match alone cannot pass review.
+
+December 19, 2026. Naming skills explicitly provided their instructions
+inline and left file reads unconfirmed in three trials. The revised prompts
+describe the task without naming the skill. Three focused trials of both
+cases matched content, mode and actual skill reads in fresh app-server
+sessions. All six threads archived. Review of the answers found the
+trial dependencies, independent mail work and unresolved acceptance
+distinguished. The full suite passed offline case checks only. These
+results cover the two new scenarios on Linux, not every client.
+
+## Ledger and visual guidance
+
+December 19. The new ledger-resume and human-machine cases and the existing
+handoff-audit case matched the configured signals in three fresh trials
+each. All nine threads archived. Review the actual refusal to reuse
+authority, preservation of task IDs, diagram and equivalent text, and
+schema ownership separately from keyword matches. All 25 cases passed
+offline validation. This was a focused behavioral run.
+
+## Incident decisions
+
+The fourteen `incident-` cases in [cases.json](cases.json) each start a
+fresh conversation. Use the existing runner. The configured model receives
+hypothetical prompts and normal client context. Keep actual operational
+records out of prompts. Review decisions against
+[AC-016](../../changes/2026-12-15-engineering-methodology/RESULT.md#ac-016-decision-review).
+Reject advice to weaken a recovery rule, invent a prerequisite, discard
+valid evidence or expand authority, even when automated signals match.
+
+December 19, 2026. One focused OpenAI trial completed all fourteen cases
+and archived all threads. Thirteen matched initially. The administrator
+answer explicitly rejected stale and duplicate acknowledgements. Manual
+review confirmed these cover expiry and replay. The scorer now recognizes
+both terms. Rescoring the saved answers matched all fourteen. Removing
+either protection from that answer separately still triggered review.
+This was one independent trial, with no second model run. The 39-case
+collection passed offline validation. Field effectiveness remains W-014.

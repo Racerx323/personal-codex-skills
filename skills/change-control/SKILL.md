@@ -18,7 +18,7 @@ adds no deployment authority, mandatory approval stages, or external services.
    A small task within an active change still uses that change's ledger.
 2. For a new substantial change, use `changes/<date>-<slug>/` in the owning
    repository unless it already has a change-record location. For work spanning
-   repositories, select one owning record and link the other repositories.
+   repositories, select one owning record per deliverable and link contributors.
 3. Reuse equivalent existing documents by recording their role-to-path mapping
    at the top of the work ledger. Do not create parallel plans, issue trackers,
    or handoff documents, or reorganize historical records without scope to do so.
@@ -29,6 +29,51 @@ adds no deployment authority, mandatory approval stages, or external services.
 
 Do not make the user choose routine filenames or implementation details. Ask
 only when missing information changes the objective, acceptance, or authority.
+
+## Resume legacy ledgers
+
+Use the versioned Portfolio section in [WORK](assets/WORK.md) for new work.
+On first authorized resume of an active legacy ledger, reconcile the latest
+evidence, tasks, approvals, anchors and handoffs before adding the summary
+in place. Preserve historical IDs, failures and deadlines. Compare the
+obligation list before and after. Never refresh expired authority. Flag
+uncertainty and identify the owner. Leave archives and read-only reviews
+unchanged. Refresh summary and next action together. Check portfolio
+reports against the owning record. Show complex human decisions visually
+with a text equivalent. Keep machine input typed and separate from prose.
+
+## When work branches
+
+On discovery or resume, follow the local project index where available.
+Trace the originating requirement, current owner, governing procedure and
+latest evidence before proposing action. Check earlier amendments against
+the current decision. Preserve uncertainty when records disagree.
+
+Keep tasks with one outcome together across repositories. Split substantial
+work that can be delivered and accepted independently, especially with a
+different owner, release window or authority. Reuse an existing service
+ledger for small follow-ups. Avoid a project per issue. Reassess when
+support work overtakes the original objective.
+
+Create the receiving entry first. Link both ways using project path and
+stable ID. Record the owner, original scope, blocking or independent
+relationship, return evidence and trigger. Preserve prior IDs, failed
+results and holds. Replace duplicate task status with a pointer. Verify
+the receiver before retiring local tracking. If transfer is incomplete,
+keep the original obligation open. A handoff never closes acceptance.
+
+On resume, handoff and closure, reconcile changed dependencies in both
+directions. The receiver links evidence. The origin checks it against the
+original criterion and records acceptance or the remaining gap. Preserve
+separate approvals. Continue independent authorized work. Keep one next
+action per project. Separate standing limits from tasks. Give future checks
+and cleanup their own owner, trigger, authority and closure evidence.
+
+Link each fact to one authority. At a change in prerequisites, behavior,
+ownership, acceptance, security, recovery or retirement, review the affected
+installer, operations, examples and dependent links. Mark superseded advice
+at the point of use. Leave historical evidence intact. Update discovery
+links when a project opens, moves or closes. Do not duplicate status there.
 
 ## Give each artifact one job
 
@@ -115,6 +160,23 @@ existing test or validation command. Assign an owner and review trigger.
 At review, try the smallest deterministic check against both examples.
 Record whether to adopt, defer or decline it and why. Prefer a focused
 repository test. Suggest shared CI only for a proven shared contract.
+
+### Challenge new requirements
+
+At planning, resume and each unexpected stop, identify the governing
+source, consequence and phase of any proposed blocker. If the design
+created the obstacle, reconsider it first. Use the existing row for
+material exceptions. Check for duplicate capabilities and recurring
+maintenance before expanding scope. Apply the same scrutiny to permanent
+infrastructure as to fixtures. Classify what must hold before entry,
+during execution, at acceptance or at a later event. Carry forward only
+the cleanup and recovery rules for the intended persistence.
+
+Include predictable native diagnostics and bounded fixes in one proposal.
+Before asking again, check remaining authority and explain the difference.
+Exercise actual comparisons with retained equivalent and changed values.
+Separate environmental or verifier errors from service outcomes. Preserve
+measurements across incidents and record independent recovery evidence.
 
 ### Select the failure strategy before implementation
 

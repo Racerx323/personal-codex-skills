@@ -143,3 +143,49 @@ observation of the same invocation. Include timing uncertainty. A worst
 case inside the limit establishes compliance. A longer upper bound
 alone leaves the outcome uncertain. Avoid adding precision after the
 decision is settled. See the [pilot review](../changes/2026-12-15-engineering-methodology/RESULT.md#w-021-and-w-022-qualification-readiness).
+
+## Decide whether a concern should stop work
+
+Apply [requirement justification](../templates/engineering-methodology.md#requirement-justification)
+when proposing a change and whenever a new obstacle appears. Use the
+existing change record for decisions that affect scope.
+
+```mermaid
+flowchart TD
+    A[Identify the outcome and concern] --> B{Required by a rule or dependency?}
+    B -->|Yes| C[Keep the protection in its applicable phase]
+    B -->|No| D{Evidence of material harm?}
+    D -->|Unknown| E[Use the smallest permitted check]
+    E --> F{Can safe entry be established?}
+    F -->|No| G[Hold the affected operation]
+    F -->|Yes| H[Use native evidence during acceptance]
+    D -->|Yes| I[Correct the gap using existing capabilities]
+    D -->|No| J[Simplify the design or separate optional work]
+    C --> K{Safe and authorized to begin?}
+    I --> K
+    J --> K
+    K -->|No| G
+    K -->|Yes| H
+    H --> L{Acceptance demonstrated?}
+    L -->|Yes| M[Record result and later checks]
+    L -->|No| N[Hold expansion and honor recovery limits]
+```
+
+Identify who requires the condition and the consequence of omitting it.
+Keep mandatory protections. If a design assumption created the obstacle,
+try a simpler design first. Stop when safe entry or authority is unclear.
+Where a pilot can safely produce the evidence, observe it there. Withhold
+acceptance until required evidence exists. Keep later checks with the owner.
+
+| Decision | Example | What changes |
+| --- | --- | --- |
+| Prerequisite | Required healthy peer unavailable | Defer the affected stage |
+| Execution safeguard | Recovery clock starts | Preserve the original deadline across corrections |
+| Acceptance | Overnight backup recreates containers | Observe all five workload charts before expanding |
+| Follow-up | Persistence after reboot | Review at the next approved reboot |
+| Improvement | Additional storage hardening | Assess fleet risk separately unless a specific exposure requires action |
+
+At the second process failure, stop preparing candidates and review the
+whole path across revisions. Reassess earlier if a proposed control creates
+another dependency or duplicates the product. See the
+[incident review](../changes/2026-12-15-engineering-methodology/RESULT.md#ac-016-decision-review).

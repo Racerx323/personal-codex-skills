@@ -1,5 +1,28 @@
 # Work ledger: CHANGE TITLE
 
+## Portfolio
+
+```json
+{
+  "schema": 1,
+  "project": "replace-project",
+  "owner": "replace-owner",
+  "status": "open",
+  "last_reconciled": "YYYY-MM-DD",
+  "next_action": "W-001",
+  "blocked_by": [],
+  "decisions": [],
+  "reviews": []
+}
+```
+
+Replace placeholders. Use lowercase project and repository slugs.
+Status is open, in-progress, blocked, deferred or resolved. Only resolved
+uses a null action. Lists contain blocker and decision descriptions.
+Each outstanding dated review uses {"task":"W-001","due":"YYYY-MM-DD"}.
+Keep conditional triggers and acceptance in the tasks. Record exact times
+with zones. No secrets. Validate on resume and handoff.
+
 ## Current position
 
 - Status and active task ID:
@@ -16,10 +39,17 @@
 If blocked, name the unblock condition and who can resolve it. When no work
 remains, write `None` and link the completion decision.
 
+## Standing limits and handoffs
+
+Keep restrictions here. Put dated reviews and retirement in the task table.
+For each transfer link the origin and receiver by project and ID, name the
+owner, blocking effect, return trigger and evidence. Update the owner only.
+Check incoming results and outgoing obligations when resuming.
+
 ## Managing the change record
 
 Use the paths below or substitute the project's equivalent documents.
-Keep one owning record across repositories.
+Keep one owning record per deliverable across repositories.
 
 - `PLAN.md` defines scope, baseline, acceptance criteria and recovery.
   Preserve approved revisions. Keep progress and test results out of the plan.
@@ -62,6 +92,10 @@ Before adding rollback code, timers, coordinators, backup tooling, recovery
 fixtures or environments, use the relevant row to explain the consequence,
 why forward correction and existing safeguards fall short, and which check
 will settle the question. Link the result and stop when answered.
+
+For a new blocker, use the existing row to identify its basis, affected
+decision and simplest alternative. Recheck remaining authority before
+asking again. Route independent improvements to their owner.
 
 ## Execution record
 

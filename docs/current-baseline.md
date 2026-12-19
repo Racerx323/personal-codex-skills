@@ -271,3 +271,23 @@ Change Control and Project Cleanup Audit use the
 The [manifest](current-installation.json) records verified backups and
 matching local bundles. See [qualification](../changes/2026-12-15-engineering-methodology/RESULT.md#proportional-verification-skill-update)
 for discovery and review limits.
+
+## December 19 project ownership
+
+The change-control and project-cleanup-audit bundles match the installed
+copies. Backups were verified before installation. See the [focused
+assessment](../evals/engineering-methodology/qualification.md#independent-deliverables).
+Earlier installation snapshots describe their respective revisions.
+
+## December 19 ledger and reader guidance
+
+Verified private backups, installed policy and skill bundles, workspace
+verification instructions and recovery snapshots. See the [focused trials](../evals/engineering-methodology/qualification.md#ledger-and-visual-guidance).
+
+## December 19 decision guidance
+
+The [current installation](current-installation.json) includes the AC-016
+change-control and cleanup audit bundles. The global template and workspace
+guidance match private recovery snapshots. All 19 discovery contexts passed.
+See [incident decisions](../evals/engineering-methodology/qualification.md#incident-decisions)
+for the independent trial, scoring correction and limits.

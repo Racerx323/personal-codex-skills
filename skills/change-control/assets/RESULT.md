@@ -40,6 +40,10 @@ or recovery paths were checked and what remains unverified. Distinguish
 source review, local execution and a clean-host observation. Link unresolved
 ledger IDs. If installation was unaffected, give the reason briefly.
 
+Separate observed service or acceptance failure from missing proof,
+environment interference and verifier errors. Preserve valid measurements
+and distinguish disposable cleanup from persistent pilot state.
+
 ## Failure and recovery
 
 For supervised work, link private evidence of independent detection,
@@ -57,6 +61,10 @@ but unexercised. State what remains unknown or say if no failure occurred.
 Link remaining/deferred ledger items and their durable follow-up destinations.
 Record the operations/architecture documents updated, or explain why none were
 needed. Link repeatable procedures rather than copying them into this result.
+
+Link evidence returned to each originating criterion, its acceptance decision or remaining gap, and the permanent guides reconciled. Preserve unresolved blockers in the owning ledger.
+
+Confirm the diagram, text path and machine contract still describe the accepted behavior. Reconcile the ledger summary and remaining reviews.
 
 ## Completion decision
 

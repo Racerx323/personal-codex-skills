@@ -44,6 +44,10 @@ discovery. Stop on execution or cleanup failure. No target access or publication
 
 ## AC-014 Long-running operation supervision
 
+For qualifying solo operations apply the [approved amendment](#approved-single-operator-pilot-amendment)
+to the earlier staffing language below. Follow the [receiving owners](WORK.md#service-handoffs)
+for current decisions. Historical execution scopes do not renew authority.
+
 The methodology owns the [shared requirement](../../templates/engineering-methodology.md#long-running-operations-and-unattended-supervision).
 The [change-control skill](../../skills/change-control/SKILL.md#prepare-once-approve-the-operation-execute-and-accept)
 places the checks in existing change records. Use the
@@ -894,3 +898,30 @@ Correlate both proxy loads with native health and scheduled expiry
 times. Review the timer host's isolation prerequisites with Aaron on
 his independent laptop. Inspect scheduled expiry results separately
 after the daily window. No service transitions or live incidents.
+
+## AC-015 Fleet notification migration
+
+This is the originating scope. [Notification](../../../homelab-notification/changes/2026-12-19-fleet-notification-security/WORK.md) owns execution and disposition.
+
+Use the [fleet procedure](../../../homelab-notification/apprise-api/docs/FLEET_SENDERS.md).
+Onboard Nautobot weekly first under W-015 and Monitoring second under
+W-022. Preserve their existing acceptance requirements. Independent
+inventory and design work can proceed in parallel. Treat SMTP compatibility
+and direct HTTP migration separately. Keep existing delivery available.
+
+Verify the inventory against maintained sources and authorized usage
+evidence. Track each additional consumer independently. Accept migration
+on verified delivery and recovery or record an explicit exception with
+owner and review trigger. Before restricting either listener, account for
+all dependent flows and resolve unknown use. Record separate decisions
+for each port. This scope grants no live authority.
+
+## AC-016 Requirement justification and proportionality
+
+Use the December 19 incident review to distinguish mandatory protections
+from design choices across the instruction chain. Correct the NTP fixture,
+update existing decision points and test both simplification and refusal
+to relax a real safeguard. Verify backups, installation, private copies,
+discovery and independent decisions. Review active handoffs and return
+findings to [portfolio W-011](../../../homelab-docs/changes/2026-12-19-engineering-portfolio/WORK.md).
+Use W-014 for field evidence. No operational or publication authority.

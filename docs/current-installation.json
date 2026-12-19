@@ -207,55 +207,55 @@
       "qualification": "evals/codebase-memory/qualification.json"
     },
     "change-control": {
-      "observation_date": "2026-12-16",
+      "observation_date": "2026-12-19",
       "source_directory": "skills/change-control",
       "installed_directory": "$HOME/.agents/skills/change-control",
-      "source_base_commit": "b6d075c1388dd1eec05ec0f34444841c6cdb70f6",
-      "source_state": "Working tree with proportional verification.",
+      "source_base_commit": "92a862650eeb955e2a84dff592150b8fb7e3a0fa",
+      "source_state": "Working tree with AC-016 decision guidance.",
       "source_matches_installed": true,
       "files": {
-        "SKILL.md": "58970e2e7128518c75533f5498ebc6dbea65acd35a59d9bb8a06ef37f3c7c262",
-        "assets/RESULT.md": "7a7c1cf1a097ac89c1adca4501aabb51735d0dfac7fcc063215b02d2d7ceaf5b",
-        "assets/PLAN.md": "642d5781e1a51c2ac9abc68c8cb7cdeea713d103a7f5d2ed489685ce3377b5a1",
-        "assets/WORK.md": "057bc33635b95ae6cd0abf57ee2566ac3d2691bc3c9d5117eb244b9fd74ea9b5"
+        "SKILL.md": "8e35638a9821aa8be387999c99f8a309746aff9702c724e6eaa4b8793fc94c69",
+        "assets/RESULT.md": "b4f8926795642ddf0f7c4db5003acb9f923456a7502ee8bfffe9db1dcd75563a",
+        "assets/PLAN.md": "6fee14a8ff8f3801a5f8de525dbeb3784729ced0a12bdd2a2372975d14cfe014",
+        "assets/WORK.md": "9663f4cd83855cd6263092f1a76422b7985e4653b6218bc334591d9f43292711"
       },
-      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261216-121307-proportional-l18xmx2a/change-control",
+      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261219-decisions-aehhwnfv/change-control",
       "backup_verified": true,
       "prior_installation": "Full bundle verified against prior manifest.",
-      "rollback_rehearsal": "Baseline, candidate and restored baseline matched in private staging.",
+      "rollback_rehearsal": "Prior revision only. Current backups verified byte for byte.",
       "workspace_routing_file": "$HOME/code/AGENTS.md",
-      "workspace_routing_before_sha256": "0f695e0e09631eabc3706d58442e8c79a33afd93d7ba91eee3f9ded090aa6e85",
-      "workspace_routing_after_sha256": "0f695e0e09631eabc3706d58442e8c79a33afd93d7ba91eee3f9ded090aa6e85",
+      "workspace_routing_before_sha256": "405ff48e6d61829a31b60fbe731afb3613f17a59b61f6649be503fa326baf44b",
+      "workspace_routing_after_sha256": "d3b3f5a202f9d449feb31518d3ec007a700ac48e7596fba66c176a0f024116e8",
       "discovery": {
         "client": "Ubuntu/WSL fresh Codex app-server",
-        "version": "codex-cli 0.178.0",
+        "version": "codex-cli 0.179.0",
         "enabled": true,
-        "load_errors": []
+        "observed_reads": "AC-016 focused trial, 2 of 2 required cases"
       },
       "qualification": "evals/change-control/qualification.md"
     },
     "project-cleanup-audit": {
-      "observation_date": "2026-12-16",
+      "observation_date": "2026-12-19",
       "source_directory": "skills/project-cleanup-audit",
       "installed_directory": "$HOME/.agents/skills/project-cleanup-audit",
-      "source_state": "Working tree with proportional verification.",
+      "source_state": "Working tree with AC-016 decision guidance.",
       "source_matches_installed": true,
       "files": {
-        "SKILL.md": "44d06349880e600cba11b394edf4245cb9d666eb67eb70094ba83bd32b98efb1",
+        "SKILL.md": "14ff5f6e99a75094abff66c8ce6aedd0e983df2e38579a8db4c321c2b800879d",
         "references/nautobot.md": "bc31b359fb3ec2acb9407e3e695e3cf12d35cc8e50cc211460d3e2540177d4ca"
       },
       "discovery": {
         "client": "Ubuntu/WSL fresh Codex app-server",
-        "version": "codex-cli 0.178.0",
+        "version": "codex-cli 0.179.0",
         "enabled": true,
-        "load_errors": []
+        "observed_reads": "AC-016 focused trial, 1 of 1 required cases"
       },
       "qualification": "evals/project-cleanup-audit/qualification.md",
-      "source_base_commit": "b6d075c1388dd1eec05ec0f34444841c6cdb70f6",
-      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261216-121307-proportional-l18xmx2a/project-cleanup-audit",
+      "source_base_commit": "92a862650eeb955e2a84dff592150b8fb7e3a0fa",
+      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261219-decisions-aehhwnfv/project-cleanup-audit",
       "backup_verified": true,
       "prior_installation": "Full bundle verified against prior manifest.",
-      "rollback_rehearsal": "Baseline, candidate and restored baseline matched in private staging."
+      "rollback_rehearsal": "Prior revision only. Current backups verified byte for byte."
     },
     "book-to-skill": {
       "observation_date": "2026-12-14",

@@ -11,6 +11,8 @@ evidence in `RESULT.md`. Preserve each approved plan revision.
 - Included changes:
 - Explicit exclusions:
 
+Identify any independent deliverables, origin and affected guides. For each dependency give its owner, blocking effect and evidence required for return.
+
 ## Baseline and unknowns
 
 | Fact or unknown | Observation/source and date | Consequence or required verification |
@@ -19,12 +21,18 @@ evidence in `RESULT.md`. Preserve each approved plan revision.
 Link the accepted architecture and existing operating procedures. Distinguish
 observed state from proposed state; do not invent topology or versions.
 
+For complex changes diagram the responsibilities, branches and stop conditions. Identify machine inputs, schema owner and validation.
+
 ## Approach
 
 Describe the change sequence and prerequisites. Link the implementation,
 playbook, configuration, and qualification commands in their normal locations.
 Reuse existing tooling. Identify any permanent documentation needing an update;
 track the actual work in `WORK.md`.
+
+Separate safe entry and runtime safeguards from pilot acceptance,
+later observations and optional work. State intended persistence.
+Explain any stricter requirement by source, consequence and phase.
 
 ## Acceptance criteria
 

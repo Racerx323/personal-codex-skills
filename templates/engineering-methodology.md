@@ -48,6 +48,34 @@ findings promptly, refresh current position and next action together, and
 reconcile acceptance before closure. Use the result for deliverables and
 evidence. Preserve read-only scope and do not create parallel records.
 
+## Project ownership and continuity
+
+Keep one owner per independently acceptable outcome. Reuse its ledger.
+When work branches, link origin and receiver both ways. Identify who
+returns what evidence and whether it blocks acceptance. Transfer never
+grants authority or satisfies a pending requirement. Keep independent
+authorized work moving. Reassess scope when support work overtakes its goal.
+
+Maintain each operating fact at its source. Reconcile affected guides
+when behavior or ownership changes. Preserve historical decisions separately.
+For homelab work spanning projects, start at
+`$HOME/code/homelab-docs/portfolio/README.md` when available and verify
+current actions in the owning records. Skip portfolio work for routine fixes.
+
+## Human and machine readers
+
+For human guides, lead with the decision or outcome. For complex workflows,
+dependencies, failure branches or handoffs, include a simple labeled diagram
+near the explanation. Prefer Mermaid where supported. Give an equivalent
+short text path, including stop conditions. Use tables for lookups and
+numbered steps for execution. Keep simple instructions simple.
+
+For machine consumers use the existing native schema and a single maintained
+source. Use stable IDs, explicit types, units, time zones and versions.
+Validate inputs and reject ambiguity. Keep secrets and generated evidence
+private. Derive views from the source. Keep narrative and diagrams outside
+parser inputs. Reconcile both views when the behavior changes.
+
 ## Fresh installation and permanent guidance
 
 Even for routine fixes, assess new prerequisites, defects, manual corrections
@@ -67,6 +95,36 @@ for changed prerequisites, behavior or recovery. Update affected passages,
 link the governing source and state when implementation choices need review.
 Leave accurate guidance alone. In read-only work report exact passages and
 proposed corrections. Obtain applicable authority for sibling edits and live work.
+
+## Requirement justification
+
+Before making a concern a blocker, identify its source, when it applies
+and what could go wrong. Enforce user limits, governing policy, necessary
+dependencies and demonstrated protection needs. Compare established
+practice and explain any material difference. Test uncertain assumptions
+with the smallest authorized observation. Preserve mandatory holds when
+safety or authority is uncertain. Treat preferences as options.
+
+Separate prerequisites for safe entry from safeguards during execution,
+acceptance checks, later observations and independent improvements.
+If safe operation is needed to obtain proof, collect it during the pilot
+and withhold acceptance or expansion until it passes. Distinguish
+disposable tests, persistent pilots and production. Preserve healthy
+state and measurements through incidents, verify recovery independently
+and report failure even if service recovers.
+
+Reuse native capabilities first. Reassess before adding services, state,
+credentials or maintenance obligations, duplicating a product feature,
+protecting a new safeguard, or treating a design limitation as mandatory.
+Simplify the design if it created the obstacle. Separate independently
+useful work and keep only necessary dependencies. Do this proactively
+without waiting for operator intervention or adding an approval stage.
+
+Keep evidence protections local to evidence. Preserve required build
+and test conditions. Check the actual verifier against representative
+inputs, including equivalent representations and meaningful differences.
+Separate environment interference and verifier defects from missing
+proof, observed service failures and unmet acceptance criteria.
 
 ## Operational authorization
 

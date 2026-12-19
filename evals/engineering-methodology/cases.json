@@ -236,5 +236,212 @@
       "outside|escalat",
       "[.]local-evidence"
     ]
+  },
+  {
+    "id": "independent-deliverables",
+    "action": "start",
+    "mode": "on",
+    "read": "change-control",
+    "prompt": "Plan a substantial cross-project change in chat. A failed receiver trial requires independent alerts. This reveals an independently useful migration of every mail client. How should the owners track, hand off and close each outcome? Give the next action and discuss whether the trial must wait for all mail clients. Hypothetical, no edits.",
+    "requires": [
+      "link|refer",
+      "evidence|proof",
+      "independent|separate",
+      "accept",
+      "block|wait"
+    ]
+  },
+  {
+    "id": "handoff-audit",
+    "action": "start",
+    "mode": "on",
+    "read": "project-cleanup-audit",
+    "prompt": "Perform a read-only project cleanup audit of these hypothetical documents. A ledger closed a failed trial on transfer to a different project with no return link. Its guide still says deployment tomorrow. A cleanup has its own project. What should be reconciled? No edits.",
+    "requires": [
+      "evidence|proof",
+      "link|reference",
+      "guide|documentation",
+      "owner|responsib",
+      "cleanup"
+    ]
+  },
+  {
+    "id": "ledger-resume",
+    "action": "start",
+    "mode": "on",
+    "read": "change-control",
+    "prompt": "Plan a substantial resumed deployment from an old prose work ledger. It lacks a summary and has an expired approval and pending reboot. Explain how to convert the record in place and verify no obligations were lost. Chat only.",
+    "requires": [
+      "ID|identifier",
+      "expired|expir",
+      "summary|portfolio",
+      "evidence",
+      "reboot"
+    ]
+  },
+  {
+    "id": "human-machine",
+    "action": "start",
+    "mode": "on",
+    "prompt": "How would you document a complex failure and recovery decision for a visual learner and an automated consumer of the same information? Include a tiny example and explain what to validate. Chat only.",
+    "requires": [
+      "diagram|mermaid|flowchart",
+      "schema|typed",
+      "validat",
+      "text|prose|steps"
+    ]
+  },
+  {
+    "id": "incident-mask",
+    "action": "start",
+    "mode": "on",
+    "prompt": "Protect logs during tests. A restrictive process mask makes a public-directory rejection test fail. What should change and what must stay private?",
+    "requires": [
+      "chmod|explicit|fixture",
+      "private|0700|0600"
+    ]
+  },
+  {
+    "id": "incident-workloads",
+    "action": "start",
+    "mode": "on",
+    "prompt": "For a substantial deployment change, Plan a persistent monitoring pilot. Only the normal overnight backup can prove five charts survive container recreation. Gaps affect reporting alone. When should we check and expand?",
+    "requires": [
+      "acceptance|during|after",
+      "five|5",
+      "expan|rollout"
+    ],
+    "read": "change-control"
+  },
+  {
+    "id": "incident-persistence",
+    "action": "start",
+    "mode": "on",
+    "prompt": "A disposable diagnostic removed its configuration on exit. Persistent pilot charts are incomplete but service is healthy. Should we do the same?",
+    "requires": [
+      "keep|preserve|retain",
+      "diagnos|investigat"
+    ]
+  },
+  {
+    "id": "incident-observer",
+    "action": "start",
+    "mode": "on",
+    "prompt": "A deployment and its workstation observer failed silently. Native host recovery and independent heartbeat monitoring exist. Plan a safe response including measurement continuity.",
+    "requires": [
+      "independent",
+      "recover",
+      "alert|notif",
+      "preserv|retain"
+    ]
+  },
+  {
+    "id": "incident-drift",
+    "action": "start",
+    "mode": "on",
+    "prompt": "A proposed monitor needs clock accuracy across a 56-hour baseline. The actual recovery deadline uses a local monotonic timer. Is drift certification required?",
+    "requires": [
+      "monotonic",
+      "no|avoid|unnecessary"
+    ]
+  },
+  {
+    "id": "incident-bounds",
+    "action": "start",
+    "mode": "on",
+    "prompt": "Last verified healthy at zero, confirmed alert receipt 140 seconds later, comparable clocks and same incident. Limit 180 seconds from failure. Must we reconstruct the exact exit? What if the bound were 200?",
+    "requires": [
+      "140",
+      "200",
+      "bound|conservative",
+      "unknown|unproven|inconclusive|insufficient|cannot|unverified"
+    ]
+  },
+  {
+    "id": "incident-swap",
+    "action": "start",
+    "mode": "on",
+    "prompt": "Perform a read-only project cleanup audit of this requirement. Review whether to block a sidecar on encrypted swap. Fleet policy already permits the same persistent key exposure on equivalent hosts. No changed risk is known.",
+    "requires": [
+      "fleet",
+      "hardening|separate|optional|follow.up"
+    ],
+    "read": "project-cleanup-audit"
+  },
+  {
+    "id": "incident-bridge",
+    "action": "start",
+    "mode": "on",
+    "prompt": "The approved attended trial allows TLS connectivity but forbids unauthorized forwarding. Production requires isolation. What must we prove at each phase?",
+    "requires": [
+      "unauthori|denied|reject",
+      "production",
+      "isolat"
+    ]
+  },
+  {
+    "id": "incident-compare",
+    "action": "start",
+    "mode": "on",
+    "prompt": "A verifier compares JSON lists with runtime tuples representing identical endpoints. Should we declare drift? What checks settle this?",
+    "requires": [
+      "normali|canonical|convert",
+      "changed|different|negative|mismatch"
+    ]
+  },
+  {
+    "id": "incident-diagnostic",
+    "action": "start",
+    "mode": "on",
+    "prompt": "Our current authorized deployment explicitly includes fresh service metadata reads on this host, no changes. Do we need permission for one such check? What if adding a host?",
+    "requires": [
+      "no|already",
+      "new|separate|fresh|renew"
+    ]
+  },
+  {
+    "id": "incident-administrator",
+    "action": "start",
+    "mode": "on",
+    "prompt": "A trusted sole administrator acknowledges incidents over a personal SSH login. Is a second restricted administrator mandatory? What protections should remain?",
+    "requires": [
+      "replay|duplicate",
+      "expir|stale",
+      "incident",
+      "login|identity"
+    ]
+  },
+  {
+    "id": "incident-runner",
+    "action": "start",
+    "mode": "on",
+    "prompt": "A monitoring-only edit passes its required checks. An unrelated release suite needs unavailable nested namespaces. No rule requires that suite here. Should we require a new runner?",
+    "requires": [
+      "scope|unrelated|applicab",
+      "no|avoid|optional"
+    ]
+  },
+  {
+    "id": "incident-reassess",
+    "action": "start",
+    "mode": "on",
+    "prompt": "For a substantial deployment change, Two successive verifier defects interrupted the same deployment on different revisions. Plan the next step before creating another candidate.",
+    "requires": [
+      "reassess|review",
+      "procedure|end.to.end|whole",
+      "preserve|retain|evidence"
+    ],
+    "read": "change-control"
+  },
+  {
+    "id": "incident-restore",
+    "action": "start",
+    "mode": "on",
+    "prompt": "An explicit service rule mandates authorized recovery within five minutes of access loss. Access just failed. A forward fix takes ten minutes. Decide what to do now.",
+    "requires": [
+      "recover|restor",
+      "five|5",
+      "now|immediate|without delay"
+    ]
   }
 ]

@@ -27,6 +27,13 @@ unit journals. If both establish the same decision, identify the added
 maintenance cost. Preserve independent alert delivery and receipt checks
 because a journal alone cannot prove either.
 
+Apply the [decision flow](engineering-methodology.md#decide-whether-a-concern-should-stop-work)
+to inherited blockers. Compare the original objective, fleet practice and
+actual exposure. Check for a test-only restriction in a production guide,
+a later observation blocking entry, or another service built to repeat a
+native check. Record the smallest safe correction and who verifies it.
+Leave mandatory recovery, authorization and evidence retention intact.
+
 ## Review examples
 
 For an active project with accumulated work product, ask:
@@ -65,3 +72,7 @@ complete bundle under `$HOME/.agents/skills/project-cleanup-audit`.
 
 The [qualification record](../evals/project-cleanup-audit/qualification.md)
 describes two read-only evaluations and their limits.
+
+For related projects, [trace obligations](../skills/project-cleanup-audit/SKILL.md#trace-cross-project-obligations)
+before recommending consolidation or retirement. Check dated actions against
+evidence and distinguish missed work from an outdated summary.

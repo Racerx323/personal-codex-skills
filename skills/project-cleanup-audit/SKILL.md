@@ -91,6 +91,15 @@ and smallest confirming check. Identify repeated omissions for review in the
 owning ledger. Report inaccessible dependencies as unknown. Preserve unique
 evidence and keep the audit read-only.
 
+Trace inherited gates to a user limit, applicable rule, dependency or
+demonstrated consequence. Flag phase errors, temporary cleanup applied
+to persistent services, duplicated product features, extra approval
+rounds and protections introduced only by a design choice. Compare fleet
+precedent and identify material differences. Check whether test masks,
+runtime assumptions or representation mismatches caused false failures.
+Recommend the smallest correction while retaining required protections.
+Return independent improvements to their owner without blocking other work.
+
 ## Review deployment approvals
 
 Trace the proposal through instructions, launcher, verification and receipt.
@@ -134,6 +143,29 @@ unknown inventory and unresolved delivery separately. Preserve unrelated
 entries and disputed or failed records. Recommend exact scoped retirement
 and an owner for outstanding work. An audit grants no deletion authority.
 Keep IDs and receipts private.
+
+## Check ledger and reader accuracy
+
+Compare the versioned summary with active tasks, review dates, blockers
+and acceptance evidence. Identify legacy records for conversion on resume.
+Check complex diagrams against the text, native configuration and stop
+conditions. Flag ambiguous types, duplicated state, missing validation
+and private data in machine artifacts. Rank work by current consequence:
+deployment, recovery and security first, then installation, active
+acceptance, architecture, examples and history. Preserve historical evidence.
+
+## Trace cross-project obligations
+
+For linked changes trace the originating criterion through the receiving
+ledger and back to returned evidence. Flag orphaned or one-way transfers,
+duplicate status, contradictory amendments, missing owners, stale dates,
+expired approvals and closure without acceptance. Separate real blockers
+from independent work. Identify supporting projects that have outgrown
+their objective and small tasks fragmented into unnecessary projects.
+Check whether a new session can find the owner from either direction.
+Compare guides with current manifests and installation paths. Recommend
+one authority, affected links and the smallest confirming check per gap.
+Do not convert historical statements into current orders or schedule work.
 
 ## Review project documentation and change records
 

@@ -66,6 +66,10 @@ Link evidence returned to each originating criterion, its acceptance decision or
 
 Confirm the diagram, text path and machine contract still describe the accepted behavior. Reconcile the ledger summary and remaining reviews.
 
+Give each required receipt a safe reference, custodian, retrieval
+verdict and retention trigger. Distinguish cancelled or retired work from
+accepted service. Confirm transferred obligations with the receiver.
+
 ## Completion decision
 
 Explain whether the agreed outcome was achieved, which evidence supports that

@@ -291,3 +291,10 @@ change-control and cleanup audit bundles. The global template and workspace
 guidance match private recovery snapshots. All 19 discovery contexts passed.
 See [incident decisions](../evals/engineering-methodology/qualification.md#incident-decisions)
 for the independent trial, scoring correction and limits.
+
+## December 19 intake and lifecycle
+
+The [installed bundles](current-installation.json) include project intake,
+custody and retirement. Private backups and recovery snapshots were verified.
+All 19 instruction contexts passed. See [work intake](../evals/engineering-methodology/qualification.md#work-intake)
+for scope and the scoring correction.

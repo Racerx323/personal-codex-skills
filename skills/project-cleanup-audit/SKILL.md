@@ -154,6 +154,13 @@ and private data in machine artifacts. Rank work by current consequence:
 deployment, recovery and security first, then installation, active
 acceptance, architecture, examples and history. Preserve historical evidence.
 
+Check portfolio inclusion by purpose and privacy. Flag duplicate tracking,
+unregistered shared work and leaked personal context. Trace suspended work
+to a trigger and owner. Verify cancellation did not imply acceptance or
+erase duties. Sample evidence retrieval before recommending retirement.
+Distinguish unavailable, moved and intentionally retired receipts and
+protect the last required copy.
+
 ## Trace cross-project obligations
 
 For linked changes trace the originating criterion through the receiving

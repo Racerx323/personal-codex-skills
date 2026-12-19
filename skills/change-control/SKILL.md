@@ -1,6 +1,6 @@
 ---
 name: change-control
-description: Maintain a plan, work ledger, and result for substantial maintenance, new deployments, and version migrations, including resumed work. Exclude standalone routine fixes, assessments, and review-only requests unless explicitly invoked.
+description: Maintain a plan, work ledger, and result for substantial projects, maintenance, new deployments, and version migrations, including resumed work. Exclude standalone routine fixes, assessments, and review-only requests unless explicitly invoked.
 ---
 
 # Change control
@@ -29,6 +29,24 @@ adds no deployment authority, mandatory approval stages, or external services.
 
 Do not make the user choose routine filenames or implementation details. Ask
 only when missing information changes the objective, acceptance, or authority.
+
+### Classify and reconcile
+
+Choose by outcome and existing ownership. Keep advisory findings in the
+response or existing record within authority. Start a substantial project
+when implementation or tracked planning is requested. Keep independent
+personal records local. For fleet work check the portfolio, register the
+owning ledger and verify discovery. Link only shared outcomes in mixed work.
+Reuse equivalent service roadmaps. Avoid publishing private project details.
+
+On suspension use deferred with a named owner, reason, resume trigger
+and next check. Keep active blockers visible. On cancellation record the
+decision and unmet criteria. Transfer outstanding duties with explicit
+receipt or leave them open. Retire only after dependencies, recovery
+copies, reminders, documentation and residual duties are reconciled.
+Use resolved for administrative closure only when no obligations remain.
+State the actual verdict separately. Never infer deletion or live authority.
+Before resuming verify current evidence, dependencies and authority.
 
 ## Resume legacy ledgers
 

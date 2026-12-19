@@ -13,6 +13,9 @@ evidence in `RESULT.md`. Preserve each approved plan revision.
 
 Identify any independent deliverables, origin and affected guides. For each dependency give its owner, blocking effect and evidence required for return.
 
+For shared work identify the portfolio entry and return obligation.
+Keep personal work local. Reuse an existing owner where possible.
+
 ## Baseline and unknowns
 
 | Fact or unknown | Observation/source and date | Consequence or required verification |

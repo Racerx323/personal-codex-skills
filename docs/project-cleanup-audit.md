@@ -34,6 +34,10 @@ a later observation blocking entry, or another service built to repeat a
 native check. Record the smallest safe correction and who verifies it.
 Leave mandatory recovery, authorization and evidence retention intact.
 
+Check [lifecycle decisions](engineering-ledger.md#lifecycle-decisions)
+against open duties and receipt retrieval. Check mixed projects for
+unintended portfolio exposure and missing shared handoffs.
+
 ## Review examples
 
 For an active project with accumulated work product, ask:

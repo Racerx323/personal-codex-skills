@@ -195,3 +195,19 @@ both terms. Rescoring the saved answers matched all fourteen. Removing
 either protection from that answer separately still triggered review.
 This was one independent trial, with no second model run. The 39-case
 collection passed offline validation. Field effectiveness remains W-014.
+
+## Work intake
+
+December 19, 2026. Portfolio W-019 used five fresh OpenAI conversations
+with hypothetical requests and normal instruction context. The original
+score was four matches and one review. The routine case also asked about
+a tracked correction. The answer handled the independent typo directly
+and reused the existing record for the second. The initial exclusion
+contradicted the tracked-work rule. The case now requires the skill read.
+
+All five retained answers matched on local rescoring. All five threads
+archived. Check that advice starts no project, personal work remains
+local, the shared deliverable returns sanitized evidence, and cancellation
+does not erase cleanup or renew authority. One focused run does not
+establish repeatability or field acceptance. The full 44 cases received
+offline validation only.

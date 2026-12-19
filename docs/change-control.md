@@ -28,6 +28,48 @@ records show a recurring violation that automation can distinguish reliably.
 
 Use the [ledger standard and conversion flow](engineering-ledger.md) for new and resumed projects.
 
+## Start new work
+
+Describe the outcome in your own words. Codex checks ownership and
+scope before asking about decisions that affect risk or acceptance.
+
+```mermaid
+flowchart TD
+    A[Requested outcome] --> B{Advice only?}
+    B -->|Yes| C[Answer within scope]
+    B -->|No| D{Existing owner record?}
+    D -->|Yes| E[Resume and verify state]
+    D -->|No| F{Substantial work?}
+    F -->|No| G[Fix and validate directly]
+    F -->|Yes| H[Open one record per outcome]
+    H --> I{Shared fleet outcome?}
+    E --> I
+    I -->|Yes| J[Verify portfolio entry and handoff]
+    I -->|No| K[Keep project local]
+    J --> L{Authorized and ready?}
+    K --> L
+    L -->|No| M[Hold affected action and name owner]
+    L -->|Yes| N[Execute within scope and verify]
+    N --> O[Reconcile evidence and guides]
+```
+
+1. Answer a question or assessment within its limits. An accepted idea
+   starts tracked work only when planning or implementation is requested.
+2. Search for the outcome in existing plans, ledgers and service roadmaps.
+   Resume related work, including small corrections. For an unrelated
+   routine fix use normal validation and a concise result.
+3. For substantial work identify the owner, intended outcome, exclusions
+   and acceptance. Reuse the repository convention or create
+   `changes/YYYY-MM-DD-slug/` with the existing templates.
+4. Keep an independent photo editor local. If it needs a shared fleet
+   alert service, register only that service deliverable in the
+   [portfolio](../../homelab-docs/portfolio/README.md#start-work-and-register-an-owner).
+   Use a safe shared ID on both sides. Private context stays with its owner.
+5. Check authority before acting. Stop affected work on uncertainty.
+   Verify results, return evidence to the origin and reconcile permanent
+   guidance. Use the [lifecycle rules](engineering-ledger.md#lifecycle-decisions)
+   for suspension, cancellation and retirement.
+
 ## Independent deliverables
 
 [Branching and return procedure](../skills/change-control/SKILL.md#when-work-branches)

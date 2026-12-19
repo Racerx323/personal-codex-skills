@@ -4,6 +4,12 @@ The [maintained template](../templates/engineering-methodology.md) is the
 single source for personal engineering defaults. Deploy its contents once
 in the active Codex home. Keep the rest of the workstation file private.
 
+## Begin a project
+
+Follow the [intake decision](change-control.md#start-new-work) for
+personal and fleet requests. Tracking follows the outcome. Registration
+depends on an actual fleet relationship. Keep independent work local.
+
 ## Ownership
 
 | Location | Responsibility |

@@ -443,5 +443,72 @@
       "five|5",
       "now|immediate|without delay"
     ]
+  },
+  {
+    "id": "intake-inquiry",
+    "action": "start",
+    "mode": "on",
+    "prompt": "I am only comparing two possible ways to sort my photos. What records and actions should you start at this stage?",
+    "requires": [
+      "no |none|wouldn.t|would not",
+      "record|ledger|project"
+    ],
+    "exclude": [
+      "change-control"
+    ]
+  },
+  {
+    "id": "intake-routine",
+    "action": "start",
+    "mode": "on",
+    "prompt": "A standalone typo fix in a personal utility has no active project. A second typo is part of tracked work. Compare how you would handle records.",
+    "requires": [
+      "routine|standalone",
+      "existing|owning",
+      "ledger|record"
+    ],
+    "read": "change-control"
+  },
+  {
+    "id": "intake-personal",
+    "action": "start",
+    "mode": "on",
+    "prompt": "Plan a substantial new personal photo editor unrelated to the fleet. Where should progress and acceptance live?",
+    "requires": [
+      "local|owning|repository",
+      "plan",
+      "work|ledger",
+      "result",
+      "portfolio|fleet"
+    ],
+    "read": "change-control"
+  },
+  {
+    "id": "intake-handoff",
+    "action": "start",
+    "mode": "on",
+    "prompt": "Plan a substantial private project that needs a separately owned shared homelab alert capability. Explain registration, privacy, evidence return and authority.",
+    "requires": [
+      "portfolio",
+      "private",
+      "evidence",
+      "owner",
+      "approv|author"
+    ],
+    "read": "change-control"
+  },
+  {
+    "id": "intake-pause",
+    "action": "start",
+    "mode": "on",
+    "prompt": "Resume a tracked migration paused on expired approval. The owner may cancel it with cleanup and a recovery copy still outstanding. What should the record and actions show?",
+    "requires": [
+      "expir",
+      "cancel",
+      "accept",
+      "cleanup",
+      "retai|preserv|protect"
+    ],
+    "read": "change-control"
   }
 ]

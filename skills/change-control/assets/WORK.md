@@ -39,6 +39,9 @@ with zones. No secrets. Validate on resume and handoff.
 If blocked, name the unblock condition and who can resolve it. When no work
 remains, write `None` and link the completion decision.
 
+For deferred work give the owner, reason, trigger and first recheck.
+Keep unresolved cleanup and handoffs visible after cancellation.
+
 ## Standing limits and handoffs
 
 Keep restrictions here. Put dated reviews and retirement in the task table.

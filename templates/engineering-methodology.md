@@ -48,6 +48,25 @@ findings promptly, refresh current position and next action together, and
 reconcile acceptance before closure. Use the result for deliverables and
 evidence. Preserve read-only scope and do not create parallel records.
 
+## Work intake and lifecycle
+
+Start with the requested outcome. Check for an existing owner or related
+work before opening anything. Answer inquiries and assessments within
+scope. Handle standalone routine fixes directly. Use change-control for
+new substantial projects, including personal ones. Resume the owning
+ledger even for a small step in tracked work. A recommendation alone
+does not start implementation.
+
+Classify by purpose and dependencies. Check the homelab portfolio for
+fleet services or shared infrastructure. Keep unrelated personal work
+local. Register only the shared outcome of a mixed project and link the
+handoff without exposing private details. Infer routine choices. Ask
+only about material ambiguity, risk, acceptance or missing authority.
+
+When pausing, cancelling or retiring work, preserve evidence and holds.
+Distinguish cancellation from acceptance. Assign remaining obligations
+and a resume or retirement trigger. Reconcile state and authority on return.
+
 ## Project ownership and continuity
 
 Keep one owner per independently acceptable outcome. Reuse its ledger.

@@ -33,6 +33,30 @@ uncertain record a blocker with the evidence needed to settle it.
 Check the before and after obligation list and links. Leave completed
 archives alone. For read-only sessions report the conversion needed.
 
+## Lifecycle decisions
+
+Use the existing schema. Status describes remaining work. State the
+outcome separately in the result and current position.
+
+| Event | Ledger action | Condition for the next step |
+| --- | --- | --- |
+| Suspend | Use deferred with a reason, owner and review trigger in Next action | Reconcile evidence, holds, dependencies and fresh authority before resume |
+| Block | Use blocked if no work can advance, otherwise list partial blockers | Identify the evidence or decision that removes each blocker |
+| Cancel | Record who cancelled, why and which criteria remain unmet | Keep duties open until completed or accepted by the receiving owner |
+| Retire | Confirm consumers, successor, rollback needs, reminders and documentation | Preserve required records and obtain authority before any removal |
+| Close | Use resolved only after duties and handoffs are settled | Set next action to null and start the prose step with None. Record accepted, cancelled or retired explicitly |
+
+### Evidence custody
+
+At collection, bind the private receipt to the task, revision, time,
+owner and purpose. Keep a safe reference and retention trigger in the
+result. Check retrieval and relevance on handoff and before retirement.
+After relocation verify the replacement against the original by content
+and update references. Preserve history and the last required copy.
+When unavailable, record where the owner checked, what remains provable,
+the next check and closure condition. Never assume destruction, silently
+recreate evidence or replay a consumed operation.
+
 ## Machine contract
 
 Use one fenced JSON object immediately under `## Portfolio` in WORK.md.

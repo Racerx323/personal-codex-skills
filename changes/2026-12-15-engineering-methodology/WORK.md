@@ -6,18 +6,18 @@
 proxies. The [archive and reset](RESULT.md#w-024-archive-and-reset) are published. [Scheduled coverage](RESULT.md#w-024-december-18-timer-results) passed.
 Reboot persistence remains open.
 [W-015 inactive staging](RESULT.md#w-015-attended-credential-staging) passed.
-The [archive and reset](RESULT.md#w-015-archive-and-reset) are published. Both [edge corrections](RESULT.md#w-015-offline-route-qualification) passed offline checks. [W-022 scope](RESULT.md#w-022-agreed-attendance-scope)
-is agreed. Execution remains unapproved. Retain signed replies,
+The [archive and reset](RESULT.md#w-015-archive-and-reset) are published. [Paired qualification](RESULT.md#w-015-restricted-finalizer-review) passed offline. [W-015 is published](RESULT.md#w-015-edge-publication-checks) and unexecuted. [CI passed after the scope correction](RESULT.md#w-015-regression-scope).
+[W-022 laptop trust](RESULT.md#w-022-laptop-trust-check) stopped before login. Aaron confirmed the [prior destination](RESULT.md#w-022-prior-destination). Identity and idle state remain unverified.
+Retain signed replies,
 manual renewal and the W-021 hold. W-023 and the NTP retry remain blocked.
 
 ## Next action
 
-W-015. Review the candidate inputs and qualify the exact paired release before seeking deployment approval.
+W-015. Review the attended edge deployment scope and remaining checkout changes before seeking execution authority.
 Keep edge publication and sender cutover on hold.
-W-022. Seek separate approval and attendance for the isolated laptop
-test on j2-svpi3bmf.
+W-022. Seek a fresh attended read-only laptop check using the original personal SSH profile and 10.1.3.75. Verify identity first and report idle units separately before reconsidering isolation.
 Do not arm a live incident.
-Keep edge publication and sender cutover on hold. Verify boot persistence
+Verify boot persistence
 at the next approved reboot. Preserve the empty auth file and outstanding
 reminders for separately authorized cleanup. No further live work authorized.
 
@@ -39,7 +39,7 @@ reminders for separately authorized cleanup. No further live work authorized.
 | W-012 | AC-012 | Resolved | Verify local checks and inspect three independent trials. [Review](RESULT.md#ac-012-qualification). |
 | W-013 | AC-013 | Resolved | Check the authenticated report against source and distinguish digest alerts from other findings. [Review](RESULT.md#ac-013-field-evaluation). |
 | W-014 | AC-013 | Open | Operator approved the comparison on December 15, 2026. At the next separately approved routine deployment record the [pilot comparison](../../docs/change-control.md#decide-what-changed). Close after the deployment owner links the result comparing prompts, corrections, stops and scanner findings, with any baseline gaps identified. |
-| W-015 | AC-013 | Blocked | Workflow and notification owners to review action pins and transport at the next security review. See private review under approval-O4r7vpSw. Close on documented disposition and rescan. [Local corrections and remaining acceptance](RESULT.md#w-015-security-review). Fresh workflows updated. Qualify the [ingress and sender controls](RESULT.md#w-015-guard-and-sender-implementation) before rollout. Require W-024 before closeout. Inactive [credential staging](RESULT.md#w-015-attended-credential-staging) passed. Weekly cutover awaits route qualification. Publication, deployment and rescan require separate authority. |
+| W-015 | AC-013 | Blocked | Workflow and notification owners to review action pins and transport at the next security review. See private review under approval-O4r7vpSw. Close on documented disposition and rescan. [Local corrections and remaining acceptance](RESULT.md#w-015-security-review). Fresh workflows updated. Qualify the [ingress and sender controls](RESULT.md#w-015-guard-and-sender-implementation) before rollout. Require W-024 before closeout. Inactive [credential staging](RESULT.md#w-015-attended-credential-staging) passed. Weekly cutover awaits live route acceptance. Publication, deployment and rescan require separate authority. |
 | W-016 | AC-011 | Resolved | Removed manual digest entry in the extensionless NTP launcher. [Offline prompt, worker binding and recovery checks](RESULT.md#w-011-executable-follow-up). |
 | W-017 | AC-013 | Resolved | Shared audit missed step references. Detected twelve before pinning and zero after. See [results](RESULT.md#w-015-security-review). |
 | W-018 | AC-013 | Open | NTP owner to review the separate plaintext release checker after notification owner supplies a secure route. Close after source, installation, delivery and rescan checks. |

@@ -5346,3 +5346,171 @@ Both local leaves and both Apprise backend checks reported January 19,
 w024-daily.AFjCAHVN retains the correlation evidence. No manual starts,
 new probes, sends or host changes. Alert delivery was untested.
 Verify persistence at the next approved reboot.
+
+### W-022 December 19 admission
+
+Aaron approved one attended laptop window. The first combined check
+returned HOLD without an error. It did not distinguish boot capture,
+hostname, login UID, service account separation or idle units. Stop
+and close instructions issued. No isolation, test write, attendance
+response or replay attempted. The cause and session closure are
+unconfirmed. Do not reuse the window. Split read-only verdicts at
+the next separately approved check and keep identifiers private.
+
+### W-015 paired validation hold
+
+Reviewed server revision fd1e2e3 outside the working checkout. Both
+accepted parent identities matched. The retained reconciler and
+finalizer matched both nodes. Checked the installed validator pin,
+publisher baseline and candidate, expiry inputs, numbered fragment
+and GET denial recipe. The private definition passed the window,
+successor and definition checks. No operation was registered.
+
+Two tooling failures stopped the 19-case run. Private extraction
+initially reduced the finalizer mode to 0700. The primary test
+restored its baseline. Restoring tracked modes preserved source
+bytes. Nine generic cases then passed before the Apprise case
+stopped at EOF while preparing its disposable verifier. Corrected
+the missing newline in the maintained regression. Host application
+checks and scoped hooks passed. Both containers retired. The source
+graph changed, so the retained candidate cannot be reused.
+
+Reassessment found a separate deployment blocker. The application
+transaction runs the finalizer as caddy-sync. The staged private
+directory and file restrict access to root and Caddy. The accepted
+finalizer's validation function failed at the import on line 13
+of the proposal under caddy-sync. It passed as Caddy with equivalent
+disposable inputs. These isolated controls used the retained
+finalizer because ordinary paired additions model the repository
+finalizer, whose bytes differ. No production credential was used.
+
+Keep the current release and file permissions. Review a validation
+path that leaves verifier access with the authorized reader. Confirm
+the accepted finalizer and reconciler paths before rerunning the
+corrected pair. Require primary acceptance, identical replication,
+dual-stack denial and recovery evidence. No live inspection, DNS,
+edge publication, cutover, send or deployment approval. Private
+record w015-paired.dimNZ04N retains the failed candidate and findings.
+
+### W-022 laptop trust check
+
+Aaron confirmed the first HOST verdict came from the laptop’s local shell.
+It says nothing about the remote hostname. In the fresh attended window,
+SSH stopped before login because it could not find a trusted ED25519 key
+for the short destination `j2-svpi3bmf`. The cause could be a different
+saved destination, SSH client or trust store. No key change is established.
+
+| Check | Result |
+| --- | --- |
+| Server identity | Unverified. Strict checking stopped the connection. |
+| Personal login and boot continuity | Not reached |
+| Idle operation services and timers | Not queried |
+
+Both windows ended. No retry, key enrollment, isolation or attendance
+command. Identify the exact previously trusted laptop destination and
+client offline. If trust is unavailable, verify the public fingerprint
+through an independent trusted record before considering enrollment.
+Keep strict checking enabled. Obtain a fresh attended read-only window
+before checking identity and idle units again.
+
+### W-015 restricted finalizer review
+
+The installed finalizer runs as `caddy-sync`. Its native validator must
+parse the route without access to the private verifier. The
+[weekly route procedure](../../../homelab-server-configs/Caddy/docs/APPLICATION_ONBOARDING.md#qualify-the-weekly-route)
+reserves a single import pattern. The sync account sees no matches.
+The service must see exactly the staged account. Both nodes check the
+file and reader permissions during admission and selection. Keep rotation
+copies outside the pattern. No access grant or installed tool change.
+
+Offline Caddy rejected a character-class import. With the supported
+single wildcard the restricted finalizer passed structural validation.
+An isolated empty account block returned 401 for anonymous and invalid
+credentials. The service account adapted the actual proposal with the
+disposable weekly user and passed native validation. The transaction
+rejected absent, extra, malformed and world-readable inputs. It accepted
+the expected file. These checks used no production secrets.
+
+The original fixture supplied the repository finalizer instead of the
+accepted bytes. The weekly case now uses the retained finalizer on both
+nodes and a disposable account in the sender format. The Debian test
+image supports Python crypt, which needs replacement before Python 3.13.
+The first run passed the weekly case but stopped because shared setup
+preinstalled a helper in a first-install trial. Restored that trial’s
+absent-helper baseline only on disposable nodes. Added the missing
+function dependencies to the host regression and corrected a ShellCheck
+finding. The final candidate supersedes both intermediate definitions.
+
+The final private definition passed all 19 scenarios, including primary
+activation, matching replication, dual-stack GET denial and recovery.
+The workstation could not traverse mapped sync directories. The existing
+authorization-readiness policy passed under rootless Podman with the
+same evidence and unchanged permissions. Host profiles, shell checks
+and scoped hooks passed. Workspace vexp verification was unavailable
+because the multi-repository parent has no Git change set.
+
+Private record `w015-paired.34IVYXZ9` retains the verified source graph,
+candidate and compared archives. Use trial 3 for the final evidence.
+The disposable candidate workspace was retired. The tests used native
+Caddy with simulated transport and scheduling. GET denial does not
+establish POST authentication, forwarding, delivery or live HA health.
+No registration, publication, deployment, sender cutover or send.
+
+### W-015 local registration
+
+Registered `20261219-apprise-weekly-edge-v4` as the sole defined,
+unexecuted Caddy operation. The registered source graph matched the
+retained trial 3 graph before and after scoped hooks. Deployment window,
+successor, authorization readiness and whitespace checks passed. The
+readiness check verified the existing 19 cases under rootless Podman.
+Workspace vexp could not determine a change set at the non-Git parent.
+Private record `w015-paired.34IVYXZ9/registration.i3n4AVG0` retains
+the prior files and verification records. No commit, push, live approval,
+edge publication or sender cutover.
+
+### W-022 prior destination
+
+Aaron identified `10.1.3.75` as the destination used for the successful
+independent laptop login. The Uptime Kuma deployment manifest maps that
+address to `j2-svpi3bmf.local.theama.co`. The failed short-name check
+does not establish trust for the IP address. The original client and
+current key match remain unverified. At the next separately approved
+attended check use the same personal profile and IP with strict checking.
+Stop on any key warning. No login, trust-store edit or isolation test
+occurred during this review.
+
+### W-015 edge publication checks
+
+Published the eleven reviewed Caddy files in server commit `4e77565`.
+Local HEAD, origin/main and GitHub main matched. Unrelated server changes
+remain outside the commit. The redacted secret scan and commit hooks
+passed. The 23-input graph matched trial 3. The committed outer runner,
+operation and transaction matched the retained files and embedded pins.
+The paired evidence rejection tests and authorization-readiness check
+passed. Private record `w015-paired.34IVYXZ9/registration.i3n4AVG0/publish.IJglHitw`
+holds the identities. The prior sender approval applied to credential
+staging only. No new sender or live authorization was granted.
+
+CodeQL passed. [Repository validation](https://github.com/Racerx323/homelab-server-configs/actions/runs/50512134241)
+failed at line 48 of `Caddy/tests/serving-health-installation-production-path-regression.sh`.
+The host regression reproduced the failure locally. It dispatches the
+generic platform installation test for application onboarding. The last
+successful local check concerned the legacy helper. Review scope dispatch
+against the dedicated application evidence contract before changing CI.
+Keep live publication and cutover on hold.
+
+### W-015 regression scope
+
+Server commit `a9c2f3a` routes application onboarding to the successor
+policy’s definition and coverage checks. The paired evidence remains
+mandatory for authorization. The isolated host check accepted the
+registered definition and rejected a changed proposal. All 15 focused
+host tests passed. The 23 qualified inputs, operation, transaction and
+outer runner still match the private review. Authorization readiness
+passed against the retained trial.
+
+GitHub main and local main matched after the push.
+[Repository validation](https://github.com/Racerx323/homelab-server-configs/actions/runs/50512866108)
+and [CodeQL](https://github.com/Racerx323/homelab-server-configs/actions/runs/50512865353)
+passed. Unrelated checkout edits remain. No edge publication or sender
+cutover occurred.

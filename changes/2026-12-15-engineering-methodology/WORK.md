@@ -2,15 +2,18 @@
 
 ## Current position
 
-2026-12-19 CST. W-035 covers decision quality. Field acceptance stays with W-014.
-W-014 awaits an eligible deployment. W-015 remains blocked on service
-acceptance and security review. AC-014 requires returned pilot evidence.
+December 20 CST. W-039 verified evidence storage after W-038. W-014 reviewed
+the W-051 deployment. W-015 still requires service evidence and a rescan.
+AC-014 still requires the NTP pilot return.
 [Portfolio reconciliation](../../../homelab-docs/changes/2026-12-19-engineering-portfolio/WORK.md) owns the coordination change.
+
+W-047 reopened and resolved December 20 after three fresh model trials and review of six automated flags.
+The W-015 block remains specific to security acceptance.
 
 ## Next action
 
-W-014. At the next separately approved routine deployment the deployment
-owner checks whether the pilot was claimed and records the comparison.
+W-015. Security reviewer to reconcile edge, certificate and weekly
+client evidence with the service owners before a separately approved rescan.
 
 ## Standing limits
 
@@ -35,13 +38,18 @@ No cleanup or reboot is authorized. Follow the receiving records below.
 | W-011 | AC-011 | Resolved | Reopened after the initial review missed executable coverage. [Classified all 60 paths and checked the revised approval controls](RESULT.md#w-011-executable-follow-up). |
 | W-012 | AC-012 | Resolved | Verify local checks and inspect three independent trials. [Review](RESULT.md#ac-012-qualification). |
 | W-013 | AC-013 | Resolved | Check the authenticated report against source and distinguish digest alerts from other findings. [Review](RESULT.md#ac-013-field-evaluation). |
-| W-014 | AC-013 | Open | Operator approved the comparison on December 15, 2026. At the next separately approved routine deployment record the [pilot comparison](../../docs/change-control.md#decide-what-changed). Close after the deployment owner links the result comparing prompts, corrections, stops and scanner findings, with any baseline gaps identified. |
+| W-014 | AC-013 | Resolved | [W-051 deployment comparison](../../../homelab-monitoring-observability/changes/2026-12-14-netdata/RESULT.md#w-051-handoff) records approval and baseline gaps. Backup acceptance remains with Monitoring. |
 | W-015 | AC-013 | Blocked | Workflow and notification owners to review action pins and transport at the next security review. See private review under approval-O4r7vpSw. Close on documented disposition and rescan. [Local corrections and remaining acceptance](RESULT.md#w-015-security-review). Fresh workflows updated. Await [edge and W-024 evidence](../../../homelab-server-configs/changes/2026-12-19-caddy-notification-integration/WORK.md) and [weekly acceptance](../../../homelab-notification/changes/2026-12-19-fleet-notification-security/WORK.md) before security closeout. Publication, rollout and rescan require separate authority. |
 | W-016 | AC-011 | Resolved | Removed manual digest entry in the extensionless NTP launcher. [Offline prompt, worker binding and recovery checks](RESULT.md#w-011-executable-follow-up). |
 | W-017 | AC-013 | Resolved | Shared audit missed step references. Detected twelve before pinning and zero after. See [results](RESULT.md#w-015-security-review). |
 | W-019 | AC-013 | Resolved | Remove only unused exact server exceptions. Removed twelve after default and all-ref history scans. Preserved multiline matches. [Evidence](RESULT.md#w-015-security-review). |
 | W-020 | AC-014 | Resolved | [Installation, verified backups, snapshots and three behavioral trials](RESULT.md#ac-014-installation-and-handoff). |
-| W-035 | AC-016 | Resolved | Skills verified [implementation and independent decisions](RESULT.md#ac-016-decision-review). Findings returned to portfolio W-011. Field effects remain with W-014. |
+| W-047 | AC-021 | Resolved | High. Skills corrected the missing behavioral check after [initial qualification](RESULT.md#w-047-qualification). [Three reviewed trials](RESULT.md#w-047-behavioral-review) verified the handoff and repeat. Retain manual review of ambiguous matcher results. |
+| W-039 | AC-020 | Resolved | [Evidence storage audit](RESULT.md#ac-020-evidence-storage) cleared W-055 scratch and verified retained files and the installed check. |
+| W-038 | AC-019 | Resolved | [MCP discovery](RESULT.md#ac-019-mcp-discovery) installed and verified for [Portfolio W-021](../../../homelab-docs/changes/2026-12-19-engineering-portfolio/WORK.md#tasks-and-findings). |
+| W-037 | AC-018 | Resolved | [Timed handoffs](RESULT.md#ac-018-timed-handoffs) installed with Notification W-028 and Docs W-020. |
+| W-036 | AC-017 | Resolved | [Installed replies and handoffs](RESULT.md#ac-017-approval-replies). |
+| W-035 | AC-016 | Resolved | Skills verified [implementation and independent decisions](RESULT.md#ac-016-decision-review). Findings returned to portfolio W-011. W-014 records the field comparison. |
 
 ## Service handoffs
 
@@ -78,10 +86,9 @@ AC-015 now belongs to Notification. It does not gate the NTP pilot.
   "project": "engineering-methodology",
   "owner": "personal-codex-skills",
   "status": "blocked",
-  "last_reconciled": "2026-12-19",
-  "next_action": "W-014",
+  "last_reconciled": "2026-12-20",
+  "next_action": "W-015",
   "blocked_by": [
-    "W-014 next approved routine deployment",
     "W-015 security closure requires service acceptance and rescan"
   ],
   "decisions": [],

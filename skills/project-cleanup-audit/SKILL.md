@@ -142,7 +142,10 @@ from completed delivery. Names alone never establish ownership. Report
 unknown inventory and unresolved delivery separately. Preserve unrelated
 entries and disputed or failed records. Recommend exact scoped retirement
 and an owner for outstanding work. An audit grants no deletion authority.
-Keep IDs and receipts private.
+Check quiet hours, expiring evidence, overdue attendance, manual fallbacks
+and unverified occurrences. Reconcile completed or superseded Codex
+one-offs only in an authorized maintenance task under the standing
+procedure. Read-only audits report findings. Keep IDs and receipts private.
 
 ## Check ledger and reader accuracy
 

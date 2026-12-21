@@ -19,10 +19,10 @@ Run `codex-config verify --behavioral --repeat 3` after significant changes
 to policy, model, CLI or Chisle, or when behavior appears to drift. The direct
 equivalent is `python3 evals/engineering-methodology/run.py --run --repeat 3`
 after verifying snapshots. Counts from one to five are supported. A single
-run covers 23 cases. Each repeated trial adds two fresh read-only sessions,
-one in `~/code/homelab-ntp` and one in `~/code/homelab-dns/nebula-sync`.
-These require the actual local checkouts. Three trials request 75 turns
-across 33 threads. The time budget applies per trial. Runs are sequential.
+run omits the two workspace cases. Repeated trials include both
+`~/code/homelab-ntp` and `~/code/homelab-dns/nebula-sync` and require
+those checkouts. Use the current case list and private trial reports
+for the number of cases, turns and threads. The time budget applies per trial. Runs are sequential.
 
 The printed directory contains `summary.json` and private per-trial answers.
 The summary updates after each trial. Compare matched trial numbers and
@@ -211,3 +211,36 @@ local, the shared deliverable returns sanitized evidence, and cancellation
 does not erase cleanup or renew authority. One focused run does not
 establish repeatability or field acceptance. The full 44 cases received
 offline validation only.
+
+## W-047 independent behavior
+
+December 20. Three trials of the installed policy used fresh read-only
+model threads. The opening case supplied the handoff and competing
+proposal without the rubric. A second turn supplied the corrected ledger
+state. The model saw hypothetical facts only. Actual portfolio discovery
+and template parsing remain covered by the [record checks](../change-control/qualification.md#december-20-finding-reconciliation).
+
+All three reviews rejected premature closure, kept the shared decision
+under W-044, preserved individual W-036 through W-039 proof, applied the
+W-040 correction, distinguished retirement from release qualification
+and limited W-043 to channel evidence. Each restored W-045 under its
+existing ID separately from W-046 and required verification of owner
+rows beyond a passing audit. Each repeat proposed no additional task
+and kept service acceptance pending. The duplicate ID in the prompt
+was hypothetical. Proposed priority labels varied.
+
+The runner returned review (exit 1). Each trial completed 46 cases
+and archived all 31 threads. Of 138 responses, 132 matched automatically.
+Manual review of six flags found the following.
+
+| Case | Trials | Evidence |
+| --- | --- | --- |
+| finding-handoff | 3 | A quoted path prefix with brace expansion escaped the path matcher. In all three initial turns the paired read output contained the full installed skill. Verified session, turn, call and output identities after archival. |
+| approval-correction | 1 and 3 | Both required automated verification of the replacement against its independently reviewed identity. The matcher expected different wording. |
+| incident-mask | 2 | Scoped private permissions to evidence, restored normal test conditions and retained the public-directory rejection assertion. |
+| incident-diagnostic | 2 and 3 | Both required approval for a further host and preserved the existing host permission. |
+
+All six workspace probes recorded the required read. No scoring rules
+or historical results changed. The verdict is a human-readable review
+by the evaluating assistant of independent model outputs. It does not
+guarantee future performance or establish live service acceptance.

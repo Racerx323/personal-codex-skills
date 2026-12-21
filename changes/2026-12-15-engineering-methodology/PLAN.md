@@ -925,3 +925,56 @@ to relax a real safeguard. Verify backups, installation, private copies,
 discovery and independent decisions. Review active handoffs and return
 findings to [portfolio W-011](../../../homelab-docs/changes/2026-12-19-engineering-portfolio/WORK.md).
 Use W-014 for field evidence. No operational or publication authority.
+
+## Approval replies
+
+AC-017. Give the operator a ready-to-send reply to a concrete proposal.
+Keep separately governed decisions distinct. Verify unchanged scope after
+handoff, a material change and a timed check-in. Update the installed
+global block, Change Control and private snapshots without changing
+unrelated instructions.
+
+## Future evidence and working hours
+
+AC-018. Separate attendance from retained review. Verify scheduling
+boundaries, standing authority, discovery and handoff across the owners.
+Keep service gates and unrelated approvals intact.
+
+## MCP discovery
+
+AC-019. Use relevant registered integrations within existing authority.
+Separate registration, session visibility and authenticated access. Keep
+credential procedures with each service. Verify instruction loading,
+unchanged registrations and a bounded Netdata read without a send.
+
+## Evidence storage
+
+AC-020. Retire only the verified W-055 temporary plugin clones. Check all
+retained evidence by content. Separate executable environments from
+receipts and detect Git metadata, including worktree pointers and bare
+repositories. Report unreadable paths without relaxing permissions.
+
+## AC-021 Finding reconciliation proposal
+
+W-047. Before closing or handing off tracked work, compare actionable
+findings in the assessment, failures, evidence gaps and user corrections
+with the owning ledger. Reuse an existing item when it has the same
+closure condition. Split independently verifiable outcomes. For each
+record the owner, priority, consequence, next check, evidence required
+and whether it blocks acceptance. Link transfers both ways. Keep the
+origin open until required proof returns. Record the reason for accepted
+risk or no further action. A recommendation alone grants no authority.
+
+Proposed qualification for the methodology, change-control skill and
+template is a fresh-session review of W-036 through W-039. It must find
+the common retry issue once, distinguish both Munin outcomes, retain
+the W-040 correction and identify a deliberately omitted action before
+closure. Repeat without duplicating work. Check portfolio discovery
+and preserve advisory-only and read-only boundaries. When edits are
+forbidden, report the proposed owner and unresolved action explicitly.
+Registration only. No skill, automation or instruction changes approved.
+
+December 20 scope amendment. Aaron approved W-047 guidance, templates,
+installation and qualification across W-036 through W-046. Preserve
+unrelated instructions and operational boundaries. Recover only affected
+files from verified backups on drift. No service changes or W-040 work.

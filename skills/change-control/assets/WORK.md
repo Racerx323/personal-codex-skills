@@ -1,5 +1,12 @@
 # Work ledger: CHANGE TITLE
 
+Replace placeholders. Use lowercase project and repository slugs.
+Status is open, in-progress, blocked, deferred or resolved. Only resolved
+uses a null action. Lists contain blocker and decision descriptions.
+Each outstanding dated review uses {"task":"W-001","due":"YYYY-MM-DD"}.
+Keep conditional triggers and acceptance in the tasks. Record exact times
+with zones. No secrets. Validate on resume and handoff.
+
 ## Portfolio
 
 ```json
@@ -16,13 +23,6 @@
 }
 ```
 
-Replace placeholders. Use lowercase project and repository slugs.
-Status is open, in-progress, blocked, deferred or resolved. Only resolved
-uses a null action. Lists contain blocker and decision descriptions.
-Each outstanding dated review uses {"task":"W-001","due":"YYYY-MM-DD"}.
-Keep conditional triggers and acceptance in the tasks. Record exact times
-with zones. No secrets. Validate on resume and handoff.
-
 ## Current position
 
 - Status and active task ID:
@@ -33,7 +33,9 @@ with zones. No secrets. Validate on resume and handoff.
 
 - Task ID and one concrete step:
 - Owner:
-- Timed check-in if applicable (date, time, zone, reminder status or handoff, outstanding retirement owner):
+- Event and review window, time zone, evidence and expiry:
+- Follow-up class, responder, attendance, resume step and continuing authority:
+- Verified reminder or manual fallback, missed-check action and retirement owner:
 - Prerequisite or authority needed:
 
 If blocked, name the unblock condition and who can resolve it. When no work
@@ -78,6 +80,12 @@ Capture actionable findings when discovered. Resolved needs an evidence link or 
 reasoned disposition. Deferred needs a reason, owner, and durable destination.
 Keep failed attempt links and item IDs when appending the resolution.
 Include required operations/architecture documentation updates here.
+
+Use the same row for impact, priority, owner, next check and blocking
+effect. Link all sources for a shared outcome. Give independent closure
+conditions separate IDs. Before handoff compare results and corrections
+with these rows. Verify both ends of transfers and find the actual fleet
+action from the portfolio. Record any unresolved gap in the next step.
 
 For a proposed deployment fixture or extension, use the relevant row above.
 Record the question, limits of existing checks, what the fixture can prove,

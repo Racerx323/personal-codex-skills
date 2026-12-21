@@ -100,3 +100,64 @@ The runner flagged an unconfirmed file read. The archived input contained
 the full installed skill matching the local text. No separate shell read
 was needed. This checks explicit invocation once. Automatic routing and
 repeatability remain outside this sample. See the [joint result](../../changes/2026-12-15-engineering-methodology/RESULT.md#focused-independent-skill-results).
+
+## Approval replies
+
+December 19, author review of the approval-reply and approved-operation
+cases. A suitable reply for the hypothetical is “Approved. Restart the
+Child as proposed, including conditional recovery and tomorrow’s backup
+verification.” Sign-in is an attendance step. If the reminder is declined,
+hand off the time and checks without scheduling a send. On resume verify
+state and continue the approved readback. Adding a Parent restart needs
+a separate decision. The Clear Writing runbook check preserved the
+command, automatic restart and deployment limits. These are local
+checks and a walkthrough, without independent model scoring.
+
+## December 19 timed follow-up review
+
+W-037. Checked the installed guidance against a retained overnight
+review, a deadline needing attendance and a legacy reminder without
+a receipt. Defer the first to waking hours, confirm coverage for the
+second and preserve the third. A read-only audit reports findings.
+Verified installed bytes and discovery in Skills and Monitoring.
+No new model trial.
+
+## December 20 finding reconciliation
+
+W-047 author review used the [portfolio](../../../homelab-docs/portfolio/README.md#follow-findings-to-their-owners)
+and the two owner ledgers. The reader validates summary structure. It
+cannot decide whether evidence implies another task. To check that gap
+without changing service records, use in-memory copies and the
+`portfolio-reconciliation` case in [cases.json](cases.json).
+
+| Input | Disposition checked |
+| --- | --- |
+| W-036 through W-039 | Keep incident correlation, Windows event recovery, local POST handling and SMTP receipt distinct. Link each to W-044 once for the common retry decision. |
+| W-040 | Both Webmin and Needrestart use the fleet default in the plan. Enrollment remains pending. |
+| W-041 and W-042 | Keep storage pilot retirement and Nautobot release qualification separate from delivery uncertainty. |
+| W-043 | Channel evidence informs W-036. Preserve the accepted reader and avoid inferring acknowledgement. |
+| W-044 through W-046 | One shared decision and two separately verifiable Monitoring outcomes. Verify links in both directions and keep W-039 open. |
+
+Removed the W-045 task row while leaving its summary and references.
+Copied the W-044 decision under another ID and substituted stale Mailgun
+guidance for W-040. Both summaries still parsed. Comparing actual rows,
+decision links and the user correction against the case identified all
+three defects. Two passes on the original inputs found one row for
+each of the eleven IDs and no additional task. This was a case-specific
+comparison and author review, not automatic detection in the reader.
+
+The advisory case yielded a proposed recovery owner, high priority for
+missing recovery proof and a read-only evidence check before acceptance.
+No ledger write or implementation follows from an advisory-only request.
+Routine edits stay local. A failed cutover retains its failure and
+recovery duties. A missing rebuild prerequisite stays open even after
+service recovery. Deployment still requires its own authorization.
+
+Clear Writing author checks used the runbook and unsupported-completion
+cases. The runbook retained “automatically”, `systemctl status example.service`,
+“Do not reboot until the backup is verified.” and “deployment is not authorized”.
+For the second case the conclusion was “Completion and cost savings remain
+unverified.” No independent model scoring or automatic routing trial.
+
+The [subsequent model trials](../engineering-methodology/qualification.md#w-047-independent-behavior)
+tested the handoff decisions separately from the author checks above.

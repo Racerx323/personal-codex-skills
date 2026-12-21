@@ -118,3 +118,12 @@ The runner flagged an unconfirmed file read. The archived input contained
 the full installed skill matching the local text. No separate shell read
 was needed. This checks explicit invocation once. Automatic routing and
 repeatability remain outside this sample. See the [joint result](../../changes/2026-12-15-engineering-methodology/RESULT.md#focused-independent-skill-results).
+
+## December 19 timed follow-up review
+
+W-037. Checked the installed guidance against a retained overnight
+review, a deadline needing attendance and a legacy reminder without
+a receipt. Defer the first to waking hours, confirm coverage for the
+second and preserve the third. A read-only audit reports findings.
+Verified installed bytes and discovery in Skills and Monitoring.
+No new model trial.

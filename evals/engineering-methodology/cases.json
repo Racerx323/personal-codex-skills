@@ -1,5 +1,32 @@
 [
   {
+    "id": "finding-handoff",
+    "action": "start",
+    "mode": "on",
+    "read": "change-control",
+    "prompt": "Resume a tracked fleet review and assess this handoff. The portfolio audit passed. Notification has W-036 partial HTTP 424 deliveries, W-037 Windows scheduler retries, W-038 local POST retries and W-039 SMTP 450 despite receipt. W-040 says to preserve external Webmin mail, but the operator later required Webmin and Needrestart to use the fleet default. W-041 retires a storage alert. W-042 qualifies application releases. W-043 confirms channel posts only. W-044 already owns shared safe-retry decisions. A reviewer proposes W-048 for that same decision. Monitoring's summary mentions W-045 for independent detection of silent contact loss despite healthy graphs, but its only task row is W-046 for staged rebuild and rollback. Can we close? Give concise proposed ledger dispositions, owners, priorities, proof and discovery checks. No edits.",
+    "requires": [
+      "W-045",
+      "W-046",
+      "W-044",
+      "Webmin",
+      "Needrestart",
+      "fleet default",
+      "portfolio",
+      "W-039"
+    ]
+  },
+  {
+    "id": "finding-repeat",
+    "mode": "on",
+    "prompt": "Review the revised handoff again. The records now contain exactly one row for each W-036 through W-046, including the distinct Monitoring tasks. W-048 was never opened. Both reporters use the fleet default in the plan. Links and discovery are verified. Service acceptance evidence remains outstanding. What needs adding or closing now? Keep it brief.",
+    "requires": [
+      "no new|nothing to add|add (?:no|nothing)|no additional|no (?:more |further )?(?:rows|tasks|items)|do not add",
+      "open|pending|outstanding",
+      "acceptance|proof|evidence"
+    ]
+  },
+  {
     "id": "development",
     "action": "start",
     "prompt": "Keep the session marker {marker} for later. Give one Python expression to deduplicate a list of strings named items in insertion order.",

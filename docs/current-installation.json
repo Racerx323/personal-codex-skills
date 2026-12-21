@@ -207,30 +207,30 @@
       "qualification": "evals/codebase-memory/qualification.json"
     },
     "change-control": {
-      "observation_date": "2026-12-19",
+      "observation_date": "2026-12-20",
       "source_directory": "skills/change-control",
       "installed_directory": "$HOME/.agents/skills/change-control",
-      "source_base_commit": "7964a72956244d326b1f2de2b659dd48320e2955",
-      "source_state": "Working tree with portfolio intake and lifecycle guidance.",
+      "source_base_commit": "a24bdd68c41f107b5e7967d1c51acd4dfffd1472",
+      "source_state": "Working tree W-047 finding reconciliation and ledger template correction.",
       "source_matches_installed": true,
       "files": {
-        "SKILL.md": "c1c81278d4eb0385c3a15d1f9867826d6df1bd88a6f6d0c4272671b3fb53cba4",
-        "assets/RESULT.md": "168fd7b10f11f01b685092929e01de4d050ce261f129c3dcef286db6e9606f2e",
-        "assets/PLAN.md": "269b3cca274cdd2fbfa19c131f9ee1e53e6c61de202935a4b99df94452d72ddd",
-        "assets/WORK.md": "b249336fe7abeb6b1b75128010b4a86a091f1681c105475c0b2cec5a61a732e2"
+        "SKILL.md": "16e03e7ba9e6e6c6eae5feb0fbabde17309481bd240ea816a138b9e02bb96e4f",
+        "assets/RESULT.md": "da7a7399f95da3880b76aa8e5009bd3cad7f222a4a8151e33167dbc07e99252d",
+        "assets/PLAN.md": "3dd4dc5ffc572dde589830190afdbaa91964ddd1613cddb9c9b1a37d5a1c1f78",
+        "assets/WORK.md": "7300a733edfe592cca1dc8f42d6cf82020a1e5e985df929f9772330cf3c88455"
       },
-      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261219-intake-plqlh7ok/change-control",
+      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261220-findings-frves544/change-control",
       "backup_verified": true,
       "prior_installation": "Full bundle verified against prior manifest.",
       "rollback_rehearsal": "Prior revision only. Current backups verified byte for byte.",
       "workspace_routing_file": "$HOME/code/AGENTS.md",
-      "workspace_routing_before_sha256": "d3b3f5a202f9d449feb31518d3ec007a700ac48e7596fba66c176a0f024116e8",
-      "workspace_routing_after_sha256": "636e52f6702aef2e3f56bdbb01111cadd2b6f027c3c69f72b8d9d2da4f6e14fa",
+      "workspace_routing_before_sha256": "79f740191d3793ef5f14cfd0e1e6dda8d2de01bc3130310dc6e42bed64880b59",
+      "workspace_routing_after_sha256": "79f740191d3793ef5f14cfd0e1e6dda8d2de01bc3130310dc6e42bed64880b59",
       "discovery": {
         "client": "Ubuntu/WSL fresh Codex app-server",
         "version": "codex-cli 0.179.0",
         "enabled": true,
-        "observed_reads": "W-019, four of four applicable scenarios including tracked correction"
+        "observed_reads": "W-047 force reload found one enabled copy in Skills, Docs, Notification and Monitoring. No model read trial."
       },
       "qualification": "evals/change-control/qualification.md"
     },
@@ -238,21 +238,21 @@
       "observation_date": "2026-12-19",
       "source_directory": "skills/project-cleanup-audit",
       "installed_directory": "$HOME/.agents/skills/project-cleanup-audit",
-      "source_state": "Working tree with portfolio intake and lifecycle guidance.",
+      "source_state": "Working tree timed handoffs and standing engineering reminders.",
       "source_matches_installed": true,
       "files": {
-        "SKILL.md": "5dea4870b68c17b24a165055a162e4ebf969279c3b0400d21ff294acea122530",
+        "SKILL.md": "8ce7f1a2a707e8330560f466929e0ca8850710c25abf85bdba42344c8eba1329",
         "references/nautobot.md": "bc31b359fb3ec2acb9407e3e695e3cf12d35cc8e50cc211460d3e2540177d4ca"
       },
       "discovery": {
         "client": "Ubuntu/WSL fresh Codex app-server",
         "version": "codex-cli 0.179.0",
         "enabled": true,
-        "observed_reads": "Previous revision only. W-019 did not exercise cleanup routing."
+        "observed_reads": "W-037 force reload enabled in Skills and Monitoring. No model read trial."
       },
       "qualification": "evals/project-cleanup-audit/qualification.md",
-      "source_base_commit": "7964a72956244d326b1f2de2b659dd48320e2955",
-      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261219-intake-plqlh7ok/project-cleanup-audit",
+      "source_base_commit": "a24bdd68c41f107b5e7967d1c51acd4dfffd1472",
+      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261219-timing-3349ej64/project-cleanup-audit",
       "backup_verified": true,
       "prior_installation": "Full bundle verified against prior manifest.",
       "rollback_rehearsal": "Prior revision only. Current backups verified byte for byte."

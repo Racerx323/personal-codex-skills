@@ -5,6 +5,10 @@ what blocks progress and which evidence is missing. The task ledger
 owns individual outcomes and acceptance. Keep deployment manifests in
 their original formats. A project summary grants no operational authority.
 
+Follow the [finding reconciliation check](../skills/change-control/SKILL.md#reconcile-findings-before-handoff)
+before leaving a tracked assessment. Verify the underlying actions even
+when the project summary passes validation.
+
 ## Resume a change
 
 ```mermaid
@@ -76,9 +80,9 @@ times include the time and zone in the task. A date alone schedules nothing.
   the step and prerequisite. Current position gives context.
 - `blocked_by` and `decisions` are lists of short descriptions with task IDs
   and responsible parties. Include partial blockers even during other work.
-  `reviews` is a list of objects with `task` and `due` for outstanding dated
-  checks. Keep event triggers such as the next approved reboot in the
-  owning task and blocking description. Use empty lists when none apply.
+  `reviews` lists outstanding checks. Keep the original `task` and
+  `due` date even if the next review is later. Attach reboot or release
+  checks to the event until a date exists. Use an empty list at closeout.
 - Keep acceptance conditions in the task table or linked plan. Keep
   standing restrictions visible. Update summary and tasks together on
   decisions, handoffs and closeout. Never infer a pass from empty lists.
@@ -86,3 +90,24 @@ times include the time and zone in the task. A date alone schedules nothing.
 Use the [portfolio](../../homelab-docs/portfolio/README.md) for local
 reporting. The reader rejects unsupported versions and malformed entries.
 Review historical records manually if they have no summary.
+
+## Timed reviews
+
+The reader still accepts date-only entries and flags them for classification.
+For a timed review add all fields shown in the [Netdata ledger](../../homelab-monitoring-observability/changes/2026-12-14-netdata/WORK.md#portfolio).
+The native NTP and Nautobot records use the same array under a single
+`## Portfolio reviews` JSON fence. Do not duplicate their schedules
+in a second ledger.
+
+| Field | Meaning |
+| --- | --- |
+| `task`, `due` | Existing action ID and original due date in YYYY-MM-DD |
+| `kind` | `review` for retained evidence, `intervention` or `observation` when attendance is essential |
+| `resume` | Operator time including offset, such as `2026-12-20T07:15-06:00` |
+| `deadline` | Last safe minute in the same format, or null for unknown review retention |
+| `owner`, `step`, `evidence` | Responder, next action and retained source |
+| `reminder` | `verified`, `manual`, `missing` or `failed`. Record shared reminders in the step |
+
+Use Chicago offsets for the date. Document the trigger, earliest review,
+expiry basis, continuing authority and missed-check action in the ledger.
+Keep reminder IDs private. Reconcile on resume, cancellation and closure.

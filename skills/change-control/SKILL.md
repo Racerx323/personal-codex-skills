@@ -132,8 +132,8 @@ only these item states:
 | Deferred | Reason, responsible owner, and durable follow-up destination are recorded. |
 
 Preserve each item's original issue and ID; append its disposition. Do not erase
-the link to a failed observation when a later check passes. Split newly discovered work
-into new rows. A decision that changes acceptance or authorized scope requires
+the link to a failed observation when a later check passes. Reuse an item when the same owner and evidence can close it.
+Split independently acceptable outcomes. A decision that changes acceptance or authorized scope requires
 the user's agreement; routine implementation decisions do not.
 
 On resume, reconcile **Current position** and **Next action** against the
@@ -147,6 +147,30 @@ sections against the latest entries. Replace completed or superseded steps.
 When finished, write `None` and link the completion decision. Keep one
 handoff in the ledger. In editable records, consolidate duplicate observations
 in the result and leave links. Preserve approved and historical records.
+
+### Reconcile findings before handoff
+
+For each actionable finding, record the owner, priority based on impact,
+next check, closure evidence and effect on acceptance in the existing row.
+Within approved record work, do this without a separate request. Link a
+shared decision once and retain each affected service’s verification duty.
+Link transfers in both directions. Keep the originating requirement open
+until the receiving owner returns proof or an authorized exception.
+
+Before reporting an assessment complete, switching owners or closing,
+read the observations, failures, missing evidence and latest user corrections
+against the ledger. Follow each to a task or a reasoned disposition. Check
+back from open tasks for stale instructions, conflicting owners and duplicate
+closure conditions. Keep IDs and evidence when merging. Correct omissions
+before handoff. Never infer acceptance from registration.
+
+For fleet work, follow the portfolio link to the owner and locate the
+actual task. Verify registration, status and the applicable next action,
+blocker or review using the existing reader. An audit cannot detect an
+unrecorded finding. A secondary action need only be reachable in the
+ledger. No extra register, reminder or project per observation. If edits
+are prohibited, report missing actions and proposed owners without writing.
+Preserve all separate implementation, access and send limits.
 
 ### Check fresh installation before resolving a finding
 
@@ -254,16 +278,24 @@ separate in the result. Keep private receipts outside Git.
 
 For solo operations require evidence of independent automatic recovery
 without human or messaging dependencies. Keep human backup where needed.
-For timed check-ins follow the global reminder lifecycle and the service
-owner's procedure. Check capacity. Preview exact destinations, text and
-zoned time. Include retirement in approval where permitted. Confirm new
-Codex ownership, retain the ID and creation record privately and verify
-the saved occurrence. Track pending checks or manual handoff in WORK.
-Record delivery, cancellation and retirement outcomes in RESULT. Reconcile
-at each change and closeout. Verify identity and unchanged state before
-authorized removal and confirm absence afterward. Preserve failed or
-ambiguous entries and assign outstanding cleanup in WORK. A reminder
-cannot wake a session, authorize action or replace a guard.
+
+Before launch, classify future checks under the global sleep and reminder
+policy. Compare evidence expiry with the next waking review. If a safe
+delay is possible, use retained evidence and schedule the operator for
+waking hours. Record the actual event separately. For expiring observations
+and interventions, document the consequence of delay, lead time, attendance
+and verified supervision. Defer unsafe starts. Tie event checks to their
+trigger and keep routine work in the backlog.
+
+Use standing authority for eligible one-time Apprise check-ins. Verify
+the existing destinations, protected route, capacity, ownership and saved
+occurrence. Keep IDs and receipts private. Reconcile changes, delivery,
+cancellation and retirement under the service procedure. Preserve failures
+and ambiguous records. If unavailable, state the manual handoff and owner.
+A reminder cannot resume Codex, authorize work or replace a guard.
+Record the resume action and surviving authority in WORK. On return check
+for missed deadlines, retrieve retained evidence and record gaps in RESULT.
+Never rerun a consumed action to recreate missing evidence.
 
 On failure record service state separately from verifier status and
 evidence gaps. Identify the uncovered consequence before adding controls.
@@ -282,6 +314,15 @@ Respect separately governed actions such as publication or sending messages.
 Preserve the approved plan revision and bind execution receipts to that revision;
 record material revisions in the execution record. Specific repository gates
 remain authoritative.
+
+Use the [plan template](assets/PLAN.md#approval-reply) to finish a live
+proposal with a reply the operator can send unchanged. Name the action,
+target and covered follow-up. State renewal triggers and separate choices
+before the reply. Accept equivalent explicit wording. Record the actual
+decision separately from the suggestion. On resume report what remains
+authorized and ask only for uncovered changes. Identify requests for
+attendance or evidence as such. For timed work state who resumes and
+whether a reminder or an automatic continuation was actually arranged.
 
 Execute through the repository's existing playbook or procedure. Do not add a
 custom transaction framework or a separate approval for each internal check.

@@ -5,6 +5,13 @@ three-document workflow agreed on November 9, 2026. It uses existing repository
 tools; no Spec Kit installation, MCP server, new hook, or live deployment is
 required. New content is covered by this repository's MIT license.
 
+## Findings in tracked work
+
+Use the [reconciliation check](../skills/change-control/SKILL.md#reconcile-findings-before-handoff)
+at assessment, transfer and closeout. A completed review may leave
+implementation open. Keep the evidence in the result and the action
+with its owner. In advisory-only work, report the finding within scope.
+
 ## Use
 
 Invoke `$change-control` with the owning repository and intended change, or use
@@ -141,6 +148,18 @@ asking. A clear “Approved. Proceed.” to one unambiguous proposal suffices
 where the owner permits it. A simultaneous choice between candidates needs
 clarification. Never infer authority from an example, ID or recorded hash.
 Keep separate owner, send, publication and sandbox decisions intact.
+
+### Suggested operator reply
+
+End a concrete request with the [reply template](../skills/change-control/assets/PLAN.md#approval-reply).
+For the example above, the operator could reply as follows.
+
+> Approved. Proceed with the reviewed release on A then B as proposed,
+> including the allowed build corrections, verification and conditional recovery.
+
+On handoff, identify the checks still covered. Ask for a sign-in when
+needed without reopening deployment approval. Apply the [standing check-in policy](../templates/engineering-methodology.md#scheduled-check-ins-and-reminder-lifecycle).
+Ask separately only for actions outside existing authority.
 
 ### Approval decision flow
 

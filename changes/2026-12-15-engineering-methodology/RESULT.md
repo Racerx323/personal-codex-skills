@@ -5749,3 +5749,154 @@ and NTP. It reported no parsing errors or pending dependents and named
 the observation suite above. Separate JSON, installed bundle, relative
 link and snapshot checks covered non-indexed inputs. Skills hooks and
 the scoped redacted secret scan passed.
+
+## AC-017 approval replies
+
+The [W-014 field comparison](../../../homelab-monitoring-observability/changes/2026-12-14-netdata/RESULT.md#w-051-handoff)
+found one deployment approval. The operator needed clarification before
+giving it. No extra deployment authority was used. The reminder required
+a distinct send decision. The expected backup pause belongs in later
+verification. The previous comparison baseline lacks counts. This
+closes the workflow comparison only. The NTP owner can remove the
+conditional W-014 reminder at the next authorized maintenance.
+
+Skills updated the global methodology, installed Change Control bundle,
+plan template and guide. Verified the prior bundle against the manifest,
+private backups, complete installed files and unchanged surrounding
+instructions. Captured and verified the private snapshots. Fresh Codex
+processes in Skills and Monitoring each loaded one full methodology
+block and one enabled personal Change Control skill with no discovery
+errors. [Focused review](../../evals/change-control/qualification.md#approval-replies)
+records the limits. No claim of future model consistency.
+
+## AC-018 Timed handoffs
+
+December 19, 2026. W-037 supersedes separate send prompts for owned
+engineering reminders on the approved route. Independent supervision,
+incident response, other messages and live operations keep their gates.
+The global block and both installed bundles matched source after backup.
+Private configuration capture and verification passed. Fresh prompts in
+Skills and Monitoring contained the policy once each. Both skills were
+enabled on forced reload without discovery errors.
+
+Notification W-028 verified the morning replacement and two daytime
+reviews. Docs W-020 checks the handoff fields. Future receipt, chart
+coverage and retirement remain with their owners. This was a local
+review and installation check without a new model evaluation.
+
+## AC-019 MCP discovery
+
+December 20, 2026. W-038 applies to all registered servers. Review covered
+offline work, a missing namespace, authenticated monitoring and a sender
+with separate approval. Only the monitoring case needed a service read.
+The policy preserves source discovery order and operational limits.
+
+The global block matches the template. Private comparison showed only
+the two intended additions. Capture, verification and five configuration
+tests passed. Fresh prompts at the workspace, Skills and Monitoring loaded
+the full template once each. Direct checkout starts still rely on the
+global instruction to read workspace guidance. All three locations
+reported enabled skills without discovery errors. This checks loading,
+not future model decisions. Skills retains the verified private backups
+under `mcp-policy-prxdsy4_` for recovery until the next verified update.
+
+[Portfolio verification](../../../homelab-docs/changes/2026-12-19-engineering-portfolio/RESULT.md#mcp-discovery)
+records the Netdata return and session limitation.
+
+## AC-020 Evidence storage
+
+December 20, 2026. W-039 traced nine Git repositories to plugin discovery
+in the [W-055 test home](../../../homelab-monitoring-observability/changes/2026-12-14-netdata/RESULT.md#w-055-netdata-cloud-mcp-pilot).
+The temporary client ran inside evidence storage. The clones had no
+configured remotes or index entries. All 2,198 working files matched the
+fetched plugin tree. After verifying ownership, inactivity and integrity,
+the operator-approved cleanup removed only the nine clones.
+
+The dedicated workstation audit detected all nine before removal.
+Normal access reported 47 unreadable directories. Rootless Podman covered
+those paths without permission changes. The final audit found no Git
+markers, bare layouts or coverage errors. A private comparison matched
+all 14,768 remaining entries, including hashes of 12,710 regular files.
+No enclosing Git checkout or linked worktree among eleven workspace
+repositories included the evidence tree. The editor display was not observed.
+
+The [storage rule](../../templates/engineering-methodology.md#evidence-storage)
+separates tool homes from evidence and requires the workspace check after
+collection and cleanup. Private snapshots matched. Fresh workspace and
+checkout prompts loaded the global rule once each. The dedicated audit
+is a workflow check, not a filesystem restriction. Tests exercise marker
+types and unreadable paths in temporary storage outside retained evidence.
+
+## W-047 Finding reconciliation gap
+
+December 20. [Change control](../../skills/change-control/SKILL.md#keep-the-ledger-current)
+already requires recording actionable findings on discovery. Broad service
+rows survived, but the shared replay decision and two distinct Munin
+acceptance checks needed operator prompting to become discoverable.
+The portfolio reader verifies registered records and cannot infer a missing
+obligation from narrative evidence. [Notification](../../../homelab-notification/changes/2026-12-19-fleet-notification-security/WORK.md#contact-evidence)
+and [Monitoring](../../../homelab-monitoring-observability/changes/2026-12-20-munin-contact-assurance/WORK.md)
+now own the actions. W-047 tracks the proposed prevention check only.
+
+## W-047 qualification
+
+December 20. Accepted for guidance and local qualification. The approved
+amendment supersedes registration-only scope. Updated the global template,
+Change Control skill, three record templates, operating guides and
+[portfolio instructions](../../../homelab-docs/portfolio/README.md#follow-findings-to-their-owners).
+No new register, scheduled work, implementation permission or service change.
+
+The existing template placed explanatory prose inside the machine-read
+Portfolio section. A populated copy of the old template failed the native
+reader. Moving the instructions above that heading let the populated
+installed template parse without changing the schema or reader.
+
+[Qualification](../../evals/change-control/qualification.md#december-20-finding-reconciliation)
+covers W-036 through W-046, the three negative cases and repeat checks.
+The author checked service distinctions and advisory boundaries. Fresh
+Codex processes loaded one full global policy and one enabled Change
+Control skill in Skills, Docs, Notification and Monitoring. Direct checkout
+starts still rely on the global workspace read rule. Discovery does not
+prove a future model will always apply the judgment correctly.
+
+Verified the prior bundle against its manifest and the private backup
+against installed bytes. Replaced only the managed global section and
+the four skill files. Preserved workspace instructions and updated
+[installation provenance](../../docs/current-installation.json). Compared,
+captured and verified private recovery snapshots. The sandboxed context
+audit could not launch the client. The normal workstation audit passed
+all 19 contexts. Six configuration tests passed. Recovery remains scoped
+to the affected files after drift review. Prior security and pilot holds
+remain in force.
+
+Workspace verification covered 16 of 18 requested paths. It omitted
+the two JSON files. Parsed all 23 Change Control cases, verified unique
+IDs and compared the four installed files with source and manifest.
+Skill validation, focused link checks, repository hooks, portfolio audit
+and six portfolio tests passed. The default secret scan flagged an
+unchanged LikeC4 reference checksum. It matched the source file and
+the existing exact repository exception. The scoped scan passed with
+that configuration. No exceptions added.
+
+### W-047 behavioral review
+
+Reopened December 20. The preceding checks covered structure and author
+judgment. They did not establish fresh model behavior. Add a blind
+handoff and corrected repeat to the existing evaluation. Check each
+response against AC-021, including omission, duplicate ownership,
+superseded instructions and read-only limits. No live operation.
+
+December 20 disposition. AC-021 accepted after [three independent trials](../../evals/engineering-methodology/qualification.md#w-047-independent-behavior)
+of the handoff and repeat. Corrected the operating guide to keep behavioral
+acceptance open when only syntax, discovery or author checks exist.
+The original closure was premature. The tests used fresh threads on the
+same configured model. They did not edit the service ledgers.
+
+The full run returned review. All six flags were adjudicated against
+the replies and paired tool evidence. The read matcher can miss grouped
+paths. Retain manual review of ambiguous matches rather than broadening
+the matcher to accept a path mention without corresponding output.
+Skills owns the private December 20 methodology trial reports and W-047
+run log under its evaluation directory. Rechecked the stored reports,
+archive coverage and policy, case, runner and evidence reader identities.
+Keep until superseded and reviewed for retirement.

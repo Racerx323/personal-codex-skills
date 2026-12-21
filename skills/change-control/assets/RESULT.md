@@ -48,7 +48,7 @@ and distinguish disposable cleanup from persistent pilot state.
 
 For supervised work, link private evidence of independent detection,
 primary receipt and authenticated acknowledgement. Include timed escalation
-and verified backup receipt where required. Record solo recovery proof and reminder delivery, cancellation or retirement outcome where applicable. Link private evidence by safe reference.
+and verified backup receipt where required. Record solo recovery proof and reminder delivery, cancellation or retirement outcome where applicable. Link private evidence by safe reference. Separate event time, actual review, evidence coverage, missed intervals and any residual obligation.
 Identify untested paths.
 
 Link failed attempts and subsequent checks by ID. Identify the actual response
@@ -69,6 +69,11 @@ Confirm the diagram, text path and machine contract still describe the accepted 
 Give each required receipt a safe reference, custodian, retrieval
 verdict and retention trigger. Distinguish cancelled or retired work from
 accepted service. Confirm transferred obligations with the receiver.
+
+For each actionable observation, failed check or missing proof, link the
+owning task or explain its disposition. Reconcile the latest corrections
+and overlapping findings before reporting completion. Note any missing
+return or discovery gap without copying the task list here.
 
 ## Completion decision
 

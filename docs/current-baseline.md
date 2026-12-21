@@ -298,3 +298,23 @@ The [installed bundles](current-installation.json) include project intake,
 custody and retirement. Private backups and recovery snapshots were verified.
 All 19 instruction contexts passed. See [work intake](../evals/engineering-methodology/qualification.md#work-intake)
 for scope and the scoring correction.
+
+## December 19 approval replies
+
+The [installed Change Control bundle](current-installation.json) and
+global instructions include approval wording and timed handoffs.
+[W-036](../changes/2026-12-15-engineering-methodology/RESULT.md#ac-017-approval-replies)
+verified discovery in Skills and Monitoring.
+
+## December 19 timed handoffs
+
+[W-037](../changes/2026-12-15-engineering-methodology/RESULT.md#ac-018-timed-handoffs)
+updates the global policy, change-control templates and cleanup review.
+Standing authority applies only to eligible engineering reminders.
+
+## December 20 finding reconciliation
+
+[W-047](../changes/2026-12-15-engineering-methodology/RESULT.md#w-047-qualification)
+installed the global reconciliation rule and updated the Change Control
+bundle. Use the [owner review](change-control.md#findings-in-tracked-work)
+alongside the existing portfolio reader.

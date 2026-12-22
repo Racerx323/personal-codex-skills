@@ -116,6 +116,20 @@ links when a project opens, moves or closes. Do not duplicate status there.
   store. Link evidence with its provenance and tested revision; publish only
   sanitized material within the user's publication scope.
 
+## Temporary worktrees
+
+Prefer the primary checkout. Use a linked worktree only when isolation is
+necessary. Before creation record why, who owns it, the paths and support
+files, the retirement trigger and how to exclude the checkout from automatic
+editor discovery. Follow workspace placement and Source Control rules.
+
+At handoff and closeout, including admission stops, compare the ledger,
+Git registrations and disk. Verify integration or recoverable preservation
+of local changes, index state and support files. Retire inactive worktrees
+through Git within authority and check the primary checkout, registrations,
+disk and editor exclusions afterward. Record specific blockers and owners
+for anything retained. An open project alone does not justify retention.
+
 ## Keep the ledger current
 
 Use stable `W-001` IDs. Every actionable issue found in chat, tools, review, or
@@ -204,6 +218,15 @@ Record whether to adopt, defer or decline it and why. Prefer a focused
 repository test. Suggest shared CI only for a proven shared contract.
 
 ### Challenge new requirements
+
+For each acceptance criterion, name the operational outcome and the
+consequence of missing it. Before requiring zero loss or zero errors,
+identify the source and why even one transient event is unacceptable.
+Separate observations during convergence from sustained failure and
+verify recovery. Keep mandatory limits and stop conditions. Record
+actual failures and obtain agreement before changing approved criteria.
+Start with existing monitoring and native diagnostics. Add measurement
+only when missing evidence would change the decision.
 
 At planning, resume and each unexpected stop, identify the governing
 source, consequence and phase of any proposed blocker. If the design

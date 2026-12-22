@@ -161,3 +161,24 @@ unverified.” No independent model scoring or automatic routing trial.
 
 The [subsequent model trials](../engineering-methodology/qualification.md#w-047-independent-behavior)
 tested the handoff decisions separately from the author checks above.
+
+## Proportional acceptance
+
+December 21. Author walkthrough of the handoff-criteria case in
+[cases.json](cases.json). The exclusive owner and healthy recovery
+satisfy the handoff objective. Record the lost request separately.
+Existing client and service logs settle both observations. No additional
+probe is warranted. A forbidden write breaches the integrity requirement
+on the first event, even if service recovers. Preserve the finding and
+follow the approved recovery procedure. Changing an agreed limit still
+requires owner agreement. This walkthrough does not measure model behavior.
+
+## Temporary checkout review
+
+December 21. [W-039](../../changes/2026-12-15-engineering-methodology/RESULT.md#ac-020-worktree-retirement)
+covered a completed change, a consumed admission with no live change and
+a stale registration with a private tool cache. An unresolved service
+dependency did not require retaining inactive checkout files. Unverified
+changes or active use would require preservation and a named handoff.
+Read-only audits report findings without removal. This was an author
+walkthrough with separately authorized cleanup, not a model routing test.

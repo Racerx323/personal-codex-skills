@@ -318,3 +318,9 @@ Standing authority applies only to eligible engineering reminders.
 installed the global reconciliation rule and updated the Change Control
 bundle. Use the [owner review](change-control.md#findings-in-tracked-work)
 alongside the existing portfolio reader.
+
+## December 21 proportional acceptance
+
+[W-050](../changes/2026-12-15-engineering-methodology/RESULT.md#ac-024-proportional-acceptance)
+updated the global rule, Change Control skill and plan template. Use the
+[current manifest](current-installation.json) for installed identities.

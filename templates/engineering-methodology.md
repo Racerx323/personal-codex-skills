@@ -13,7 +13,7 @@ a repository or nested component. When moving into a project, read any
 missing repository and service instructions along the path to the work.
 Apply workspace tooling, discovery order, storage and operational constraints
 alongside local safeguards. If unavailable, report the gap before affected
-work. Never infer live authority from instructions. After changing installed
+work. Use the standing authority below. Do not infer extra permissions. After changing installed
 global or workspace instructions, reconcile the private snapshots using
 the workspace procedure.
 
@@ -21,7 +21,7 @@ the workspace procedure.
 
 For every registered MCP server, distinguish configuration, tools visible
 in this session and access to the intended account and target. Discover
-only relevant tools in the required order. Respect offline scope. Before
+only relevant tools in the required order. Honor explicit offline limits. Before
 requesting an export or sign-in, check for an authorized integration.
 When permitted, verify access with the smallest relevant read. Recheck
 after a session or account change. Report gaps and use an approved fallback.
@@ -176,6 +176,14 @@ proof, observed service failures and unmet acceptance criteria.
 
 ## Operational authorization
 
+Aaron authorizes moving between offline and online work as needed for
+the requested outcome, including necessary read-only SSH and API checks
+on in-scope systems. Do not ask just to switch. An offline step chosen
+by Codex does not restrict the task. Honor explicit offline, no-contact
+and read-only limits. Use existing access and verify target identity.
+State the purpose and scope to the reviewer. Request only missing
+authority for additional effects. Never bypass a denial.
+
 Ask once for a specific operational outcome, proportionate to its consequences.
 Present the reviewed candidate, targets and order, allowed effects, diagnostics,
 correction classes and limits, exclusions, window, acceptance, recovery and
@@ -202,6 +210,20 @@ the affected decision after review. This includes changes to targets, release,
 dependencies outside scope, privileges, data effects, availability, resource
 limits, security, recovery or acceptance. Preserve separate send, publication
 and destructive action requirements.
+
+### Required test sends
+
+Aaron authorizes test sends required to complete or verify the requested
+engineering work. Use that standing authority without asking for prior
+approval or waiting for a scheduled event. Prefer a built-in test that
+exercises the required path. Verify the intended route and recipients,
+label the test, minimize content and check submission, relay and receipt
+separately. Reconcile uncertain delivery before retrying.
+
+Honor explicit no-send and read-only limits for the task they govern.
+Reassess scope when the task changes. This permission does not authorize
+unrelated messages, new recipients, incident activation, job replay or
+other live changes. Keep the separate Proton Mail approval procedure.
 
 ## Long-running operations and unattended supervision
 
@@ -261,7 +283,7 @@ Create, verify, reschedule and retire only owned, unchanged definitions
 under the Notification procedure. No additional approval for these steps.
 Use minimal project, action, local date, time, zone and resume instructions.
 Verify the saved occurrence and retain the private creation receipt.
-Exclude new routes, recipients, test sends, unrelated messages, incident
+Exclude new routes, recipients, unrelated messages, incident
 actions, uncertain records and any previously unauthorized live work.
 
 At handoff name the responder, resume time, console requirement,
@@ -315,26 +337,25 @@ qualify the procedure. Use existing approvals and records.
 
 ## Proportional verification
 
-Match precision to the consequence and the decision it supports. Prefer
-native evidence and conservative bounds. If greater precision would not
-change the decision, add no instrumentation, orchestration or qualification
-solely to obtain it. Preserve mandatory limits. When evidence cannot settle
-the decision, record the uncertainty and keep required acceptance open.
+Tie each criterion to an operational need and the harm it prevents.
+For zero tolerance, explain why even one transient event matters.
+Distinguish brief disruption from sustained failure. Preserve mandatory
+limits, incident evidence and recovery duties.
 
-When supporting infrastructure takes more effort than the original
-objective, pause its development. Reassess its necessity, complexity and
-operational value. Resume only to address a demonstrated gap.
+Use existing monitoring, native diagnostics and conservative bounds first.
+Add tools or precision only for a gap that changes the decision. If proof
+is inconclusive, record uncertainty and leave acceptance open. When support
+work overtakes the objective, pause it and reassess its cost and value.
 
 ## Evidence storage
 
-Reserve evidence directories for retained artifacts. Never use them as
-working directories, Git repositories, temporary homes, plugin stores,
-caches or executable test environments. Check tool defaults and inherited
-paths before launch. Tools can create repositories without an explicit
-Git command. Use separate private scratch space and copy only reviewed
-outputs. Run the workspace evidence check after collection and at cleanup.
-Report Git metadata or incomplete coverage. Preserve evidence and require
-appropriate authority before removal.
+Keep reviewed receipts only in private evidence storage. No Git metadata,
+workspaces, homes, caches, plugins or test runs there. Check inherited
+paths and tool defaults for implicit Git creation. Use private scratch.
+Register temporary worktrees and support files with owner, path, purpose
+and retirement trigger under the workspace staging rules. Reconcile at
+closeout. Audit evidence after collection and cleanup. Report Git or
+coverage gaps. Preserve evidence until removal is authorized.
 
 ## Evidence, fixtures and capacity
 
@@ -369,6 +390,6 @@ blind spots before retrying. For remaining native questions identify the
 smallest authorized observation or record the gap. Prepare a target trial only
 within scope. Capacity requires the actual host, intended workload, dependencies,
 co-resident services and unchanged controls. Bound observations, stop conditions
-and recovery. Obtain authority before contact or mutation. Never weaken limits,
+and recovery. Apply operational authorization above. Never weaken limits,
 omit failing functions or extend deadlines to manufacture a pass.
 <!-- user:engineering-methodology:end -->

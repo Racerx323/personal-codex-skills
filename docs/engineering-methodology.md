@@ -4,6 +4,33 @@ The [maintained template](../templates/engineering-methodology.md) is the
 single source for personal engineering defaults. Deploy its contents once
 in the active Codex home. Keep the rest of the workstation file private.
 
+## Move between offline and online work
+
+[Operational authorization](../templates/engineering-methodology.md#operational-authorization)
+follows the requested outcome. Distinguish an operator restriction from
+the order Codex chooses for its work. Read-only allows inspection of
+in-scope systems unless the operator excludes contact.
+
+For example, after checking a Webmin package locally, use pinned SSH to
+confirm the relevant installed handler when verification requires it.
+Describe that specific read separately from unrelated local commands.
+Return to local analysis without a handoff. Use existing permission for
+required test sends and approved changes within their original bounds.
+An inspection does not authorize a deployment or a new data source.
+
+When a platform review blocks a request, respect the denial. Continue
+independent work and explain any remaining gap. A policy edit cannot
+override the sandbox or serve as permission to replay a rejected command.
+
+## Verify notification delivery
+
+Apply [standing test authorization](../templates/engineering-methodology.md#required-test-sends)
+when delivery proof is part of the requested work. For example, use the
+installed Needrestart test to check the direct report route. Record what
+it proves. Cron failure handling and Webmin delivery need their own evidence.
+A prior review’s no-send restriction applies to that review. An active
+read-only request still excludes a live test.
+
 ## Begin a project
 
 Follow the [intake decision](change-control.md#start-new-work) for
@@ -99,6 +126,48 @@ workspace Chisle section from the same private backup under
    [migration results](../changes/2026-12-15-engineering-methodology/RESULT.md).
    Discovery alone cannot guarantee model decisions.
 
+## Temporary engineering worktrees
+
+Use the primary checkout for ordinary work. Use private scratch for a
+disposable test. A linked worktree is useful when two branches must stay
+available or a sealed candidate must remain isolated from ongoing edits.
+It shares the original repository's history and has its own files and index.
+Never clone just to stage a change.
+
+1. **Register before creation.** Record the isolation need, owner, branch,
+   exact paths, supporting files and retirement trigger in the owning
+   ledger. Follow the workspace instructions under **Temporary workspace
+   retirement**. Use `.local-workspaces/<task>/<repository>` under
+   `$HOME/code`. Keep both parent directories at 0700.
+2. **Keep the normal VS Code view clean.** In the workspace settings keep
+   `.local-workspaces` in `git.repositoryScanIgnoredFolders`, set
+   `git.detectWorktrees` to false and exclude `**/.local-workspaces/**`
+   in `files.watcherExclude`. Before creation, add the exact relative root
+   to `git.ignoredRepositories`, for example
+   `.local-workspaces/<task>/<repository>` with both names filled in.
+   The installed Git extension compares repo roots by equality. A parent
+   or glob there misses nested roots. Preserve unrelated settings. Use
+   **Git: Close Repository** if an old entry remains open. Closing a view
+   leaves all files intact.
+3. **Reconcile at each handoff.** Compare `git worktree list --porcelain`
+   from each owner with disk and the ledger. Check active processes,
+   release obligations, branches, HEADs, indexes, tracked, untracked and
+   ignored files, permissions and sibling inputs. Include failed, stopped
+   and withdrawn operations. Preserve active work. Record the reason and
+   next trigger for each exception. An open project alone is insufficient.
+4. **Verify before removal.** Compare with the integrated source or retained
+   archive by content. Preserve unique changes, staged distinctions and
+   support files privately. Verify recovery against the recorded base in
+   disposable scratch. Keep Git metadata out of evidence. If ownership,
+   usage or recovery is uncertain, stop that removal and record the gap.
+5. **Retire promptly.** Use the owner's `git worktree remove` for verified
+   inactive paths. Inspect stale registrations with
+   `git worktree prune --dry-run --verbose`. Check each index, detached
+   commit and private tools before any prune. Remove only verified support
+   copies, empty parents and task-added ignore entries. Confirm disk and
+   Git agree and the primary checkout and index are unchanged. Keep branch
+   deletion and publication separate.
+
 ## Evidence collection
 
 Use a private disposable directory for the process, its home and its
@@ -187,6 +256,20 @@ actual service impact, preserve required guards and act at approved limits.
 See the [NTP example](../changes/2026-12-15-engineering-methodology/RESULT.md#w-021-serving-evidence).
 
 ## Proportional verification
+
+Choose the outcome before choosing a threshold. Tie each criterion to a
+service requirement, user decision or documented risk. For zero tolerance,
+explain the harm from a single event. Preserve mandatory limits even when
+the impact is brief. Get agreement before revising an approved criterion.
+
+A redundant service can transfer ownership correctly while clients lose
+requests during convergence. Record both findings. Use existing monitoring,
+service journals and client observations to establish recovery. Check
+persistent failures separately. A single unauthorized write, by contrast,
+can violate a data integrity requirement even if service recovers.
+
+Use the [Change Control guidance](change-control.md#assess-a-new-blocker)
+to record the decision in the existing plan.
 
 Apply the [global rule](../templates/engineering-methodology.md#proportional-verification)
 by asking which result would change the decision. For an exit alert,

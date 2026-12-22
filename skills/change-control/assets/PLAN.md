@@ -49,6 +49,11 @@ Explain any stricter requirement by source, consequence and phase.
 Use stable AC-001 identifiers. Include relevant failure, preservation, and
 recovery behavior; distinguish local qualification from target acceptance.
 
+Explain the operational need behind each threshold. For zero tolerance,
+state why one transient event matters. Distinguish brief disruption,
+sustained failure and recovery. Use existing monitoring and native
+diagnostics first. Identify any decision they cannot settle.
+
 When installation is affected, give reproducibility an acceptance ID.
 Specify what a replacement host must reproduce from maintained sources and
 declared inputs, how to verify it and which claims require target evidence.

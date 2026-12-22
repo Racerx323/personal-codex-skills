@@ -324,6 +324,17 @@ contract and should change together. Similar-looking paths may still need
 separate implementations when their failure handling or recovery obligations
 differ.
 
+## Reconcile temporary checkouts
+
+Compare the owner's Git worktree list, the staging directories and ledger
+even after failed attempts or admission stops. Check editor discovery,
+stale registrations, detached commits, staged, unstaged, untracked and
+ignored files, and adjacent support copies. Verify which versions are
+integrated or recoverable. Identify the specific isolation need for each
+retained checkout, owner and retirement trigger. Flag inactive copies
+without a retention reason. Recommend the primary checkout for ordinary
+work. Keep this audit read-only.
+
 ## Follow the data
 
 Account for every project-related local location discoverable within scope.

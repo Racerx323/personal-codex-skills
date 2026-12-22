@@ -207,41 +207,41 @@
       "qualification": "evals/codebase-memory/qualification.json"
     },
     "change-control": {
-      "observation_date": "2026-12-20",
+      "observation_date": "2026-12-21",
       "source_directory": "skills/change-control",
       "installed_directory": "$HOME/.agents/skills/change-control",
-      "source_base_commit": "a24bdd68c41f107b5e7967d1c51acd4dfffd1472",
-      "source_state": "Working tree W-047 finding reconciliation and ledger template correction.",
+      "source_base_commit": "7835fc17f7d6c94ef33490f4d00eafcd9b411874",
+      "source_state": "Reviewed working tree with temporary checkout lifecycle and retirement guidance.",
       "source_matches_installed": true,
       "files": {
-        "SKILL.md": "16e03e7ba9e6e6c6eae5feb0fbabde17309481bd240ea816a138b9e02bb96e4f",
+        "SKILL.md": "01e3338a7e4a03ba24c85b6e624cbfc39cf3334be00599e5073036930ccfe4a9",
         "assets/RESULT.md": "da7a7399f95da3880b76aa8e5009bd3cad7f222a4a8151e33167dbc07e99252d",
-        "assets/PLAN.md": "3dd4dc5ffc572dde589830190afdbaa91964ddd1613cddb9c9b1a37d5a1c1f78",
-        "assets/WORK.md": "7300a733edfe592cca1dc8f42d6cf82020a1e5e985df929f9772330cf3c88455"
+        "assets/PLAN.md": "1e8252c3838f1b9adb0fc127715b2dfd0b71c8b0b4141c7ec2c8ce4831cf1c1e",
+        "assets/WORK.md": "42c4e6e846f00af6785a06cf77ebd3477b48da6f2005dea11c904a2d715df64b"
       },
-      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261220-findings-frves544/change-control",
+      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/worktree-retirement-ri41_0d9/change-control",
       "backup_verified": true,
       "prior_installation": "Full bundle verified against prior manifest.",
-      "rollback_rehearsal": "Prior revision only. Current backups verified byte for byte.",
+      "rollback_rehearsal": "Verified prior, candidate and restored file sets by digest in disposable scratch.",
       "workspace_routing_file": "$HOME/code/AGENTS.md",
-      "workspace_routing_before_sha256": "79f740191d3793ef5f14cfd0e1e6dda8d2de01bc3130310dc6e42bed64880b59",
-      "workspace_routing_after_sha256": "79f740191d3793ef5f14cfd0e1e6dda8d2de01bc3130310dc6e42bed64880b59",
+      "workspace_routing_before_sha256": "4b23eb989726d310058c580e5d06319cd542f7c19150d6e8fb661f4ed6eda502",
+      "workspace_routing_after_sha256": "376ddc0679770907d646f3e170ed1b40a65818c7683cdd4442ea0deb7d450fb3",
       "discovery": {
         "client": "Ubuntu/WSL fresh Codex app-server",
         "version": "codex-cli 0.179.0",
         "enabled": true,
-        "observed_reads": "W-047 force reload found one enabled copy in Skills, Docs, Notification and Monitoring. No model read trial."
+        "observed_reads": "W-050 fresh discovery found one enabled copy in Skills and Server Configs. No model read trial."
       },
       "qualification": "evals/change-control/qualification.md"
     },
     "project-cleanup-audit": {
-      "observation_date": "2026-12-19",
+      "observation_date": "2026-12-21",
       "source_directory": "skills/project-cleanup-audit",
       "installed_directory": "$HOME/.agents/skills/project-cleanup-audit",
-      "source_state": "Working tree timed handoffs and standing engineering reminders.",
+      "source_state": "Reviewed working tree with temporary checkout lifecycle and retirement guidance.",
       "source_matches_installed": true,
       "files": {
-        "SKILL.md": "8ce7f1a2a707e8330560f466929e0ca8850710c25abf85bdba42344c8eba1329",
+        "SKILL.md": "0a4b3719ecc63f4e885d96330383fcf58c3a2969ecb8916355b258ee8e9cbe43",
         "references/nautobot.md": "bc31b359fb3ec2acb9407e3e695e3cf12d35cc8e50cc211460d3e2540177d4ca"
       },
       "discovery": {
@@ -251,11 +251,11 @@
         "observed_reads": "W-037 force reload enabled in Skills and Monitoring. No model read trial."
       },
       "qualification": "evals/project-cleanup-audit/qualification.md",
-      "source_base_commit": "a24bdd68c41f107b5e7967d1c51acd4dfffd1472",
-      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261219-timing-3349ej64/project-cleanup-audit",
+      "source_base_commit": "7835fc17f7d6c94ef33490f4d00eafcd9b411874",
+      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/worktree-retirement-ri41_0d9/project-cleanup-audit",
       "backup_verified": true,
       "prior_installation": "Full bundle verified against prior manifest.",
-      "rollback_rehearsal": "Prior revision only. Current backups verified byte for byte."
+      "rollback_rehearsal": "Verified prior, candidate and restored file sets by digest in disposable scratch."
     },
     "book-to-skill": {
       "observation_date": "2026-12-14",
@@ -341,5 +341,5 @@
     "backup_sha256": "8e24b4ffcd0b8d35b76efcbd2f0ddc0d902cdd3fc06a611b052682939741186c"
   },
   "note": "December 14 updated Playwright CLI, LikeC4 DSL, Harness Engineering, Clear Writing, Book-to-Skill and Codebase Memory. Clear Writing routing evidence dates from November 3. Other skills retain their own observations.",
-  "last_updated": "2026-12-14"
+  "last_updated": "2026-12-21"
 }

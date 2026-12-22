@@ -127,3 +127,13 @@ a receipt. Defer the first to waking hours, confirm coverage for the
 second and preserve the third. A read-only audit reports findings.
 Verified installed bytes and discovery in Skills and Monitoring.
 No new model trial.
+
+## Temporary checkout review
+
+December 21. [W-039](../../changes/2026-12-15-engineering-methodology/RESULT.md#ac-020-worktree-retirement)
+covered a completed change, a consumed admission with no live change and
+a stale registration with a private tool cache. An unresolved service
+dependency did not require retaining inactive checkout files. Unverified
+changes or active use would require preservation and a named handoff.
+Read-only audits report findings without removal. This was an author
+walkthrough with separately authorized cleanup, not a model routing test.

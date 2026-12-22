@@ -5900,3 +5900,150 @@ Skills owns the private December 20 methodology trial reports and W-047
 run log under its evaluation directory. Rechecked the stored reports,
 archive coverage and policy, case, runner and evidence reader identities.
 Keep until superseded and reviewed for retirement.
+
+## AC-022 Required test sends
+
+December 21, 2026. Pass for W-048. The [W-040 test](../../../homelab-notification/changes/2026-12-19-fleet-notification-security/RESULT.md#w-040-controlled-needrestart-report)
+exposed an unnecessary approval request after the earlier review.
+Aaron clarified standing authority for required engineering test sends.
+Updated the [global rule](../../templates/engineering-methodology.md#required-test-sends),
+Notification guidance and Pi-hole instructions. Preserved separate incident
+and Proton Mail controls. No live send was used to evaluate the policy.
+
+Verified backup, isolated replacement, private capture and snapshot match.
+A fresh Notification prompt included one rule and its repository guidance.
+The workspace parent remains a separate read. Skills discovery returned
+both change control and clear writing without errors. All 48 case definitions
+validated. Two targeted fresh sessions passed manual review. The first
+used standing authority and separated submission, relay and receipt.
+The second withheld an explicitly prohibited send and required independent
+Proton Mail approval. Both sessions were archived. Skills retains the
+December 21 required-sends backup and private evaluation report until
+superseded and reviewed for retirement. W-015 remains independent.
+
+## AC-023 Offline and online transitions
+
+December 21, 2026. W-049 passed. Automatic review rejected a standby
+SSH read because Codex had described its own qualification as offline.
+Aaron authorized transitions needed for the requested outcome. The
+[global policy](../../templates/engineering-methodology.md#operational-authorization),
+Notification guidance and fleet mail audit now distinguish a chosen
+local step from an explicit restriction. No sandbox settings changed.
+
+Verified the backup, managed replacement, private snapshots, discovery
+in three skill contexts and the 19-context instruction audit. All 50
+case definitions validated. Two fresh hypothetical sessions passed
+manual review. One permitted a pinned read without pausing and excluded
+a configuration edit. The other refused an API workaround for denied
+SSH under explicit offline scope. Both threads were archived. This
+checks model behavior only. No previously denied operation was retried.
+Skills retains the December 21 online-scope report and backup privately
+until superseded and reviewed for retirement.
+
+## AC-020 Worktree placement
+
+December 21. W-039 extended the global registration rule and workspace
+placement procedure after two task checkouts appeared beside ordinary
+projects. The installed block and snapshots matched. Git moved both
+[W-016 worktrees](../../../homelab-server-configs/changes/2026-12-20-pihole-foundation/RESULT.md#w-016-local-worktree-ownership)
+into owner-only staging. Branch, HEAD, index entries, changes, support
+files and file modes matched. Both passed Caddy stream, successor,
+documentation and accepted hash checks. Caddy owns retirement after
+archive or integration. The local VS Code scan exclusion is configured.
+Interactive Source Control visibility was not observed.
+
+## AC-024 Proportional acceptance
+
+December 21. W-050 follows the [Pi-hole handoff decision](../../../homelab-server-configs/changes/2026-12-20-pihole-foundation/RESULT.md#w-011-failover-acceptance).
+The original plan treated every failed sample as a failure of ownership
+transfer. The updated [global guidance](../../docs/engineering-methodology.md#proportional-verification)
+and [Change Control](../../docs/change-control.md#assess-a-new-blocker)
+require an operational reason for each threshold and the consequence
+of one event when proposing zero tolerance.
+
+The skill and plan template match the installed bundle. The private
+instruction snapshot and six recovery tests passed. Fresh Codex discovery
+found one enabled copy without errors in both Skills and Server Configs.
+The [case walkthrough](../../evals/change-control/qualification.md#proportional-acceptance)
+checks both decisions. No independent model trial or live transition ran.
+
+## AC-025 Command exit status
+
+December 21. W-058 P1 assessment complete. The [Caddy attempt](../../../homelab-server-configs/changes/2026-12-19-caddy-notification-integration/RESULT.md#w-015-attended-edge-acceptance)
+and [NTP isolation check](../../../homelab-ntp/changes/2026-12-13-serial-shm-trial/WORK.md)
+both produced a session status of 1 despite independent runner evidence.
+W-015 saved zero before two output pipelines and an explicit exit. Neither
+session retained a logout trace. The following mechanism explains both
+symptoms, but the exact historical point of failure remains unproven.
+
+On this workstation a noninteractive top-level Bash login shell with
+`errexit` enabled runs the console cleanup in `~/.bash_logout` on explicit
+exit. With standard input disconnected, tracing showed `clear_console -q`
+as the final command. Its failure replaced both 0 and 42 with 1.
+Reproduce locally with `SHLVL=0 bash -lec 'set -x; exit 42' </dev/null`.
+A non-login shell or login shell without `errexit` preserved both values.
+A normal final success also returned zero. No account files changed.
+
+### Launch and reconciliation
+
+1. Before consequential use, check the actual command wrapper with harmless
+   success and failure commands through the same session and wait path.
+   Prefer a non-login command session. Keep strict checks on during the work.
+2. Capture the runner status immediately. Require successful private receipt
+   and completion writes. Treat a recording or reporting failure separately.
+   After all checks, use `set +e; exit "$rc"` in the enclosing Bash shell only.
+   Do not change the deployed runner, ignore a failed check or pipe the
+   runner through a display filter.
+3. Poll the original session through completion. On disagreement hold and
+   reconcile independent state, receipt and session before recovery. Never
+   replay on a wrapper status alone. Reopen W-058 if the tested pattern fails.
+
+The final exit preserved 0, 1, 2, 42 and 125 in login and non-login shells
+at both tested shell levels. Separate delayed non-login sessions preserved
+0, 2, 42 and 125 after polling. A forced receipt failure using `/dev/full`
+returned the test wrapper's distinct recording error (74) despite runner
+success. These checks concern local command reporting only.
+
+## AC-020 worktree retirement
+
+December 21. W-039. The workspace already required retirement. The
+change-control skill omitted the handoff check. The cleanup audit
+inventoried worktrees without a specific reconciliation step. Both now
+cover stopped attempts, preservation and concrete exceptions. The
+[workspace procedure](../../docs/engineering-methodology.md#temporary-engineering-worktrees)
+covers normal checkout use, editor discovery and recovery before removal.
+
+| Owner | Disposition |
+| --- | --- |
+| [Caddy W-016](../../../homelab-server-configs/changes/2026-12-20-pihole-foundation/RESULT.md#w-016-retirement) | Verified accepted tag and integrated baseline. Retired w016 and caddy-policy. |
+| [Caddy W-030](../../../homelab-server-configs/changes/2026-12-19-caddy-notification-integration/WORK.md#w-030-execution-staging) | Rechecked the spent revision 2 manifest before retiring w030-execution. No production change or replay. |
+| Nautobot | The missing temporary checkout left one prunable registration. Its index was clean, its sole reflog commit was reachable from main and the Quadlet cache matched the main cache. A dry run named only that registration. Pruned and verified. |
+
+Caddy retains private `worktree-retirement.krxxTKlb` through owner review
+and any separately authorized evidence retirement. Each task inventory
+identifies branch, base, index, file modes and digests. In private scratch
+outside evidence, recover from the recorded base, apply `changes.patch`,
+restore the recorded untracked files and support copies and apply any
+`extra-modes.json` overrides. Compare all paths and content before use.
+The first comparison exposed the private scratch umask. Reconstructing
+with normal checkout modes and restoring recorded exceptions verified all
+three trees, including 98 changed or untracked entries. All 19 supporting
+copies matched their sources. No staged or ignored worktree changes.
+The primary checkout and index matched before and after removal, prior
+to these ledger edits. No branch or tag was deleted.
+
+The installed VS Code Git extension compares ignored roots by exact path.
+Folder scanning alone does not cover every discovery path. Preserved
+existing settings, excluded staging watcher events and disabled automatic
+worktree detection. Future temporary roots require explicit exclusions
+before creation. Interactive Source Control visibility was not observed.
+The private instruction snapshots and recovery tests passed. The installed
+skill bundles were backed up, restored in scratch and verified by content.
+No independent routing trial was performed.
+
+Workspace verification covered 12 of 14 paths and named no additional
+tests. Direct JSON checks covered the VS Code settings and installation
+manifest. Both skill validators, link checks, repository hooks, whitespace
+checks, portfolio audit and mapped-owner evidence audit passed. The
+clear-writing runbook check preserved all required literals. Git reported
+one primary checkout per workspace repository and no stale registration.

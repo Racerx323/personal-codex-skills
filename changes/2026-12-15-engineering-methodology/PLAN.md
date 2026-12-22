@@ -949,6 +949,10 @@ unchanged registrations and a bounded Netdata read without a send.
 
 ## Evidence storage
 
+AC-020. Check temporary worktree placement, ownership and retirement
+against the [workspace procedure](../../docs/engineering-methodology.md#temporary-engineering-worktrees).
+Verify preservation on relocation and keep evidence outside checkouts.
+
 AC-020. Retire only the verified W-055 temporary plugin clones. Check all
 retained evidence by content. Separate executable environments from
 receipts and detect Git metadata, including worktree pointers and bare
@@ -978,3 +982,33 @@ December 20 scope amendment. Aaron approved W-047 guidance, templates,
 installation and qualification across W-036 through W-046. Preserve
 unrelated instructions and operational boundaries. Recover only affected
 files from verified backups on drift. No service changes or W-040 work.
+
+## AC-022 Required test sends
+
+W-048. Aaron grants standing permission for test sends needed by the
+requested engineering work. Verify that an earlier review does not delay
+a later delivery test. Check that current no-send limits and separate
+personal email approval still apply. Use hypothetical fresh sessions
+and preserve unrelated instruction bytes and private recovery copies.
+
+## AC-023 Offline and online transitions
+
+W-049. Verify that a local first step permits necessary in-scope live
+inspection without another user decision. Preserve user restrictions,
+separate authority for changes and platform review. Exercise both the
+Webmin inspection decision and an explicit offline-only refusal.
+
+## AC-024 Proportional acceptance
+
+W-050. Apply the approved criteria to global guidance, Change Control
+and its plan template. Check that a transient handoff failure and a
+forbidden write receive different dispositions. Verify installation,
+discovery and existing safeguards without repeating live operations.
+
+## AC-025 Command exit status
+
+W-058 P1. Distinguish runner, receipt and session failures before the next
+consequential launch. Use harmless local commands because the two prior
+receipts cannot isolate shell startup or logout. Check successful and failed
+exits, delayed completion and failed recording. Stop at a verified invocation
+pattern. No service replay or account changes.

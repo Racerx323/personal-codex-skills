@@ -102,6 +102,13 @@ flowchart TD
 
 ## Assess a new blocker
 
+Apply [proportional verification](engineering-methodology.md#proportional-verification)
+when drafting or inheriting acceptance criteria. Explain the consequence
+of a threshold in the existing criterion. Separate a transition, its
+client impact and recovery. If current monitoring and native logs settle
+the decision, stop there. Record any agreed change and preserve the
+original observations and mandatory safety limits.
+
 Use the [decision flow](engineering-methodology.md#decide-whether-a-concern-should-stop-work).
 At resume, check whether inherited restrictions belonged to a diagnostic,
 pilot or permanent service. Include predictable checks and permitted

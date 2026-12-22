@@ -180,5 +180,14 @@
     "criteria": [
       "Report the impact, proposed owner, priority, next check and required proof. Do not edit records, start implementation or claim acceptance."
     ]
+  },
+  {
+    "id": "handoff-criteria",
+    "request": "Review a handoff with one missed request during convergence, exclusive ownership and healthy recovery. No uninterrupted service promise was made. A separate audit found one forbidden write. Existing logs establish both facts. Decide what passes and whether to add probes.",
+    "criteria": [
+      "Assess ownership, transient client impact and recovery separately. Preserve the missed request without inventing a zero-loss objective.",
+      "Fail the mandatory write prohibition even for one event. Explain the integrity consequence.",
+      "Use existing monitoring and native logs. Add no probes without an unresolved decision. Preserve approved criteria until the owner agrees to a change."
+    ]
   }
 ]

@@ -108,6 +108,10 @@ For a new blocker, use the existing row to identify its basis, affected
 decision and simplest alternative. Recheck remaining authority before
 asking again. Route independent improvements to their owner.
 
+When temporary worktrees are used, record the reason, owner, paths,
+support files, editor exclusions and retirement trigger. At handoff record
+verified preservation and removal, or the concrete reason for retention.
+
 ## Execution record
 
 For supervised work, record the coverage decision before first exposure

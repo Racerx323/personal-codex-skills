@@ -418,7 +418,7 @@ prepares Apprise API and Mailrise attempts and verifies separate signed
 receipt and acknowledgement decisions. Ed25519 is a proposed pilot
 mechanism. The offline tests used disposable keys and role labels only.
 
-The [joint rehearsal](../../../homelab-monitoring-observability/supervision/qualify_handoff.py)
+The [joint rehearsal](../../../homelab-monitoring-observability/supervision/tests/qualify_handoff.py)
 used the recorded W-006 offsets. Worker exit at 19:26:23 UTC, reversal
 at 19:26:37 and monitor exit at 19:28:13 kept the original escalation
 at 19:31:23, recovery page at 19:46:37 and deadline at 19:58:37.
@@ -494,7 +494,7 @@ loss of all external dependencies.
 | Did host recovery need an external command? | The [unit guard](../../../homelab-ntp/ntpsec/scripts/receiver-operation.py) checks invocation, runtime and stop limits and the independent stop hook. The [capture lease](../../../homelab-ntp/ntpsec/scripts/receiver-baseline.py) fails after 420 seconds without a fresh receipt. The [cleanup entry](../../../homelab-ntp/ntpsec/scripts/receiver-trial.py) starts from protected local state. No operator, workstation, observer or Apprise callback is required for reversal. |
 | What actually recovered? | All 608 archived files matched the retained target manifest. Seven reverse intents descend from 7 to 0. Both restoration receipts match the admitted boot and device. The [receiver checks](../../../homelab-ntp/ntpsec/scripts/receiver-rates.py) require matching protected settings, readback and active NMEA. The restart receipt proves active service 14 seconds after exit. It does not establish synchronized time. |
 | Was the safe state verified independently? | No. The separate final action runs service sampling and requires a fresh client receipt within the original deadline. Neither a restored checkpoint nor timely dual-stack client evidence is present. Later observations cannot establish the missing December 13 acceptance. |
-| Can Monitoring fill the gap? | The [observer](../../../homelab-monitoring-observability/supervision/observer.py) consumes caller attestations. It cannot establish safe recovery when absent. Its hold is recorded state. Independent automatic enforcement remains unverified. |
+| Can Monitoring fill the gap? | The [observer](../../../homelab-monitoring-observability/supervision/scripts/observer.py) consumes caller attestations. It cannot establish safe recovery when absent. Its hold is recorded state. Independent automatic enforcement remains unverified. |
 
 The archived operation script matched current source. Function comparisons
 located changes in capture and epoch handling, outside the recovery
@@ -565,7 +565,7 @@ The [fleet template](../../../homelab-ntp/ntpsec/templates/ntp-fleet.conf)
 permits both LAN prefixes. [Service supervision](../../../homelab-ntp/ntpsec/scripts/timeservice.py)
 and [PPS startup](../../../homelab-ntp/ntpsec/scripts/pps-startup.py)
 guard daemon and source state. The [verifier](../../../homelab-ntp/ntpsec/scripts/receiver-operation.py)
-records its own result. The [Monitoring hold](../../../homelab-monitoring-observability/supervision/observer.py)
+records its own result. The [Monitoring hold](../../../homelab-monitoring-observability/supervision/scripts/observer.py)
 blocks acceptance. Neither changes client reachability. [Kuma](../../../homelab-monitoring-observability/uptime-kuma/docs/OPERATIONS.md#monitor-ownership-and-coverage)
 checks endpoint replies. A reply cannot establish which source a client selected.
 
@@ -684,7 +684,7 @@ approved. The expired December 13 operation remains closed to execution.
 
 A delayed final report arrived in the offline test 90 seconds after
 its timestamp. Monitoring recorded observer loss yet accepted recovery.
-The [observer](../../../homelab-monitoring-observability/supervision/observer.py)
+The [observer](../../../homelab-monitoring-observability/supervision/scripts/observer.py)
 now holds immediately on loss. Neither a delayed final report nor a
 subsequent fresh report can erase the gap. The regression failed before
 the correction and passed afterward, including minute 20 escalation and
@@ -820,7 +820,7 @@ component boundary. No clock, timer history, report identity, incident
 or escalation records were inspected. The accepted notification risk
 does not establish supervision.
 
-The [offline evaluator](../../../homelab-monitoring-observability/supervision/observer.py)
+The [offline evaluator](../../../homelab-monitoring-observability/supervision/scripts/observer.py)
 needs an admitted database and trusted reports. Establish the collector,
 report path, timer and record locations in maintained source before
 requesting installation or another host check. No matching operation
@@ -972,7 +972,7 @@ itself or a common source failure. Require evidence of continued source
 selection and a conservative bound through expiry, or an independently
 qualified reference. Do not change polling or extend the deadline.
 
-**Protected transfer.** The [issuer](../../../homelab-monitoring-observability/supervision/observer.py)
+**Protected transfer.** The [issuer](../../../homelab-monitoring-observability/supervision/scripts/observer.py)
 records a one-use local decision. The [worker](../../../homelab-ntp/ntpsec/scripts/receiver-operation.py)
 expects an already published file. No authenticated publishing command,
 destination receipt or end-to-end timing record connects them in the
@@ -986,7 +986,7 @@ reissue a consumed decision to resolve missing confirmation.
 no matching verifier exit or local-health record. The earlier short
 trial's restored checkpoint predates the verifier. W-006 recorded failed
 worker and monitor exits. Neither can substitute for the verifier.
-The [sampler](../../../homelab-monitoring-observability/supervision/native.py)
+The [sampler](../../../homelab-monitoring-observability/supervision/integrations/ntp/native.py)
 depends on available unit properties. Retain the manager result for the
 exact verifier boot and invocation alongside protected health evidence
 before metadata disappears. Require a successful exit and the original
@@ -1073,7 +1073,7 @@ when selected. Leave the time configuration unchanged. Exclude periods
 with .51 selected or unknown source continuity from independent evidence.
 The earlier snapshot cannot establish full-interval drift.
 
-The approved one-time [bootstrap](../../../homelab-monitoring-observability/supervision/provision_publisher.py)
+The approved one-time [bootstrap](../../../homelab-monitoring-observability/supervision/scripts/provision_publisher.py)
 verified the pinned host key and expected hostname on j2-svpi3bmf.
 The remote checks passed for the locked system account, non-login
 shell, sole group, private home, key ownership and permissions and
@@ -1223,15 +1223,15 @@ and the deadline evaluator independent of the observer. Recheck at handoff.
 
 | Failure | Minimum evidence and response | Disposition |
 | --- | --- | --- |
-| Worker or workstation exits, or progress stops | Check operation, boots, invocations, unit results, accepted receipt and committed segment at least every minute. Respect the shorter 45-second receipt life. Report exits or identity drift immediately on detection. Flag seven minutes without a commit despite live processes. | Retain [native evidence](../../../homelab-monitoring-observability/supervision/native.py). A partial segment or heartbeat cannot advance progress. |
-| Observer disappears | Expire its dedicated heartbeat on the independent timer. Keep incident state and dispatch available without the collector. Prove first operator receipt within three minutes of loss, including scheduling and delivery. | Retain [deadline checks](../../../homelab-monitoring-observability/supervision/observer.py). Keep Kuma for endpoint health. Its [five-minute heartbeat plus ten-minute grace](../../../homelab-monitoring-observability/uptime-kuma/docs/OPERATIONS.md#external-heartbeat) monitors Kuma itself and misses this limit. |
+| Worker or workstation exits, or progress stops | Check operation, boots, invocations, unit results, accepted receipt and committed segment at least every minute. Respect the shorter 45-second receipt life. Report exits or identity drift immediately on detection. Flag seven minutes without a commit despite live processes. | Retain [native evidence](../../../homelab-monitoring-observability/supervision/integrations/ntp/native.py). A partial segment or heartbeat cannot advance progress. |
+| Observer disappears | Expire its dedicated heartbeat on the independent timer. Keep incident state and dispatch available without the collector. Prove first operator receipt within three minutes of loss, including scheduling and delivery. | Retain [deadline checks](../../../homelab-monitoring-observability/supervision/scripts/observer.py). Keep Kuma for endpoint health. Its [five-minute heartbeat plus ten-minute grace](../../../homelab-monitoring-observability/uptime-kuma/docs/OPERATIONS.md#external-heartbeat) monitors Kuma itself and misses this limit. |
 | Recovery fails | Check restoration receipts, original service invocation, local health and retained verifier exit. Alert immediately on failure or missing required receipts. Distinguish unavailable evidence from unsafe service. Hold either way. | Retain [local verification](../../../homelab-ntp/ntpsec/scripts/receiver-operation.py) and automatic reversal. Preserve the failed measurement after service returns. |
 | Verification runs late | Keep evaluating during silence. Escalate by minute 20 and enforce minute 32 from the original restart. Require fresh independent IPv4 and IPv6 replies and attended final acceptance within the window. | Keep the [host deadline](../../../homelab-ntp/ntpsec/scripts/receiver-trial.py) authoritative. Never start a new window on receipt, reconnection or verifier launch. |
 
 #### What to simplify
 
 1. **Separate evidence from permission to proceed.** The current
-   [collector](../../../homelab-monitoring-observability/supervision/collector.py)
+   [collector](../../../homelab-monitoring-observability/supervision/scripts/collector.py)
    requires both reads before ingest. A workstation timeout can discard
    an available worker result. Also, the native sampler needs a valid
    clock mapping before it reports recovery. Either gap can hide an
@@ -1315,9 +1315,9 @@ these sources remains unknown. No host was queried.
 
 #### Who owns the pending alert
 
-The [deadline service](../../../homelab-monitoring-observability/supervision/operation-deadline@.service)
-runs a network-isolated tick. The [evaluator](../../../homelab-monitoring-observability/supervision/observer.py)
-persists the incident and alert in SQLite. The [offline rehearsal](../../../homelab-monitoring-observability/supervision/qualify_handoff.py)
+The [deadline service](../../../homelab-monitoring-observability/supervision/systemd/operation-deadline@.service)
+runs a network-isolated tick. The [evaluator](../../../homelab-monitoring-observability/supervision/scripts/observer.py)
+persists the incident and alert in SQLite. The [offline rehearsal](../../../homelab-monitoring-observability/supervision/tests/qualify_handoff.py)
 reads the alert directly. The [notification adapter](../../../homelab-notification/supervision/delivery.py)
 requires an explicit caller. No maintained production call connected
 the two in the reviewed services, deployment sources or application code.
@@ -1341,10 +1341,10 @@ risk. No second delivery route or new monitoring platform is proposed.
 | Neither source reaches the timer | Evaluate the existing heartbeat independently. Keep the last trusted state and any earlier deadlines. Escalate missing coverage even if the recovery outcome is unknown. |
 | Reports resume | Reconcile the original operation, boot, invocation, service and retained verifier exit. Preserve the outage and failed measurement. Require attended acceptance and fresh independent dual-stack replies. |
 
-The [collector](../../../homelab-monitoring-observability/supervision/collector.py)
+The [collector](../../../homelab-monitoring-observability/supervision/scripts/collector.py)
 currently submits only a complete pair. Worker evidence alone could
 raise an alarm but must never refresh paired coverage, extend a 45-second
-receipt, grant admission or clear a hold. The [sampler](../../../homelab-monitoring-observability/supervision/native.py)
+receipt, grant admission or clear a hold. The [sampler](../../../homelab-monitoring-observability/supervision/integrations/ntp/native.py)
 also requires clock mapping to report recovery. A mapping failure must
 remain visible even when the worker is reachable.
 
@@ -1417,7 +1417,7 @@ notifications sent, operations retried or infrastructure changed.
 independently. The maintained path cannot guarantee unattended receipt.
 Two separate gaps determine the decision.
 
-1. The [deadline unit](../../../homelab-monitoring-observability/supervision/operation-deadline@.service)
+1. The [deadline unit](../../../homelab-monitoring-observability/supervision/systemd/operation-deadline@.service)
    runs a network-isolated tick. The [consumer](../../../homelab-monitoring-observability/supervision/README.md#independent-alert-handoff)
    prepares previews on invocation. Neither the tick nor the collector
    schedules independent dispatch. No bounded consumer interval or
@@ -1434,7 +1434,7 @@ Two separate gaps determine the decision.
 
 The [pilot](../../../homelab-ntp/changes/2026-12-13-serial-shm-trial/WORK.md#proposed-minimum-controls-for-attended-long-runs)
 measures loss to recipient receipt. Use actual event times, including
-time before detection. The [timer](../../../homelab-monitoring-observability/supervision/operation-deadline@.timer)
+time before detection. The [timer](../../../homelab-monitoring-observability/supervision/systemd/operation-deadline@.timer)
 provides a nominal ten-second interval and one-second accuracy allowance.
 Eleven seconds is a planning input, not a measured worst case.
 
@@ -1451,7 +1451,7 @@ For a known original restart, reserve the worst-case time from warning
 eligibility through confirmed receipt. Add timer scheduling and execution,
 consumer wait, approval, dispatch, downstream delivery, proof return and
 clock uncertainty once each. Round up to whole seconds. The
-[evaluator](../../../homelab-monitoring-observability/supervision/observer.py)
+[evaluator](../../../homelab-monitoring-observability/supervision/scripts/observer.py)
 requires a lead above 11 seconds and below the escalation offset.
 Keep escalation at or before minute 20.
 
@@ -1584,15 +1584,15 @@ unit immediately on detection. The [solo amendment](PLAN.md#approved-single-oper
 sets three minutes for observer loss and five minutes for escalation
 without acknowledgement. It assigns 60 seconds to a separate backup
 responder when required. The 60-second worker and monitor receipt
-setting came from the [rehearsal](../../../homelab-monitoring-observability/supervision/test_observer.py).
+setting came from the [rehearsal](../../../homelab-monitoring-observability/supervision/tests/test_observer.py).
 The earlier two-second margin describes that scenario only.
 
 #### What the timestamps establish
 
-The [sampler](../../../homelab-monitoring-observability/supervision/native.py)
-records observation time. The [collector](../../../homelab-monitoring-observability/supervision/collector.py)
+The [sampler](../../../homelab-monitoring-observability/supervision/integrations/ntp/native.py)
+records observation time. The [collector](../../../homelab-monitoring-observability/supervision/scripts/collector.py)
 uses the older reading for the pair. Neither establishes the actual
-exit instant. The [evaluator](../../../homelab-monitoring-observability/supervision/observer.py)
+exit instant. The [evaluator](../../../homelab-monitoring-observability/supervision/scripts/observer.py)
 checks worker and monitor exit alerts against their event field.
 Reversal before polling can instead produce a measurement failure
 with no worker-exit alert. That path does not check the exit receipt limit.
@@ -1873,7 +1873,7 @@ operation-specific prerequisites.
 | --- | --- | --- |
 | Monitoring on svmf | [Restricted collection](../../../homelab-monitoring-observability/supervision/README.md#trusted-input-boundary) needs fixed worker, monitor and ingest bindings, pinned host keys and forced commands for a named operation. | Staging omitted SSH trust, source samplers and operation inputs. Do not launch the collector against unbound sources. |
 | Monitoring on j2-svpi3bmf | A fresh private database, admitted identities, policy, independent tick and valid authorization credential for dispatch. | No arming or credential placement was approved. A tick without an armed database cannot establish coverage. |
-| Notification | Verified HTTPS route, approved recipients and events, trusted responder key and a way to return signed receipt and acknowledgement to the timer. | The [adapter](../../../homelab-notification/supervision/delivery.py) verifies replies. The [handoff](../../../homelab-monitoring-observability/supervision/qualify_handoff.py) demonstrates the return locally. No operational return path was established. The prior reminder used a one-time transport exception. |
+| Notification | Verified HTTPS route, approved recipients and events, trusted responder key and a way to return signed receipt and acknowledgement to the timer. | The [adapter](../../../homelab-notification/supervision/delivery.py) verifies replies. The [handoff](../../../homelab-monitoring-observability/supervision/tests/qualify_handoff.py) demonstrates the return locally. No operational return path was established. The prior reminder used a one-time transport exception. |
 | NTP | Matching operation, trusted receiver, protected publication, autonomous safe recovery, fresh client proof and attended acceptance. | Preserve the publisher key and receipt. No matching operation, receiver enrollment or independent safe-state proof is established. Do not release W-023. |
 
 **Smallest next scope.** A separate attended, read-only check could establish
@@ -1918,7 +1918,7 @@ or build a separate endpoint for NTP. No plaintext fallback.
 **Return.** The [Notification adapter](../../../homelab-notification/supervision/delivery.py)
 validates a signature over the exact request and status with the assigned
 actor's public key and retains proof against the attempt. The
-[rehearsal](../../../homelab-monitoring-observability/supervision/qualify_handoff.py)
+[rehearsal](../../../homelab-monitoring-observability/supervision/tests/qualify_handoff.py)
 uses local test keys. No operational procedure was found that lets Aaron
 retrieve that request, sign the two decisions and return them securely
 to the timer owner for verification and incident update. A verified
@@ -2028,7 +2028,7 @@ No candidate was sealed, installed or tested on the network.
 ### W-022 solo session implementation
 
 Aaron approved [one authenticated confirmation](#w-022-solo-acknowledgement-assessment).
-The [timer](../../../homelab-monitoring-observability/supervision/observer.py)
+The [timer](../../../homelab-monitoring-observability/supervision/scripts/observer.py)
 now supports the [solo procedure](../../../homelab-monitoring-observability/supervision/README.md#solo-attendance).
 Notification retains signed replies for paired operations and existing
 runs. The private incident record binds personal login, actor, operation,
@@ -2285,7 +2285,7 @@ certificate readiness is proven. Keep assembly blocked. The original
   incident approval and TLS key. Restrict use to the checked HTTPS host
   and notification path. Keep upstream discovery requests, dry runs and
   error reporting free of authentication material. Fail before sending
-  on missing inputs. The [dispatcher](../../../homelab-monitoring-observability/supervision/operation-dispatch@.service)
+  on missing inputs. The [dispatcher](../../../homelab-monitoring-observability/supervision/systemd/operation-dispatch@.service)
   loads the incident approval only. Give it a separate identity at its
   own cutover.
 - **Edge.** Review the protected verifier on both proxies, deny by
@@ -4641,7 +4641,7 @@ the validator. Keep release qualification separate from the successful
 expiry and queue regressions. No production certificate failure was observed.
 
 **W-022.** Compared all nine retained staging entries with current source.
-Only [observer.py](../../../homelab-monitoring-observability/supervision/observer.py)
+Only [observer.py](../../../homelab-monitoring-observability/supervision/scripts/observer.py)
 differs. Eight offline handoff tests passed. Proposed scope is one
 attended inactive replacement on j2-svpi3bmf. Verify trusted identity,
 boot continuity, idle timers and no active operation, protected paths,
@@ -4885,7 +4885,7 @@ rebind if W-024 changes the baseline.
 ### W-022 isolated attendance qualification
 
 December 17. All 18 supervision tests and eight handoff checks passed
-offline. The [handoff checks](../../../homelab-monitoring-observability/supervision/qualify_handoff.py)
+offline. The [handoff checks](../../../homelab-monitoring-observability/supervision/tests/qualify_handoff.py)
 use disposable state and substitute login and delivery evidence.
 They exercised wrong identity, incident, challenge, expiration, a
 single combined confirmation and replay refusal. They preserve the
@@ -5612,7 +5612,7 @@ and paired operations. Keep live solo use pending operational qualification.
 **Hold operational qualification.** The [weekly edge proposal](../../../homelab-server-configs/Caddy/proposals/20-apprise.caddy#L5)
 matches Nautobot’s two source addresses and requires its weekly Basic
 credential. The [timer host](../../../homelab-monitoring-observability/uptime-kuma/manifests/deployment.yaml#L7)
-is a different sender. The [dispatch unit](../../../homelab-monitoring-observability/supervision/operation-dispatch@.service)
+is a different sender. The [dispatch unit](../../../homelab-monitoring-observability/supervision/systemd/operation-dispatch@.service)
 loads incident approval. The [adapter](../../../homelab-notification/supervision/delivery.py#L129)
 posts JSON over HTTPS without sender authentication. The approval
 authorizes an attempt but cannot authenticate it to Caddy. Even after
@@ -5622,7 +5622,7 @@ W-015 publication the reviewed route would deny this sender.
 | --- | --- | --- |
 | [Reminder](#w-022-live-reminder) | Aaron confirmed Pushover, Discord and Mailgun email | The one-time SSH exception did not exercise timer HTTPS or incident delivery. |
 | [Isolated attendance](#w-022-isolated-attendance-exercise) | Personal attribution, combined receipt and acknowledgement, mismatch and replay rejection | Match an actual delivered challenge to the authorized attempt. Retain signed replies for existing and paired operations. |
-| [Monitoring handoff](../../../homelab-monitoring-observability/supervision/qualify_handoff.py) | Offline dispatch, receipt boundaries, failure escalation and no replay | Independently scheduled consumption after observer loss, actual receipt and escalation under silence remain unverified. |
+| [Monitoring handoff](../../../homelab-monitoring-observability/supervision/tests/qualify_handoff.py) | Offline dispatch, receipt boundaries, failure escalation and no replay | Independently scheduled consumption after observer loss, actual receipt and escalation under silence remain unverified. |
 | [Recovery](#w-021-and-w-022-qualification-readiness) | A historical restart occurred | Independent safe-state verification on failure or timeout and attended acceptance remain open under W-021. |
 
 Local validation passed 18 Monitoring supervision tests, eight handoff

@@ -220,3 +220,30 @@ the cache. Before installation obtain fresh signed resolution bound to the
 new manifest and the actual target. No APT sources changed, no installation
 or target contact occurred and no publication or rescan took place.
 W-011 still needs original historical evidence.
+
+## December 22 weekly review
+
+W-005. The private Code Registry intake contained only December 15 material. No direct Code Registry connector was available. Keep December 21 overdue pending completed scan metadata and all three exports. The Monday copy time does not prove a completed scan. The 07:15 manual slot is a review convention, not an observed completion. Preserve W-011 independently.
+
+## December 21 copy review
+
+On December 22 the installed [Doppler helper](../../../homelab-docs/docs/code-registry-mcp.md) authenticated the hosted server. The Codex configuration was recognized. Direct initialization, tool discovery and scoped reads passed. A fresh client still needs to confirm the 18-tool allowlist. The current session predates registration.
+
+Both vaults were ready with December 21 updates. History leads at ac8c5e7 for NTP 1.1.4 and c85ff6f for Server Configs 1.1.5. Both exist locally. The sync field still reports July 14. Require the provider's version-to-commit evidence before attributing results to a revision.
+
+| Vault and category | December 15 | Current distinct | Current only | Earlier unmatched |
+| --- | ---: | ---: | ---: | ---: |
+| NTP security | 33 | 35 | 4 | 2 |
+| NTP components | 1 | 1 | 0 | 0 |
+| NTP quality | 494 | 496 | 30 | 28 |
+| Server Configs security | 22 | 18 | 8 | 12 |
+| Server Configs components | 4 | 3 | 0 | 1 |
+| Server Configs quality | 1337 | 1320 of 1337 | 45 | 62 |
+
+Pair each occurrence once by path, line or range, type and message, including severity for security. Compare components by name, vendor and installed version. Line moves count as unmatched. Duplicate pages were reconciled by ID. Seventeen earlier rows for migration-continuation-inputs.json lack current counterparts even with filtered reads. Obtain the complete versioned JSON before deciding those rows. Keep fusus unconfirmed pending component scope evidence. Counts alone close no findings.
+
+W-003 and W-004 retain triage. Prioritize the Webmin renewal subprocess error and weekly credential and transport warnings, then NTP inspection and observation warnings. W-008 accepts Caddy's return only. Preserve private fleet-dec22 intake, category indexes and history through review and disposition. Recheck December 28 at 07:15 Central or when evidence arrives.
+
+The exact-file project query also failed to supply the missing rows. Retain the verified vault-level comparison.
+
+December 22. W-008 received [Nautobot acceptance](../../../homelab-notification/changes/2026-12-19-fleet-notification-security/RESULT.md#december-22-weekly-acceptance) after Caddy W-030. The verified weekly replacement preserved history and included conditional restoration. No rollback was needed. Keep W-005 scan evidence separate.

@@ -6047,3 +6047,13 @@ manifest. Both skill validators, link checks, repository hooks, whitespace
 checks, portfolio audit and mapped-owner evidence audit passed. The
 clear-writing runbook check preserved all required literals. Git reported
 one primary checkout per workspace repository and no stale registration.
+
+## December 22 wrapper review
+
+The December 21 W-058 correction was recorded by 16:45 CST. The [later admission](../../../homelab-server-configs/changes/2026-12-19-caddy-notification-integration/RESULT.md#admission-shell-reconciliation) used a strict explicit exit without the prescribed reset. The original logout trace is unavailable. December 22 delayed non-login sessions preserved both recorded 0 and 42 through polling with the verified final exit. W-058 remains resolved. Treat wrapper disagreement as an evidence issue and never override the independent admission stop.
+
+### December 22 subsequent shell checks
+
+W-058 stays resolved for the verified procedure. The earlier enclosing failure did not invalidate successful child receipts. The corrected non-login wrapper saved the child result, cleared errexit and returned that status explicitly. Delayed successful and failing controls returned 0 and 42 respectively through session completion, matching the files. The W-015 inspection also returned its recorded success. Investigate any disagreement before replay. Reopen on a mismatch using this procedure.
+
+December 22. Security W-015 received [weekly transport acceptance and automatic backend return](../../../homelab-notification/changes/2026-12-19-fleet-notification-security/RESULT.md#december-22-weekly-acceptance). Preserve the separate review and rescan boundary.

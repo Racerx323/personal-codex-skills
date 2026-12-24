@@ -2,6 +2,8 @@
 
 ## Current position
 
+December 24. W-059 installed and checked. W-015 remains open.
+
 December 22. W-058 remains resolved. W-024 returned the post-boot warning evidence.
 
 December 21 CST. [W-058 resolved](RESULT.md#ac-025-command-exit-status) for the assessed shell path. W-050 installed proportional acceptance guidance. W-049 verified transitions between local and live work. W-048 verified standing test authorization. W-039 verified [worktree retirement](RESULT.md#ac-020-worktree-retirement) and updated both installed skills. W-014 reviewed
@@ -46,6 +48,7 @@ No cleanup or reboot is authorized. Follow the receiving records below.
 | W-019 | AC-013 | Resolved | Remove only unused exact server exceptions. Removed twelve after default and all-ref history scans. Preserved multiline matches. [Evidence](RESULT.md#w-015-security-review). |
 | W-020 | AC-014 | Resolved | [Installation, verified backups, snapshots and three behavioral trials](RESULT.md#ac-014-installation-and-handoff). |
 | W-050 | AC-024 | Resolved | Skills installed [proportional acceptance](RESULT.md#ac-024-proportional-acceptance). Review if an unsupported threshold blocks work again. |
+| W-059 | AC-026 | Resolved | P1. [Review repairs](RESULT.md#ac-026-portfolio-review-repairs) and installed guidance verified. |
 | W-058 | AC-025 | Resolved | P1. Workspace tooling reproduced the logout failure. Use the [tested launch checks](RESULT.md#launch-and-reconciliation) before reuse. [December 22 reconciliation](RESULT.md#december-22-wrapper-review) found the wrapper omitted the correction. Reopen if the verified procedure disagrees. |
 | W-049 | AC-023 | Resolved | Skills verified [offline and online transitions](RESULT.md#ac-023-offline-and-online-transitions) in two fresh sessions. Recheck on scope drift. |
 | W-048 | AC-022 | Resolved | Skills installed [required test authorization](RESULT.md#ac-022-required-test-sends) and checked both decisions. Recheck on policy drift. |
@@ -72,7 +75,7 @@ AC-015 now belongs to Notification. It does not gate the NTP pilot.
 | W-022 | AC-014 | [Incident delivery](../../../homelab-notification/changes/2026-12-19-fleet-notification-security/WORK.md#tasks-and-findings) | Controlled solo delivery passed. Requalify changed routes and any required backup responder before use. |
 | W-023 | AC-014 | [NTP pilot](../../../homelab-ntp/changes/2026-12-13-serial-shm-trial/WORK.md#w-023-pilot-acceptance) | Paused. NTP owns independent recovery and client safety. AC-014 remains open pending return. Passive W-018 is independent. |
 | W-024 | AC-013 | [Proxy timer persistence](../../../homelab-server-configs/changes/2026-12-19-caddy-notification-integration/WORK.md#tasks-and-findings) | Required for W-015 closure |
-| W-025 | AC-013 | [Provider research](../../../homelab-docs/docs/ssls-wildcard-renewal-review.md#w-025-disposition) | Decision before renewal |
+| W-025 | AC-013 | [Provider research](../../../homelab-docs/docs/ssls-wildcard-renewal-review.md#w-025-disposition) | Qualification approved. Verify provider terms and DNS scope by January 4. |
 | W-026 | AC-013 | [Backend reboot](../../../homelab-notification/changes/2026-12-19-fleet-notification-security/WORK.md#tasks-and-findings) | Startup failed initially. Automatic return passed on the second boot. |
 | W-027 | AC-013 | [Empty auth file](../../../homelab-notification/changes/2026-12-19-fleet-notification-security/WORK.md#tasks-and-findings) | Verified absent before reboot. Closed. |
 | W-028 | AC-014 | [Reminder retirement](../../../homelab-notification/changes/2026-12-19-fleet-notification-security/WORK.md#tasks-and-findings) | Verified retirement or retention |

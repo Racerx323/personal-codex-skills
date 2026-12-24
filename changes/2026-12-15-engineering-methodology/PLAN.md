@@ -1012,3 +1012,10 @@ consequential launch. Use harmless local commands because the two prior
 receipts cannot isolate shell startup or logout. Check successful and failed
 exits, delayed completion and failed recording. Stop at a verified invocation
 pattern. No service replay or account changes.
+
+## AC-026 Portfolio review repairs
+
+W-059. Compare the fleet summary to owner evidence and reconcile eligible
+manual reminders in the same review. Exercise a stale summary with a clean
+audit, a verified reminder and an explicit read-only exception. Check the
+installed policy, skill and affected portfolio views before closing.

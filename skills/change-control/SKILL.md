@@ -1,6 +1,6 @@
 ---
 name: change-control
-description: Maintain a plan, work ledger, and result for substantial projects, maintenance, new deployments, and version migrations, including resumed work. Exclude standalone routine fixes, assessments, and review-only requests unless explicitly invoked.
+description: Maintain a plan, work ledger, and result for substantial projects, maintenance, new deployments, and version migrations, including resumed work. Use for engineering portfolio reviews and reconciliation. Exclude other standalone routine fixes and assessments unless explicitly invoked.
 ---
 
 # Change control
@@ -185,6 +185,22 @@ unrecorded finding. A secondary action need only be reachable in the
 ledger. No extra register, reminder or project per observation. If edits
 are prohibited, report missing actions and proposed owners without writing.
 Preserve all separate implementation, access and send limits.
+
+### Repair the engineering portfolio during review
+
+For a portfolio review, reconcile records by default. Respect an explicit
+read-only scope, including audits that prohibit edits. Compare summary
+claims with the latest owner result and decision, even when the audit passes.
+Fix confirmed discrepancies immediately in the owner, index and affected
+handoffs. Preserve history. Link to the owner instead of copying changing
+status. Record new findings with an owner and a check for closure.
+
+Run the portfolio audit and inspect next actions, blockers, decisions,
+overdue reviews and reminders. Resolve eligible manual gaps through the
+existing protected procedure only within standing authority. Verify the
+saved occurrence before updating the owner. Keep intentional manual checks
+and uncertain records intact. Rerun affected views and report what changed,
+verification and unresolved items. Never infer approval to change a service.
 
 ### Check fresh installation before resolving a finding
 

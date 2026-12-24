@@ -247,3 +247,9 @@ W-003 and W-004 retain triage. Prioritize the Webmin renewal subprocess error an
 The exact-file project query also failed to supply the missing rows. Retain the verified vault-level comparison.
 
 December 22. W-008 received [Nautobot acceptance](../../../homelab-notification/changes/2026-12-19-fleet-notification-security/RESULT.md#december-22-weekly-acceptance) after Caddy W-030. The verified weekly replacement preserved history and included conditional restoration. No rollback was needed. Keep W-005 scan evidence separate.
+
+## December 28 review reminder
+
+December 24. Verified the December 28 07:15 CST occurrence. The reviewer
+retains portfolio-20261224-review W-005 privately through receipt and
+retirement. Review the Monday exports even if the reminder fails.

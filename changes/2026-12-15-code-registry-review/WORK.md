@@ -2,7 +2,7 @@
 
 ## Current position
 
-December 22. The Monday copy is a manual review. No intervention window applies.
+December 24. The Monday copy requires human review. The December 28 check-in is verified. No intervention window applies.
 
 December 22. [W-005 comparison](RESULT.md#december-21-copy-review) found incomplete occurrence coverage and conflicting synchronization metadata. The read-only MCP connection works.
 
@@ -54,7 +54,7 @@ authority carries forward from a dated record.
       "task": "W-005",
       "due": "2026-12-28",
       "resume": "2026-12-28T07:15-06:00",
-      "reminder": "manual",
+      "reminder": "verified",
       "kind": "review",
       "owner": "Code Registry reviewer",
       "step": "Recheck the outstanding December 21 gaps and next Monday copy. Compare all categories separately. No console required.",

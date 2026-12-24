@@ -55,27 +55,28 @@ For drafting, editing, rewriting, proofreading or identifying formulaic prose,
 load and apply `clear-writing` before composing, including short requests.
 Exclude code-only tasks and ordinary conversation.
 
-Load and apply `change-control` for substantial maintenance, new deployments,
-commissioning, migrations and resumed tracked work. Exclude standalone routine
-fixes, assessments and read-only reviews unless explicitly invoked. Read the
-existing plan and ledger first. Reuse equivalent records. Record actionable
-findings promptly, refresh current position and next action together, and
-reconcile acceptance before closure. Use the result for deliverables and
-evidence. Preserve read-only scope and do not create parallel records.
+Use `change-control` for substantial maintenance, deployment, commissioning,
+migration, resumed work and portfolio reviews. Exclude other standalone
+fixes and assessments unless invoked. Read and reuse the plan and ledger.
+Update current position and next action together. Keep deliverables and
+evidence in the result. Reconcile acceptance before closure.
 
 ### Reconcile findings
 
-Within authorized tracked work, record actionable findings as they arise.
-Reuse the owning task for the same outcome. Split independent closure
-conditions. Give each an owner, priority, consequence, next check and
-evidence needed. Link transfers both ways and state what blocks acceptance.
+Portfolio reviews include immediate repair of verified record drift.
+Compare summaries, decisions and reminders with owner evidence. Follow
+existing reminder authority. Recheck views and report repairs and gaps.
+Explicit read-only limits prohibit edits and scheduling.
 
-Before reporting an assessment complete, handing off or closing, compare
-findings, failed checks, evidence gaps and user corrections with the ledger.
-Resolve omissions, consolidate overlaps without losing sources and verify
-fleet actions are discoverable from the portfolio. Explain dispositions.
-Report gaps if edits are out of scope. Recording work grants no authority
-to implement it, change acceptance criteria or perform live operations.
+Record findings promptly within scope. Reuse owning tasks, split independent
+outcomes, link transfers both ways and state acceptance blockers. Give each
+an owner, priority, consequence, next check and required evidence.
+
+Before handoff or closure reconcile findings, failures, evidence gaps and
+user corrections with the ledger. Merge overlaps preserving sources.
+Verify fleet actions are discoverable. Explain dispositions and report
+out-of-scope gaps. Records grant no implementation, acceptance change
+or live authority.
 
 ## Work intake and lifecycle
 

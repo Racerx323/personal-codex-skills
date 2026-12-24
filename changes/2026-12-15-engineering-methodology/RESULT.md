@@ -2210,6 +2210,12 @@ only the sidecar around the directory exchange.
 
 ### W-025 provider review
 
+December 24. Aaron confirmed ACME availability on the active wildcard
+order. The [assessment](../../../homelab-docs/docs/ssls-wildcard-renewal-review.md#december-24-assessment)
+records approved qualification, client source checks and outstanding DNS authority.
+Fees, binding, unattended renewal and distribution remain unverified.
+Review January 4 and retain manual reissue until an alternative passes.
+
 Aaron owns the [SSLs.com research checklist](../../../homelab-docs/docs/ssls-wildcard-renewal-review.md).
 Review before the next reactivation or plan renewal, whichever comes
 first. Keep manual renewal in force. Record the dated provider evidence,
@@ -6057,3 +6063,18 @@ The December 21 W-058 correction was recorded by 16:45 CST. The [later admission
 W-058 stays resolved for the verified procedure. The earlier enclosing failure did not invalidate successful child receipts. The corrected non-login wrapper saved the child result, cleared errexit and returned that status explicitly. Delayed successful and failing controls returned 0 and 42 respectively through session completion, matching the files. The W-015 inspection also returned its recorded success. Investigate any disagreement before replay. Reopen on a mismatch using this procedure.
 
 December 22. Security W-015 received [weekly transport acceptance and automatic backend return](../../../homelab-notification/changes/2026-12-19-fleet-notification-security/RESULT.md#december-22-weekly-acceptance). Preserve the separate review and rescan boundary.
+
+## AC-026 Portfolio review repairs
+
+December 24. The structured audit missed an outdated Kuma handoff. The
+portfolio now points to the accepted checker. Two eligible manual reviews
+had no matching reminder. Verified ownership, capacity, destinations, saved
+definitions and exact occurrences before updating their records. Preserve
+receipt references in each ledger. Explicit read-only reviews report
+discrepancies without edits or sends. No deployment authority follows.
+
+Installed the revised skill and global block after comparing both previous
+copies with their owners. The initial comparison flagged the proposed
+template change. Both snapshots now verify. A new Codex process loaded
+the repair rule once alongside workspace guidance. The skill validator
+passed. The read-only branch received author review only.

@@ -207,31 +207,26 @@
       "qualification": "evals/codebase-memory/qualification.json"
     },
     "change-control": {
-      "observation_date": "2026-12-21",
+      "observation_date": "2026-12-24",
       "source_directory": "skills/change-control",
       "installed_directory": "$HOME/.agents/skills/change-control",
-      "source_base_commit": "7835fc17f7d6c94ef33490f4d00eafcd9b411874",
-      "source_state": "Reviewed working tree with temporary checkout lifecycle and retirement guidance.",
+      "source_base_commit": "8d78a38c8d3d5dd74c8ff3c46a303918c241817d",
+      "source_state": "Reviewed working tree with portfolio repair during review.",
       "source_matches_installed": true,
       "files": {
-        "SKILL.md": "01e3338a7e4a03ba24c85b6e624cbfc39cf3334be00599e5073036930ccfe4a9",
+        "SKILL.md": "4f972f1e8299bd3783f010a9db0f9bd9e8250473f8b8ef8136f33469e58b1d3c",
         "assets/RESULT.md": "da7a7399f95da3880b76aa8e5009bd3cad7f222a4a8151e33167dbc07e99252d",
         "assets/PLAN.md": "1e8252c3838f1b9adb0fc127715b2dfd0b71c8b0b4141c7ec2c8ce4831cf1c1e",
         "assets/WORK.md": "42c4e6e846f00af6785a06cf77ebd3477b48da6f2005dea11c904a2d715df64b"
       },
-      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/worktree-retirement-ri41_0d9/change-control",
+      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/portfolio-review-20261224/change-control",
       "backup_verified": true,
       "prior_installation": "Full bundle verified against prior manifest.",
-      "rollback_rehearsal": "Verified prior, candidate and restored file sets by digest in disposable scratch.",
+      "rollback_rehearsal": "Previous bundle verified by content. No rollback performed.",
       "workspace_routing_file": "$HOME/code/AGENTS.md",
-      "workspace_routing_before_sha256": "4b23eb989726d310058c580e5d06319cd542f7c19150d6e8fb661f4ed6eda502",
+      "workspace_routing_before_sha256": "376ddc0679770907d646f3e170ed1b40a65818c7683cdd4442ea0deb7d450fb3",
       "workspace_routing_after_sha256": "376ddc0679770907d646f3e170ed1b40a65818c7683cdd4442ea0deb7d450fb3",
-      "discovery": {
-        "client": "Ubuntu/WSL fresh Codex app-server",
-        "version": "codex-cli 0.179.0",
-        "enabled": true,
-        "observed_reads": "W-050 fresh discovery found one enabled copy in Skills and Server Configs. No model read trial."
-      },
+      "discovery": "Fresh Codex prompt includes the revised methodology once and workspace instructions.",
       "qualification": "evals/change-control/qualification.md"
     },
     "project-cleanup-audit": {

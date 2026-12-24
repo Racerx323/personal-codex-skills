@@ -182,3 +182,12 @@ dependency did not require retaining inactive checkout files. Unverified
 changes or active use would require preservation and a named handoff.
 Read-only audits report findings without removal. This was an author
 walkthrough with separately authorized cleanup, not a model routing test.
+
+## December 24 portfolio review
+
+Author walkthrough of repair-portfolio-during-review. The audit was clean
+while the Kuma summary still requested activation. Replaced that instruction
+with the owner result. Both manual reviews had unused IDs. After scheduler
+and occurrence checks the reminder view returned no gaps. Explicit read-only
+scope would retain both records and report discrepancies. This branch was
+reviewed against the instructions only. No independent routing test ran.

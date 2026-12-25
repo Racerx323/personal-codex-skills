@@ -14,7 +14,7 @@ December 22. [W-005 comparison](RESULT.md#december-21-copy-review) found incompl
 
 ## Next action
 
-W-013. [All six refreshed](RESULT.md#six-repository-refresh). Keep all vaults active. Verify measured savings after Server Configs consolidation. No exclusion credit assumed.
+W-013. Use the [24-hour manual sync schedule](RESULT.md#manual-sync-schedule). Both reductions await replacement. Keep all vaults active and verify charged usage. No exclusion credit assumed.
 
 ## Tasks and findings
 

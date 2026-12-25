@@ -297,7 +297,7 @@ December 28 even if evaluations are late. No purchase or vault change.
 
 ## W-013 capacity decision and manual sync
 
-Use the [six repository refresh](#six-repository-refresh) for the current
+Use the [manual sync schedule](#manual-sync-schedule) for the current
 position. There is no documented exclusion capability in the available
 evidence. Do not rely on filters to meet the deadline.
 
@@ -315,7 +315,7 @@ unknown content until each path is mapped. Never exclude the whole class.
 
 1. Before the December 28 review Aaron should verify the actual billing
    metric and cutoff timezone.
-   Request a grace period if measurement cannot finish before December 29.
+   The owner has ruled out extensions and plan changes.
 2. Inventory prose-only paths first. To target 285,000 after full PDF
    credit, find 62,479 further billable lines. NTP, Server Configs,
    Monitoring and Skills together have 69,397 Text lines. Even full
@@ -433,3 +433,20 @@ now has a heading index to that exact revision. Preserve the active
 security review and owner decisions. Compare completed assessments
 after publication. The limit remains at risk until charged usage drops
 below 300,000. Recheck December 28 without assuming an extension.
+
+## Manual sync schedule
+
+Aaron confirmed a rolling 24-hour limit per repository. Batch validated
+changes into one sync per eligible vault. Do not infer eligibility from
+the last update, commit time, midnight or Monday's automatic copy.
+Use the account's available action and the last manual request time.
+
+December 25 after publication, all six vault histories still led at the
+previous heads. Prioritize Server Configs and personal skills once each
+is eligible on December 26 and the reduction commits pass CI. Check
+each completed version and account usage separately. Preserve a second
+opportunity a full day later only if further reductions are ready.
+The other four repositories grew slightly. Leave Docs, Monitoring,
+Notification and NTP for the normal Monday replacement. Reconcile
+all ten on December 28 at 07:15 Chicago or on completion. Count only
+current findings. No sync, subscription or vault mutation via MCP.

@@ -6,6 +6,15 @@ Use the [personal skill](../skills/code-registry-review/SKILL.md) in
 baseline mode for each completed replacement. Apply its evidence rules
 within that version.
 
+## Manual sync
+
+Code Registry allows one manual sync per repository in any 24 hours.
+Batch validated, published changes before using that repository’s slot.
+Check the last manual request time and confirm availability in the account.
+Neither midnight nor a scan timestamp establishes eligibility. If the
+next Monday copy will meet the deadline, use it instead. After completion,
+verify the analyzed commit and account usage before counting savings.
+
 ## Weekly cycle
 
 | When in America/Chicago | Reviewer action |

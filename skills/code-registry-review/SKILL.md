@@ -16,7 +16,9 @@ reviewed checkout. Keep private values, raw records and receipts outside Git.
    category mapping and counts against the export source. Preserve unknowns.
    Start with NTP, then server configs. Check for urgent exposures across
    supplied inputs before a long low-risk review.
-2. **Incremental.** Compare against prior collections newest first. Review
+2. **Incremental.** Compare collections only within the same vault version.
+   Start a new baseline after replacement. Discard prior-week rows from
+   the current assessment. Review
    every new, changed, returned, ambiguous or previously open entry. For
    unchanged rows recheck rule, source, configuration and dependencies before
    reusing cited evidence. Investigate absence against scope and revision.
@@ -36,6 +38,11 @@ reviewed checkout. Keep private values, raw records and receipts outside Git.
    Never count ingestion or candidate matching as investigation. Require
    complete scope and independently supported dispositions for every row
    before accepting a baseline. Report incomplete coverage explicitly.
+
+Code Registry allows one manual sync per repository in any 24 hours.
+Batch validated, published changes. Check the last manual request and
+account availability for each repository before recommending a sync.
+Verify the completed revision and measured usage before claiming savings.
 
 Obtain separate authorization for live contact or changes, credential
 actions, sending, publication, account settings and destructive operations.

@@ -324,3 +324,9 @@ alongside the existing portfolio reader.
 [W-050](../changes/2026-12-15-engineering-methodology/RESULT.md#ac-024-proportional-acceptance)
 updated the global rule, Change Control skill and plan template. Use the
 [current manifest](current-installation.json) for installed identities.
+
+## December 25 Code Registry manual sync
+
+The installed skill matches the [review guide](code-registry-review.md#manual-sync).
+All five files and the rollback copy verified. Fresh Codex discovery
+returned one enabled entry with no load errors.

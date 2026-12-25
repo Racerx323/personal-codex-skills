@@ -450,3 +450,8 @@ The other four repositories grew slightly. Leave Docs, Monitoring,
 Notification and NTP for the normal Monday replacement. Reconcile
 all ten on December 28 at 07:15 Chicago or on completion. Count only
 current findings. No sync, subscription or vault mutation via MCP.
+
+W-013. Added the per-repository limit to the [weekly guide](../../docs/code-registry-review.md#manual-sync)
+and installed review skill. Metadata validation, four review tests and
+repository hooks passed. See the [installation check](../../docs/current-baseline.md#december-25-code-registry-manual-sync).
+This changes reviewer guidance only.

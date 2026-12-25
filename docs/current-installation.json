@@ -316,17 +316,17 @@
       "installed_directory": "$HOME/.agents/skills/code-registry-review",
       "source_matches_installed": true,
       "files": {
-        "SKILL.md": "e3366aeddfd411eac4743e2267fe6d322757270542be8ca5ea97e4e3e68e9bbd",
+        "SKILL.md": "48ca47e3f959f8bfdb29af2151293832d5562157afaf6d736ab704440d3f8710",
         "agents/openai.yaml": "c3403b09e8a7c619c7e383b4947f2c7e525d208b4a94b0cddcb75e25c46743dd",
         "references/assessment.md": "edaae7d34a9d9dd87f685a94e91eceef487b198c25b38c8ff6f30e93784a62fe",
         "references/records.md": "2bb1ec858792456d6f66adb63e85eebcccb95d209a1a139e95b19e8f9c54c759",
         "scripts/code_registry.py": "62e03e62a4eccd34ebdb4d41df60536d85ae2693eb5ea8993598bd7381693dbf"
       },
-      "observation_date": "2026-12-15",
-      "source_commit": "40a55b69ddb756a92d53571e420c5cbe9bfbcf61",
-      "source_state": "Base plus reviewed component intake update identified by file hashes.",
+      "observation_date": "2026-12-25",
+      "source_commit": "f1f0c9388076f1e0f45780703c78af91562e4a22",
+      "source_state": "Base plus reviewed manual sync instructions identified by file hashes.",
       "backup_verified": true,
-      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261215T2217Z-code-registry-review/code-registry-review"
+      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261225-sync-rule/code-registry-review"
     }
   },
   "updater_ownership": {

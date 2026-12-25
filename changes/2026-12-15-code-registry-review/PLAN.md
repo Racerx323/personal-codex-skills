@@ -12,4 +12,10 @@ Keep raw exports private. No target access, publication or scheduling.
   For a first installation retire only the verified new bundle if needed.
 - AC-003. Establish NTP then server baselines with all three categories,
   individual dispositions and subsequent scan verification. Keep incomplete
-  coverage visible. Correct local errors in source and preserve prior scans.
+  coverage visible. Correct local errors in source. December 25 amendment supersedes
+  prior-scan comparison for weekly reviews. Use each completed replacement
+  independently. Keep verified engineering obligations and aggregate scope,
+  without a rolling archive of findings. Preserve existing protected evidence
+  pending separate retirement authority.
+- AC-004. Reconcile provider volume and verify reductions against the next
+  completed scan and billing view. Keep functioning code and recovery inputs.

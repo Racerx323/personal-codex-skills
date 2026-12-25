@@ -2210,13 +2210,13 @@ only the sidecar around the directory exchange.
 
 ### W-025 provider review
 
-December 24. Aaron confirmed ACME availability on the active wildcard
-order. The [assessment](../../../homelab-docs/docs/ssls-wildcard-renewal-review.md#december-24-assessment)
+December 25 correction. Aaron chose manual renewal. Public ACME availability
+and order support remain unconfirmed. The [assessment](../../../homelab-docs/docs/ssls-wildcard-renewal-review.md#december-24-assessment)
 records approved qualification, client source checks and outstanding DNS authority.
 Fees, binding, unattended renewal and distribution remain unverified.
 Review January 4 and retain manual reissue until an alternative passes.
 
-Aaron owns the [SSLs.com research checklist](../../../homelab-docs/docs/ssls-wildcard-renewal-review.md).
+Docs watches provider announcements using the [SSLs.com research checklist](../../../homelab-docs/docs/ssls-wildcard-renewal-review.md).
 Review before the next reactivation or plan renewal, whichever comes
 first. Keep manual renewal in force. Record the dated provider evidence,
 cost, remaining manual steps, decision and revisit trigger here. This

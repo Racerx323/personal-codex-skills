@@ -253,3 +253,155 @@ December 22. W-008 received [Nautobot acceptance](../../../homelab-notification/
 December 24. Verified the December 28 07:15 CST occurrence. The reviewer
 retains portfolio-20261224-review W-005 privately through receipt and
 retirement. Review the Monday exports even if the reminder fails.
+
+## December 25 volume and weekly scope
+
+Aaron confirmed that Monday replaces the repository copy. The initial
+exports and later MCP reads spanned different revisions. The old 288,
+1,149 and 173 counts describe incomplete historical reviews. The 17
+missing rows remain a historical coverage limitation. Do not combine
+versions or infer fixes from changed IDs. Keep confirmed remediation
+tasks with their owners. [Weekly procedure](../../docs/code-registry-review.md#weekly-cycle).
+
+W-013. The December 25 read of ten ready vaults reconciled the vendor
+notice exactly when adding language source and empty counts. This is
+an observed match, not a contractual billing definition.
+
+| Scope | Source | Empty | Combined |
+| --- | ---: | ---: | ---: |
+| NTP 1.1.4 | 281,591 | 16,188 | 297,779 |
+| Server Configs 1.1.5 | 132,778 | 12,436 | 145,214 |
+| Other eight vaults | 115,068 | 18,977 | 134,045 |
+| Total | 529,437 | 47,601 | 577,038 |
+
+NTP's language report assigns 220,874 source and 8,685 empty lines to
+PDF. It reports 13 PDF entries while the file-type report and Git tree
+each show seven files. The complexity report counts 39,887 noncomment
+lines across 140 files. None of these views corroborates 350,000 lines
+of current NTP source. Verify the exact version and counting rules with
+the provider. No byte-identical NTP files were found locally.
+
+Against 300,000 the excess is 277,038. Even full PDF credit would leave
+347,479 across the account. Verify exclusion support and billing effect
+first. Preserve datasheets and links. If unsupported, review a versioned
+reference store with tested retrieval before relocating anything.
+Server Configs has large HA deployment scripts and a 5,153-line migration
+manifest. Use [Caddy W-002 and W-005](../../../homelab-server-configs/changes/2026-12-19-caddy-workflow-modernization/WORK.md)
+to trace dormant callers and overlapping validation before removal.
+Do not remove recovery or migration inputs for quota. Compare measured
+counts after each accepted change. No savings credited yet.
+
+Aaron owns account continuity before the reported December 29 deadline.
+Verify effective scope, exclusion support and the provider cutoff on
+December 28 even if evaluations are late. No purchase or vault change.
+
+## W-013 capacity decision and manual sync
+
+Aaron ruled out vault pauses. Keep all ten active. The December 25
+account total of 577,038 must fall by at least 277,039 to be strictly
+below 300,000. The MCP has no sync, scope or billing action.
+
+The seven original PDFs moved to the local [library](../../../homelab-ntp/ntpsec/docs/REFERENCE-LIBRARY.md).
+Each matched Git and its offline checksum. Nothing has been published.
+Full PDF credit of 229,559 would leave 347,479. The nine homelab and
+skills reports include 97,290 lines classified as Text. This includes
+unknown content until each path is mapped. Never exclude the whole class.
+
+1. Before the December 28 review Aaron should verify the actual billing
+   metric, cutoff timezone and whether path exclusions reduce charges.
+   Request a grace period if measurement cannot finish before December 29.
+2. Inventory prose-only paths first. To target 285,000 after full PDF
+   credit, find 62,479 further billable lines. NTP, Server Configs,
+   Monitoring and Skills together have 69,397 Text lines. Even full
+   credit on these would leave 278,082. Preserve executable examples,
+   policy inputs, tests, manifests and local documentation checks.
+3. After authorized publication, record the charged baseline, select
+   manual sync in the account if available and verify the completed
+   revision, three finding categories and charged total. Isolate one
+   scope change at a time. Recheck after Monday replacement. If charges
+   do not drop or safe exclusions fall short, escalate the shortfall
+   before cutoff. No purchase, pause, source deletion or savings assumed.
+
+### NTP without PDFs
+
+At d6b4a83 plus the current working changes, Git lists 273 files.
+Seven PDFs and six other binaries leave 260 text files with 71,193
+physical lines. This is distinct from 68,220 estimated non-PDF lines
+in the provider's earlier evaluation. Local Git, Serena and vexp data
+are outside the tracked content. One primary worktree was registered.
+
+| Group | Physical text lines | Disposition |
+| --- | ---: | --- |
+| Server scripts and tests | 42,827 | Keep deployment, safety and recovery contracts. Verify the independent diagnostics below. |
+| NTP history | 11,586 | First consolidation candidate. Preserve a verified immutable revision and update anchors and recovery references before shortening the landing history. |
+| Configs and templates | 4,250 | Retain installation inventory, pins, public verification keys and host profiles. |
+| Server guides and README | 3,999 | Retain operating instructions and link original illustrated manuals. |
+| ntpviz and release operations | 4,333 | Active dashboard, publication, release checking and recovery. |
+| Change records | 2,145 | Keep owner ledgers. The December 15 transport prompt is superseded by W-018. Retire its stale instructions after checking references. |
+| Client, root, CI, policy and license | 2,053 | Retain client installation, workflow, validation and licensing. |
+
+The local document wrapper converted all seven PDFs into 32,769 Markdown
+lines with no image, SVG or embedded image references. Do not replace
+the originals with these conversions. Prefer a versioned reference store
+outside scanned repositories if exclusions are unavailable. Preserve exact
+bytes, diagrams and edition metadata. Verify download, digest and offline
+recovery for all seven before changing links or removing originals. The
+four board images live alongside guides linking external graphics. Check
+illustration equivalence before treating any image as redundant.
+
+Literal caller checks found 13 scripts with no obvious active in-repository
+consumer outside history or tests. Monitoring still uses the statistics
+reader and Munin stage procedure, watchdog recovery uses its inspector,
+and Network binds the NTS transport runner. Keep the leap reader for OBS-05.
+Prioritize the two mDNS diagnostics and the older observation pair for
+owner review against replacement-host and paired Windows procedures.
+Inspect dynamic loading, sealed inputs and their corresponding tests
+before removal. A test-only reference cannot establish retirement.
+[Caddy W-005](../../../homelab-server-configs/changes/2026-12-19-caddy-workflow-modernization/RESULT.md#december-25-caller-check)
+owns the independent consolidation review.
+
+### December 25 removal assessment
+
+The nine local repositories above contain 39,902 physical Markdown lines
+in histories and change directories at review. Even one-for-one credit
+would fall short by 7,577 lines after the PDF estimate. Preserve these
+records. Measure scan-only exclusions for narrative guides as well.
+Never assume a physical line equals a billed line.
+
+For the first provider estimate, restrict the proposed scan change to
+Markdown under docs and changes plus HISTORY.md across the eight homelab
+repositories. Omit AGENTS.md and .github from that selection. Keep the
+Skills vault fully covered. Before history consolidation the 226 selected paths total 67,955
+physical lines. Server Configs, NTP, Monitoring and Notification contribute
+58,652. Docs, DNS and Network add 9,303. Scripts contributes zero.
+These overlap the history estimate above. Do not add both estimates.
+The previous illustrative total was 279,524 only with full PDF credit and a
+one-for-one reduction. Review executable content before applying any
+filter. Require actual account usage below 300,000 after replacement.
+
+| NTP group | Physical lines | Recommendation |
+| --- | ---: | --- |
+| Superseded W-018 prompt | 118 | First retirement candidate. No active literal consumer found. Use the owning ledger. |
+| Windows capture, two mDNS diagnostics and two tests | 385 | Keep together until the paired Windows evidence owner confirms retirement. Both tests run in the baseline suite. |
+| Service window observer and test | 1,342 | Archive together only after replacement-host acceptance has an equivalent retained-window reader. |
+| Clockmaker pair observer | 174 | Keep. Clockmaker loads it by path for pairing and includes it in compatibility checks. |
+
+Even retiring the first three groups would save at most 1,845 physical
+lines. Preserve recovery and deployment inputs. [Caddy has a separate assessment](../../../homelab-server-configs/changes/2026-12-19-caddy-workflow-modernization/RESULT.md#december-25-deployment-method).
+
+### Published NTP cleanup
+
+The original [history](https://github.com/Racerx323/homelab-ntp/blob/d6b4a8353b7e12d38cbeb13b2254e16f94612f70/ntpsec/HISTORY.md)
+remains retrievable. Revision 5798f23 replaced it with a linked index,
+removed the seven PDFs from the branch, retired the superseded prompt
+and completed Windows comparison tools and retained the unique OBS-09
+replay path. The earlier documentation estimate includes the old history.
+Do not count it again. Recompute the provider baseline after sync.
+A scan exclusion would retain the files in Git and omit them from
+analysis only. No billing credit has been established.
+
+At a3b73a9 NTP has 59,324 physical text lines on a newline count
+excluding NUL-containing files. The same eight-repository documentation
+selection now totals about 56,400 lines. It overlaps the earlier
+estimate. A manual rescan must establish the new count before deciding
+whether additional changes are needed. Keep all vaults active.

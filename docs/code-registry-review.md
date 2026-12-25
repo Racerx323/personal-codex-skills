@@ -1,39 +1,41 @@
 # Code Registry review
 
-Use the [personal skill](../skills/code-registry-review/SKILL.md) for
-the initial baseline and each completed weekly scan. Copy the
-[review prompt](../templates/code-registry-review.md) into a fresh session.
-Start with homelab-ntp, then homelab-server-configs. Check urgent exposures
-as soon as exports arrive. Expand to remaining repositories after those
-pilots and verify the first incremental review with a real second scan.
+Use the [review prompt](../templates/code-registry-review.md) with the
+[read-only MCP connection](../../homelab-docs/docs/code-registry-mcp.md).
+Use the [personal skill](../skills/code-registry-review/SKILL.md) in
+baseline mode for each completed replacement. Apply its evidence rules
+within that version.
 
 ## Weekly cycle
 
-The workspace owner reports that Code Registry copies repositories on
-Monday at 7 a.m. local time. Check the completed scan and its revision
-before exporting. Collection and review are manual.
+| When in America/Chicago | Reviewer action |
+| --- | --- |
+| Monday 07:15 | Check the copy expected at 07:00. Verify version, branch, completion and analyzed commit per vault. If delayed, check at noon and on completion. |
+| On completion | Check urgent security issues across all vaults. Reconcile all three categories, totals, filters and pages. |
+| Tuesday through Thursday | Assess each occurrence, starting with NTP and Server Configs. Group duplicate work while preserving coverage. |
+| Friday 15:00 | Record aggregate coverage, confirmed owner tasks and incomplete scope. Finish outstanding current review before replacement if possible. |
 
 ```mermaid
 flowchart TD
-    A[Monday repository copy and scan] --> B[Confirm scan completion]
-    B --> C[Import three category exports]
-    C --> D[Validate coverage and source revision]
-    D --> E[Compare with previous assessment]
-    E --> F[New findings]
-    E --> G[Changed or recurring findings]
-    E --> H[Previously assessed findings]
-    E --> I[Missing findings]
-    F --> J[Investigate and classify]
-    G --> J
-    H --> K[Verify previous evidence remains applicable]
-    I --> L[Verify resolution or explain disappearance]
-    J --> M[Prioritize and remediate]
-    K --> M
-    L --> M
-    M --> N[Validate and record acceptance]
-    N --> O[Update repository and workspace summaries]
-    O --> A
+    A[Monday copy] --> B{Completed version confirmed?}
+    B -->|No| C[Wait for completion]
+    C --> B
+    B -->|Yes| D[Check current scope and review all categories]
+    D --> E{Same version at close?}
+    E -->|Yes| F[Record coverage and confirmed owner work]
+    E -->|No| G[Mark incomplete and restart with replacement]
 ```
+
+Check the version before and after collection and on resume. Stop if it
+changes. Report any missing revision or category and withhold acceptance.
+Use MCP first. Use a matching export only to fill a demonstrated gap.
+Never append an earlier week's findings or use an earlier backlog as the
+current score. Recheck unresolved engineering work against current source.
+
+Use private disposable scratch for current working rows. Keep only sanitized
+coverage and independent remediation tasks at rollover. Preserve separately
+governed evidence and existing archives pending authorized retirement.
+The schedule describes human review. It does not start an automated job.
 
 ## Collect exports
 
@@ -48,20 +50,19 @@ repository and revision. Confirm how any alternative product labels map
 to these categories. Keep screenshots and original files private. Avoid
 copying credentials or source snippets into reports.
 
-From the workspace root prepare the inbox before saving exports.
+For a necessary export, set repo and use a fresh private directory for
+the current version. Keep the directory only for this review.
 
 ```bash
 repo=homelab-ntp
-root="$HOME/code/.local-evidence/code-registry/$repo"
-install -d -m 700 "$root" "$root/incoming"
+root=$(mktemp -d) || exit 1
+install -d -m 700 "$root/incoming"
 ```
 
 Use `<repo>-<category>-<date>-<vault>.json`, for example
 `homelab-server-configs-security-2026-12-15-v1.1.4.json`.
 Use DATE for the filename date and VAULT for the version including v.
-Confirm the scan date separately. Verify a
-previous collection was archived before replacing inbox files. For the
-second pilot set repo to homelab-server-configs and repeat.
+Confirm the scan date separately. Use separate scratch for each vault.
 
 ## Import and review
 
@@ -78,43 +79,21 @@ python3 "$tool" import "$scan" \
   "technical-debt=$root/incoming/$repo-technical-debt-$DATE-$VAULT.json" \
   "code-quality=$root/incoming/$repo-code-quality-$DATE-$VAULT.json" \
   --scan "$SCAN" --vault "$VAULT" --revision "${REVISION:?}" --filters "${FILTERS:?}"
-python3 "$tool" review "$scan" --details baseline.jsonl
+python3 "$tool" review "$scan" --details "$root/baseline.jsonl"
 ```
 
 Verify the counts against each original export and UI total. Complete
 [private decisions](../skills/code-registry-review/references/records.md)
 and follow the [evidence requirements](../skills/code-registry-review/references/assessment.md).
-For subsequent weeks provide earlier folders in descending order.
-Use the actual paths for previous, older, ntp_scan and server_scan.
-
-```bash
-python3 "$tool" review "$scan" --previous "$previous" --previous "$older" --details weekly.jsonl
-python3 "$tool" review "$scan"
-python3 "$tool" summary "$ntp_scan" "$server_scan"
-```
-
-Prioritize absent, returned and changed findings for reconciliation
-alongside new reports. A match is a review suggestion. The utility cannot
-verify scope, source provenance or human conclusions. Recheck every
-affected location and the dependencies behind earlier evidence. If one
-repository is missing, report the gap separately. Summary includes only
-supplied folders. Keep the detailed register private and copy only reviewed
-aggregate counts and sanitized conclusions into the owning change record.
+Check each current occurrence independently. Report missing repositories
+or scope separately. Never infer resolution from a missing row.
 
 ## Records and recovery
 
-Reuse the repository's existing change record or create one under its
-change-control conventions for the baseline. Keep the plan for acceptance,
-WORK for remediation tasks and RESULT for scan summaries and evidence.
-Several occurrences may point to one work item. Include unresolved risk,
-deferrals, regressions, outstanding deployment and rescan work. Keep the
-full workspace comparison in private evidence. Do not create parallel
-ledgers or commit raw exports, generated receipts or possible secrets.
+Use the owner's WORK and RESULT for aggregate coverage and confirmed work.
+No raw export, credential or generated register belongs in Git. Resume
+only with the same verified scan. If it has been replaced, mark the review
+incomplete and begin again with current data.
 
-Install and recover using [the personal installation procedure](installation.md).
-The locally authored bundle uses only Python 3.10+ and its standard library.
-Run `python3 -IB evals/code-registry-review/test_review.py` from the skill
-repository before upgrading. Retain previous snapshots and compare report
-counts after an upgrade. On import failure inspect the private input and
-correct the mapping. Use a fresh destination and preserve existing decisions.
-Recover only from verified originals and retained decision copies.
+Use the [installation procedure](installation.md) for tool recovery.
+Run `python3 -IB evals/code-registry-review/test_review.py` before upgrades.

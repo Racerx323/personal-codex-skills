@@ -292,10 +292,16 @@ Do not remove recovery or migration inputs for quota. Compare measured
 counts after each accepted change. No savings credited yet.
 
 Aaron owns account continuity before the reported December 29 deadline.
-Verify effective scope, exclusion support and the provider cutoff on
+Verify effective scope, actual usage and the provider cutoff on
 December 28 even if evaluations are late. No purchase or vault change.
 
 ## W-013 capacity decision and manual sync
+
+Use the [six repository refresh](#six-repository-refresh) for the current
+position. There is no documented exclusion capability in the available
+evidence. Do not rely on filters to meet the deadline.
+
+### Earlier estimates before publication
 
 Aaron ruled out vault pauses. Keep all ten active. The December 25
 account total of 577,038 must fall by at least 277,039 to be strictly
@@ -308,7 +314,7 @@ skills reports include 97,290 lines classified as Text. This includes
 unknown content until each path is mapped. Never exclude the whole class.
 
 1. Before the December 28 review Aaron should verify the actual billing
-   metric, cutoff timezone and whether path exclusions reduce charges.
+   metric and cutoff timezone.
    Request a grace period if measurement cannot finish before December 29.
 2. Inventory prose-only paths first. To target 285,000 after full PDF
    credit, find 62,479 further billable lines. NTP, Server Configs,
@@ -365,7 +371,7 @@ owns the independent consolidation review.
 The nine local repositories above contain 39,902 physical Markdown lines
 in histories and change directories at review. Even one-for-one credit
 would fall short by 7,577 lines after the PDF estimate. Preserve these
-records. Measure scan-only exclusions for narrative guides as well.
+records. Treat the following comparisons as historical estimates only.
 Never assume a physical line equals a billed line.
 
 For the first provider estimate, restrict the proposed scan change to
@@ -405,3 +411,25 @@ excluding NUL-containing files. The same eight-repository documentation
 selection now totals about 56,400 lines. It overlaps the earlier
 estimate. A manual rescan must establish the new count before deciding
 whether additional changes are needed. Keep all vaults active.
+
+## Six repository refresh
+
+All six changed vault histories contained their published commits. NTP
+fell from 297,779 to 57,944. Server Configs grew from 145,214 to 153,956.
+With four other refreshes and four unchanged vaults the estimate is 356,629.
+The source-plus-empty estimate needs 56,630 fewer lines to fall strictly
+below 300,000. Confirm against actual charged usage. Aaron found no
+documentation for exclusions. Leave all vaults active and budget zero
+exclusion credit. The earlier filter comparisons are historical scenarios.
+[Server cleanup](../../../homelab-server-configs/changes/2026-12-19-caddy-workflow-modernization/RESULT.md#server-configs-consolidation)
+owns the first reductions. Recheck a completed replacement after publication.
+
+## Hard capacity limit
+
+Aaron ruled out upgrades and extensions. All ten vaults stay active.
+December 25. The published engineering methodology record at 06452d7
+matched the old file byte for byte. Its historical execution detail
+now has a heading index to that exact revision. Preserve the active
+security review and owner decisions. Compare completed assessments
+after publication. The limit remains at risk until charged usage drops
+below 300,000. Recheck December 28 without assuming an extension.

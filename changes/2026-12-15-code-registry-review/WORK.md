@@ -2,6 +2,12 @@
 
 ## Current position
 
+December 26. [Published revisions](RESULT.md#december-26-publication) supersede
+the December 25 comparison. At 13:55 CST Aaron checks account eligibility
+and analyzed versions before any retry. Actual charges remain unverified.
+
+## Previous positions
+
 December 25, 22:51 CST. [Both histories still predate publication](RESULT.md#december-25-late-review).
 Recheck provider eligibility December 26 after 13:55 CST.
 
@@ -53,7 +59,7 @@ authority carries forward from a dated record.
   "project": "code-registry-review",
   "owner": "personal-codex-skills",
   "status": "in-progress",
-  "last_reconciled": "2026-12-25",
+  "last_reconciled": "2026-12-26",
   "next_action": "W-013",
   "blocked_by": [
     "W-005 acceptance needs complete coverage and revision evidence for the current scan"

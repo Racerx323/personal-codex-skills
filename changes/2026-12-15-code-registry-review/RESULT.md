@@ -505,3 +505,15 @@ assumed billing effect. Aaron should check the account at 13:55 CST
 December 26, skip already updated vaults and compare completed versions
 and actual charged usage. The connected vault history does not report
 account-level charges or update eligibility.
+
+## December 26 publication
+
+The [portfolio handoff](../../../homelab-docs/changes/2026-12-19-engineering-portfolio/RESULT.md#december-26-pause-handoff)
+records verified main revisions and final CI. Compare Server Configs
+f635e59 and Skills a48db73 or newer published tips against the actual
+analyzed versions. The Notification and Server Configs reductions are
+published. The December 25 projection does not include all intervening
+changes. No sync or account change was performed during reconciliation.
+Aaron checks the provider’s current retry time before requesting a sync.
+The reviewer checks category coverage on December 28 and Aaron confirms
+charged usage and continuity before December 29.

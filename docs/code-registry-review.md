@@ -8,10 +8,10 @@ within that version.
 
 ## Manual sync
 
-Code Registry allows one manual sync per repository in any 24 hours.
-Batch validated, published changes before using that repository’s slot.
-Check the last manual request time and confirm availability in the account.
-Neither midnight nor a scan timestamp establishes eligibility. If the
+Wait 24 hours after the last code update shown for that vault.
+Batch validated, published changes. Follow the provider’s retry time
+per repository and confirm availability in the account. Do not restart
+the clock from a rejected request or infer it from scan completion. If the
 next Monday copy will meet the deadline, use it instead. After completion,
 verify the analyzed commit and account usage before counting savings.
 

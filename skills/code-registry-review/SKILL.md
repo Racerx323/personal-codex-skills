@@ -39,9 +39,9 @@ reviewed checkout. Keep private values, raw records and receipts outside Git.
    complete scope and independently supported dispositions for every row
    before accepting a baseline. Report incomplete coverage explicitly.
 
-Code Registry allows one manual sync per repository in any 24 hours.
-Batch validated, published changes. Check the last manual request and
-account availability for each repository before recommending a sync.
+Wait 24 hours after each vault’s last code update before a manual sync.
+Batch validated, published changes. Follow the account’s retry time for
+each vault. A blocked request does not establish a new update time.
 Verify the completed revision and measured usage before claiming savings.
 
 Obtain separate authorization for live contact or changes, credential

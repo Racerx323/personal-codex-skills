@@ -2,7 +2,9 @@
 
 ## Current position
 
-December 25. [Weekly HTTPS accepted](../../../homelab-notification/changes/2026-12-19-fleet-notification-security/RESULT.md#december-22-weekly-acceptance). W-024 and the security rescan remain open.
+December 25 evening. W-024 returned both post-renewal results.
+
+December 25. [Weekly HTTPS accepted](../../../homelab-notification/changes/2026-12-19-fleet-notification-security/RESULT.md#december-22-weekly-acceptance). [W-024 passed](RESULT.md#w-024-return). Findings and rescan remain open.
 
 December 24. W-059 installed and checked. W-015 remains open.
 
@@ -18,7 +20,7 @@ The W-015 block remains specific to security acceptance.
 
 ## Next action
 
-W-015. Security reviewer to reconcile the remaining workflow and transport findings with service owners. Obtain both W-024 proxy results after renewal and separate authorization for the rescan.
+W-015. Security reviewer to reconcile the remaining workflow and transport findings with service owners. Obtain separate authorization for the rescan.
 
 ## Standing limits
 
@@ -43,7 +45,7 @@ No cleanup or reboot is authorized. Follow the receiving records below.
 | W-012 | AC-012 | Resolved | Verify local checks and inspect three independent trials. [Review](RESULT.md#ac-012-qualification). |
 | W-013 | AC-013 | Resolved | Check the authenticated report against source and distinguish digest alerts from other findings. [Review](RESULT.md#ac-013-field-evaluation). |
 | W-014 | AC-013 | Resolved | [W-051 deployment comparison](../../../homelab-monitoring-observability/changes/2026-12-14-netdata/RESULT.md#w-051-handoff) records approval and baseline gaps. Backup acceptance remains with Monitoring. |
-| W-015 | AC-013 | Blocked | Workflow and notification owners to review action pins and transport at the next security review. See private review under approval-O4r7vpSw. Close on documented disposition and rescan. [Local corrections and remaining acceptance](RESULT.md#w-015-security-review). Fresh workflows updated. Received [W-024 reboot evidence](../../../homelab-server-configs/changes/2026-12-19-caddy-notification-integration/WORK.md). W-024 retains the independent renewal check. [Weekly delivery passed](../../../homelab-notification/changes/2026-12-19-fleet-notification-security/RESULT.md#december-22-weekly-acceptance). W-031 covers recurring protection separately. Publication, rollout and rescan require separate authority. |
+| W-015 | AC-013 | Blocked | Workflow and notification owners to review action pins and transport at the next security review. See private review under approval-O4r7vpSw. Close on documented disposition and rescan. [Local corrections and remaining acceptance](RESULT.md#w-015-security-review). Fresh workflows updated. Received [W-024 reboot evidence](../../../homelab-server-configs/changes/2026-12-19-caddy-notification-integration/WORK.md). Both renewal checks passed. [Weekly delivery passed](../../../homelab-notification/changes/2026-12-19-fleet-notification-security/RESULT.md#december-22-weekly-acceptance). W-031 covers recurring protection separately. Publication, rollout and rescan require separate authority. |
 | W-016 | AC-011 | Resolved | Removed manual digest entry in the extensionless NTP launcher. [Offline prompt, worker binding and recovery checks](RESULT.md#w-011-executable-follow-up). |
 | W-017 | AC-013 | Resolved | Shared audit missed step references. Detected twelve before pinning and zero after. See [results](RESULT.md#w-015-security-review). |
 | W-019 | AC-013 | Resolved | Remove only unused exact server exceptions. Removed twelve after default and all-ref history scans. Preserved multiline matches. [Evidence](RESULT.md#w-015-security-review). |
@@ -75,7 +77,7 @@ AC-015 now belongs to Notification. It does not gate the NTP pilot.
 | W-021 | AC-014 | [Monitoring supervision](../../../homelab-monitoring-observability/changes/2026-12-19-independent-operation-supervision/WORK.md#tasks-and-findings) | Reusable component published. Verify real coverage before any resumed unattended pilot. |
 | W-022 | AC-014 | [Incident delivery](../../../homelab-notification/changes/2026-12-19-fleet-notification-security/WORK.md#tasks-and-findings) | Controlled solo delivery passed. Requalify changed routes and any required backup responder before use. |
 | W-023 | AC-014 | [NTP pilot](../../../homelab-ntp/changes/2026-12-13-serial-shm-trial/WORK.md#w-023-pilot-acceptance) | Paused. NTP owns independent recovery and client safety. AC-014 remains open pending return. Passive W-018 is independent. |
-| W-024 | AC-013 | [Proxy timer persistence](../../../homelab-server-configs/changes/2026-12-19-caddy-notification-integration/WORK.md#tasks-and-findings) | Required for W-015 closure |
+| W-024 | AC-013 | [Proxy timer persistence](../../../homelab-server-configs/changes/2026-12-19-caddy-notification-integration/WORK.md#tasks-and-findings) | Returned after renewal |
 | W-025 | AC-013 | [Provider research](../../../homelab-docs/docs/ssls-wildcard-renewal-review.md#w-025-disposition) | Manual renewal selected. Docs watches for public ACME release and order support. |
 | W-026 | AC-013 | [Backend reboot](../../../homelab-notification/changes/2026-12-19-fleet-notification-security/WORK.md#tasks-and-findings) | Startup failed initially. Automatic return passed on the second boot. |
 | W-027 | AC-013 | [Empty auth file](../../../homelab-notification/changes/2026-12-19-fleet-notification-security/WORK.md#tasks-and-findings) | Verified absent before reboot. Closed. |
@@ -98,7 +100,7 @@ AC-015 now belongs to Notification. It does not gate the NTP pilot.
   "last_reconciled": "2026-12-25",
   "next_action": "W-015",
   "blocked_by": [
-    "W-015 requires W-024 checks on both proxies after renewal, finding dispositions and an authorized rescan"
+    "W-015 requires finding dispositions and an authorized rescan"
   ],
   "decisions": [],
   "reviews": []

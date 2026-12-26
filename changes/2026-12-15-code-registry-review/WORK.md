@@ -2,6 +2,12 @@
 
 ## Current position
 
+December 25, 22:51 CST. [Both histories still predate publication](RESULT.md#december-25-late-review).
+Recheck provider eligibility December 26 after 13:55 CST.
+
+December 25 evening. [W-013 published comparison](RESULT.md#december-25-published-delta)
+found both priority histories unchanged. No provider savings confirmed.
+
 December 25. [Current scan only](RESULT.md#december-25-volume-and-weekly-scope).
 The prior exports and MCP results crossed a replacement. Prior counts
 are historical and do not measure open work this week.
@@ -14,7 +20,7 @@ December 22. [W-005 comparison](RESULT.md#december-21-copy-review) found incompl
 
 ## Next action
 
-W-013. Use the [24-hour manual sync schedule](RESULT.md#manual-sync-schedule). Both reductions await replacement. Keep all vaults active and verify charged usage. No exclusion credit assumed.
+W-013. Use the [24-hour manual sync schedule](RESULT.md#manual-sync-schedule). Both attempts were blocked. Aaron can retry December 26 at 13:55 CST if still eligible. Keep all vaults active and verify charged usage. No exclusion credit assumed.
 
 ## Tasks and findings
 

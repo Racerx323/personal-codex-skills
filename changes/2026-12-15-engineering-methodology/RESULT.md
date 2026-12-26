@@ -1131,3 +1131,7 @@ copies with their owners. The initial comparison flagged the proposed
 template change. Both snapshots now verify. A new Codex process loaded
 the repair rule once alongside workspace guidance. The skill validator
 passed. The read-only branch received author review only.
+
+## W-024 return
+
+[Both proxy expiry services passed](../../../homelab-server-configs/changes/2026-12-19-caddy-notification-integration/RESULT.md#w-024-renewal-accepted) after activation. W-015 still requires workflow and transport dispositions and an authorized rescan.

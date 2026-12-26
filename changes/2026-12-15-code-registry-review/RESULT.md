@@ -436,10 +436,17 @@ below 300,000. Recheck December 28 without assuming an extension.
 
 ## Manual sync schedule
 
-Aaron confirmed a rolling 24-hour limit per repository. Batch validated
-changes into one sync per eligible vault. Do not infer eligibility from
-the last update, commit time, midnight or Monday's automatic copy.
-Use the account's available action and the last manual request time.
+The December 25 provider notices measure 24 hours from the vault’s
+last code update. Both manual requests were blocked. Aaron can retry
+both on December 26 at 13:55 Chicago time if the account still agrees.
+
+| Vault | December 25 update | Retry after December 26 | Published revision |
+| --- | --- | --- | --- |
+| homelab-server-configs | 13:52 | 13:52 | 5edf312 |
+| personal-codex-skills | 13:54 | 13:54 | ee917f1 |
+
+If missed, check current eligibility and the analyzed revision before
+retrying. Skip a vault that already contains the intended revision.
 
 December 25 after publication, all six vault histories still led at the
 previous heads. Prioritize Server Configs and personal skills once each
@@ -455,3 +462,46 @@ W-013. Added the per-repository limit to the [weekly guide](../../docs/code-regi
 and installed review skill. Metadata validation, four review tests and
 repository hooks passed. See the [installation check](../../docs/current-baseline.md#december-25-code-registry-manual-sync).
 This changes reviewer guidance only.
+
+W-013. The local Server Configs pass consolidated 33 historical W-011
+and W-016 headings into links to their published source. The current
+cold return, failed samples and open mail work remain in place. Caddy
+simplified credential test setup. Neither change has scanner credit.
+Keep the current retry targets until a newer published head is verified.
+
+December 25 follow-up. Reduced repeated receiver and standby enrollment
+history to published references with original headings. Preserve current
+acceptance limits, incident outcomes and open work. New qualification
+code offsets part of the savings. Measure only the published revision.
+No manual update or provider reduction follows from local changes.
+
+## December 25 published delta
+
+Authenticated histories still led with e259f0a and 06452d7. Neither
+replacement appeared. Published Git comparisons against 5edf312 and
+ee917f1 yielded 1,921 and 4,875 fewer lines respectively. If every net
+line reduced the prior estimate equally, usage would be 349,833. That
+would still require a reduction of 49,834 to fall strictly below 300,000.
+Use the completed provider replacements and actual charged usage to
+decide. Keep the conditional December 26 opportunity and December 28
+review. No manual sync attempted.
+
+Notification replaced four superseded Pi-hole preparation sections with
+links to byte-checked published history. The new summaries preserve the
+access failure, recovery requirement and deployment pointers. That edit
+alone removed 91 net lines before new results. It is unpublished. Retain
+the separate credential writer entrypoints until their individual
+execution bundles can verify a shared dependency. No credit assumed.
+
+## December 25 late review
+
+W-013. Both provider histories still led with e259f0a and 06452d7 at
+22:51 CST. No new credit confirmed. Server Configs condensed superseded
+Pi-hole readiness and Webmin assessments after comparing the complete
+blocks to published 5edf312. Original headings link to that revision.
+The edit removed 292 net Markdown lines. New functionality elsewhere
+changes the repository total. This work is unpublished and carries no
+assumed billing effect. Aaron should check the account at 13:55 CST
+December 26, skip already updated vaults and compare completed versions
+and actual charged usage. The connected vault history does not report
+account-level charges or update eligibility.

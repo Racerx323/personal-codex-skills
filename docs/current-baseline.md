@@ -330,3 +330,6 @@ updated the global rule, Change Control skill and plan template. Use the
 The installed skill matches the [review guide](code-registry-review.md#manual-sync).
 All five files and the rollback copy verified. Fresh Codex discovery
 returned one enabled entry with no load errors.
+
+The December 25 provider notices clarified when the clock starts.
+The corrected skill and its rollback copy passed five-file verification.

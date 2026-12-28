@@ -341,3 +341,38 @@ Fresh local Codex 0.180.0 discovery returned one enabled entry and zero load
 errors in the workspace and the private project. The [author review](../evals/performance-review/review.md)
 covers goal creation, progress, annual attribution and advancement questions.
 Automatic selection and independent model behavior remain untested.
+
+## December 28 career guidance update
+
+The three-file [career update](../changes/2026-12-28-performance-review/RESULT.md)
+replaced the first installation. Fresh Codex 0.180.0 discovery found the
+revised description and one enabled entry without load errors in both
+workspace and project. Selection policy remains implicit. The independent
+[synthetic assessment](../evals/performance-review/career.md) used explicit
+invocation. Automatic routing remains untested.
+
+## December 28 editorial update
+
+Performance Review now calls for Clear Writing during drafting and editing.
+The [editorial evaluation](../evals/performance-review/editorial.md) exercised
+a constrained goal and separate advancement judgment. Fresh local discovery
+found both skills enabled once per tested directory with no load errors.
+
+## December 28 employee feedback update
+
+The four-file bundle supports giving, requesting and interpreting feedback.
+[Independent cases](../evals/performance-review/feedback.md) used explicit
+invocation. Local Codex 0.180.0 discovery verified the new description
+and one enabled entry per skill in the workspace and private project.
+
+## December 28 framework update
+
+The [cross-mode test](../evals/performance-review/framework.md) covers
+behavior evidence across feedback, goals and promotion. Local discovery
+confirmed the enabled entry in both directories. Automatic routing untested.
+
+## December 28 continuous feedback
+
+[Installation and validation](../changes/2026-12-28-performance-review/RESULT.md#continuous-feedback)
+cover role-specific interviews, shared credit, recognition, review and
+follow-up. The four-file skill uses local project form checks where supplied.

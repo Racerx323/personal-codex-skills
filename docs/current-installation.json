@@ -327,6 +327,24 @@
       "source_state": "Base plus reviewed manual sync instructions identified by file hashes.",
       "backup_verified": true,
       "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261225-update-clock/code-registry-review"
+    },
+    "performance-review": {
+      "source_directory": "skills/performance-review",
+      "installed_directory": "$HOME/.agents/skills/performance-review",
+      "source_matches_installed": true,
+      "files": {
+        "SKILL.md": "20320c76faf3f59679f93031b12d4a4dfdfcc1f6b10cbaf66848257d2a32dfb2",
+        "agents/openai.yaml": "debfe3f72a46c1aee97913ea13f53d11c2b82358dc7fdb302e2360cad50bd23e"
+      },
+      "observation_date": "2026-12-28",
+      "source_commit": "103bda8ed6cf628bd81d2b754f06db53dbd4f6c2",
+      "source_state": "Base plus new reviewed working-tree bundle. First installation.",
+      "discovery": {
+        "client": "Local Codex app-server",
+        "version": "0.180.0",
+        "enabled": true,
+        "load_errors": []
+      }
     }
   },
   "updater_ownership": {

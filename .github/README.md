@@ -1,6 +1,6 @@
 # Personal Codex Skills
 
-This repository contains eight personal Codex skills, their evaluation cases,
+This repository contains personal Codex skills, their evaluation cases,
 and the records used to review and maintain each installation.
 
 ## Skills
@@ -13,6 +13,7 @@ and the records used to review and maintain each installation.
 | [codebase-memory](../skills/codebase-memory/SKILL.md) | Trace callers and dependencies or investigate repository structure after checking the graph’s coverage and freshness. |
 | [harness-engineering](../skills/harness-engineering/SKILL.md) | Audit a repository with Harness Score and implement requested improvements to agent instructions, guardrails, or CI. |
 | [likec4-dsl](../skills/likec4-dsl/SKILL.md) | Create, edit, validate, or export LikeC4 architecture models. |
+| [performance-review](../skills/performance-review/SKILL.md) | Track employee goals and prepare midyear, year-end and promotion discussions. |
 | [playwright-cli](../skills/playwright-cli/SKILL.md) | Inspect pages, test browser interactions, or write Playwright tests using a scoped browser session. |
 | [project-cleanup-audit](../skills/project-cleanup-audit/SKILL.md) | Identify cleanup candidates across code, tests, dependencies, documentation, and project-related local storage. |
 

@@ -333,3 +333,11 @@ returned one enabled entry with no load errors.
 
 The December 25 provider notices clarified when the clock starts.
 The corrected skill and its rollback copy passed five-file verification.
+
+## December 28 Performance Review installation
+
+The [first installation](performance-review.md) matched both source files.
+Fresh local Codex 0.180.0 discovery returned one enabled entry and zero load
+errors in the workspace and the private project. The [author review](../evals/performance-review/review.md)
+covers goal creation, progress, annual attribution and advancement questions.
+Automatic selection and independent model behavior remain untested.

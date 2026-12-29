@@ -1135,3 +1135,29 @@ passed. The read-only branch received author review only.
 ## W-024 return
 
 [Both proxy expiry services passed](../../../homelab-server-configs/changes/2026-12-19-caddy-notification-integration/RESULT.md#w-024-renewal-accepted) after activation. W-015 still requires workflow and transport dispositions and an authorized rescan.
+
+## December 28 follow-up
+
+AC-013 partial. Docs scripts/audit-repository-actions.sh --enforce
+returned zero violations including workflow step references and actionlint.
+Keep the pinned workflow corrections. [Weekly Nautobot HTTPS](../../../homelab-notification/changes/2026-12-19-fleet-notification-security/RESULT.md#december-22-weekly-acceptance)
+returned authenticated delivery and timer evidence. This closes the
+weekly transport implementation gap. Recurring protection remains with
+Nautobot W-031. [Notification W-029 and W-034](../../../homelab-notification/changes/2026-12-19-fleet-notification-security/WORK.md#next-action)
+retain HTTP and SMTP restrictions. [Registry W-005](../2026-12-15-code-registry-review/RESULT.md#december-28-follow-up)
+cannot prove individual alert removal. No new scan requested.
+
+## AC-027 Instruction inheritance
+
+December 28. Installed the [global rule](../../templates/engineering-methodology.md#workspace-discovery)
+and updated the [review procedure](../../docs/engineering-methodology.md#reviewing-a-shared-rule-change).
+The cleanup skill already covers operational justification. Server Configs
+[W-019](../../../homelab-server-configs/changes/2026-12-19-caddy-workflow-modernization/RESULT.md#december-28-routine-route-and-rebuild-review)
+provides the local hook example. The private snapshots match. All 19
+discovery contexts passed. All 52 case definitions passed offline validation.
+
+Reviewed two fresh hypothetical answers. The routine case allowed the guide
+fix and narrowed the hook while preserving deployment approval. The recovery
+case started the authorized restore within five minutes and allowed unrelated
+work only if recovery stayed on time. Both evaluation threads were archived.
+These targeted checks do not certify every service or measure repeatability.

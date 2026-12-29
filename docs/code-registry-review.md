@@ -8,12 +8,13 @@ within that version.
 
 ## Manual sync
 
-Wait 24 hours after the last code update shown for that vault.
-Batch validated, published changes. Follow the provider’s retry time
-per repository and confirm availability in the account. Do not restart
-the clock from a rejected request or infer it from scan completion. If the
-next Monday copy will meet the deadline, use it instead. After completion,
-verify the analyzed commit and account usage before counting savings.
+Each vault becomes eligible 24 hours after its last manual sync.
+The weekly account copy, scan completion, repository updates and
+rejected requests do not start or reset this clock. Use the account’s
+manual sync status and retry time. If the next Monday copy meets the
+deadline, use it. Otherwise batch validated, published changes before
+an authorized manual sync. Verify the analyzed revision and measured
+usage after processing.
 
 ## Weekly cycle
 

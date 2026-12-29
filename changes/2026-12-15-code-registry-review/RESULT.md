@@ -297,103 +297,23 @@ December 28 even if evaluations are late. No purchase or vault change.
 
 ## W-013 capacity decision and manual sync
 
-Use the [manual sync schedule](#manual-sync-schedule) for the current
-position. There is no documented exclusion capability in the available
+Use the [capacity review](#capacity-reduction-review) for the current
+position. The [manual sync schedule](#manual-sync-schedule) is historical. There is no documented exclusion capability in the available
 evidence. Do not rely on filters to meet the deadline.
 
 ### Earlier estimates before publication
 
-Aaron ruled out vault pauses. Keep all ten active. The December 25
-account total of 577,038 must fall by at least 277,039 to be strictly
-below 300,000. The MCP has no sync, scope or billing action.
+The figures below predate the [published NTP cleanup](#published-ntp-cleanup). Retain recovery and migration inputs. No provider exclusion credit is established. Use the [measured volume](#december-28-follow-up).
 
-The seven original PDFs moved to the local [library](../../../homelab-ntp/ntpsec/docs/REFERENCE-LIBRARY.md).
-Each matched Git and its offline checksum. Nothing has been published.
-Full PDF credit of 229,559 would leave 347,479. The nine homelab and
-skills reports include 97,290 lines classified as Text. This includes
-unknown content until each path is mapped. Never exclude the whole class.
-
-1. Before the December 28 review Aaron should verify the actual billing
-   metric and cutoff timezone.
-   The owner has ruled out extensions and plan changes.
-2. Inventory prose-only paths first. To target 285,000 after full PDF
-   credit, find 62,479 further billable lines. NTP, Server Configs,
-   Monitoring and Skills together have 69,397 Text lines. Even full
-   credit on these would leave 278,082. Preserve executable examples,
-   policy inputs, tests, manifests and local documentation checks.
-3. After authorized publication, record the charged baseline, select
-   manual sync in the account if available and verify the completed
-   revision, three finding categories and charged total. Isolate one
-   scope change at a time. Recheck after Monday replacement. If charges
-   do not drop or safe exclusions fall short, escalate the shortfall
-   before cutoff. No purchase, pause, source deletion or savings assumed.
+[Original record](https://github.com/Racerx323/personal-codex-skills/blob/aeb7681c43c27d4174012c554b2827ecc44b72b5/changes/2026-12-15-code-registry-review/RESULT.md#L304-L330)
 
 ### NTP without PDFs
 
-At d6b4a83 plus the current working changes, Git lists 273 files.
-Seven PDFs and six other binaries leave 260 text files with 71,193
-physical lines. This is distinct from 68,220 estimated non-PDF lines
-in the provider's earlier evaluation. Local Git, Serena and vexp data
-are outside the tracked content. One primary worktree was registered.
-
-| Group | Physical text lines | Disposition |
-| --- | ---: | --- |
-| Server scripts and tests | 42,827 | Keep deployment, safety and recovery contracts. Verify the independent diagnostics below. |
-| NTP history | 11,586 | First consolidation candidate. Preserve a verified immutable revision and update anchors and recovery references before shortening the landing history. |
-| Configs and templates | 4,250 | Retain installation inventory, pins, public verification keys and host profiles. |
-| Server guides and README | 3,999 | Retain operating instructions and link original illustrated manuals. |
-| ntpviz and release operations | 4,333 | Active dashboard, publication, release checking and recovery. |
-| Change records | 2,145 | Keep owner ledgers. The December 15 transport prompt is superseded by W-018. Retire its stale instructions after checking references. |
-| Client, root, CI, policy and license | 2,053 | Retain client installation, workflow, validation and licensing. |
-
-The local document wrapper converted all seven PDFs into 32,769 Markdown
-lines with no image, SVG or embedded image references. Do not replace
-the originals with these conversions. Prefer a versioned reference store
-outside scanned repositories if exclusions are unavailable. Preserve exact
-bytes, diagrams and edition metadata. Verify download, digest and offline
-recovery for all seven before changing links or removing originals. The
-four board images live alongside guides linking external graphics. Check
-illustration equivalence before treating any image as redundant.
-
-Literal caller checks found 13 scripts with no obvious active in-repository
-consumer outside history or tests. Monitoring still uses the statistics
-reader and Munin stage procedure, watchdog recovery uses its inspector,
-and Network binds the NTS transport runner. Keep the leap reader for OBS-05.
-Prioritize the two mDNS diagnostics and the older observation pair for
-owner review against replacement-host and paired Windows procedures.
-Inspect dynamic loading, sealed inputs and their corresponding tests
-before removal. A test-only reference cannot establish retirement.
-[Caddy W-005](../../../homelab-server-configs/changes/2026-12-19-caddy-workflow-modernization/RESULT.md#december-25-caller-check)
-owns the independent consolidation review.
+[Original record](https://github.com/Racerx323/personal-codex-skills/blob/aeb7681c43c27d4174012c554b2827ecc44b72b5/changes/2026-12-15-code-registry-review/RESULT.md#L331-L368)
 
 ### December 25 removal assessment
 
-The nine local repositories above contain 39,902 physical Markdown lines
-in histories and change directories at review. Even one-for-one credit
-would fall short by 7,577 lines after the PDF estimate. Preserve these
-records. Treat the following comparisons as historical estimates only.
-Never assume a physical line equals a billed line.
-
-For the first provider estimate, restrict the proposed scan change to
-Markdown under docs and changes plus HISTORY.md across the eight homelab
-repositories. Omit AGENTS.md and .github from that selection. Keep the
-Skills vault fully covered. Before history consolidation the 226 selected paths total 67,955
-physical lines. Server Configs, NTP, Monitoring and Notification contribute
-58,652. Docs, DNS and Network add 9,303. Scripts contributes zero.
-These overlap the history estimate above. Do not add both estimates.
-The previous illustrative total was 279,524 only with full PDF credit and a
-one-for-one reduction. Review executable content before applying any
-filter. Require actual account usage below 300,000 after replacement.
-
-| NTP group | Physical lines | Recommendation |
-| --- | ---: | --- |
-| Superseded W-018 prompt | 118 | First retirement candidate. No active literal consumer found. Use the owning ledger. |
-| Windows capture, two mDNS diagnostics and two tests | 385 | Keep together until the paired Windows evidence owner confirms retirement. Both tests run in the baseline suite. |
-| Service window observer and test | 1,342 | Archive together only after replacement-host acceptance has an equivalent retained-window reader. |
-| Clockmaker pair observer | 174 | Keep. Clockmaker loads it by path for pairing and includes it in compatibility checks. |
-
-Even retiring the first three groups would save at most 1,845 physical
-lines. Preserve recovery and deployment inputs. [Caddy has a separate assessment](../../../homelab-server-configs/changes/2026-12-19-caddy-workflow-modernization/RESULT.md#december-25-deployment-method).
+[Original record](https://github.com/Racerx323/personal-codex-skills/blob/aeb7681c43c27d4174012c554b2827ecc44b72b5/changes/2026-12-15-code-registry-review/RESULT.md#L369-L397)
 
 ### Published NTP cleanup
 
@@ -436,75 +356,19 @@ below 300,000. Recheck December 28 without assuming an extension.
 
 ## Manual sync schedule
 
-The December 25 provider notices measure 24 hours from the vault’s
-last code update. Both manual requests were blocked. Aaron can retry
-both on December 26 at 13:55 Chicago time if the account still agrees.
-
-| Vault | December 25 update | Retry after December 26 | Published revision |
-| --- | --- | --- | --- |
-| homelab-server-configs | 13:52 | 13:52 | 5edf312 |
-| personal-codex-skills | 13:54 | 13:54 | ee917f1 |
-
-If missed, check current eligibility and the analyzed revision before
-retrying. Skip a vault that already contains the intended revision.
-
-December 25 after publication, all six vault histories still led at the
-previous heads. Prioritize Server Configs and personal skills once each
-is eligible on December 26 and the reduction commits pass CI. Check
-each completed version and account usage separately. Preserve a second
-opportunity a full day later only if further reductions are ready.
-The other four repositories grew slightly. Leave Docs, Monitoring,
-Notification and NTP for the normal Monday replacement. Reconcile
-all ten on December 28 at 07:15 Chicago or on completion. Count only
-current findings. No sync, subscription or vault mutation via MCP.
-
-W-013. Added the per-repository limit to the [weekly guide](../../docs/code-registry-review.md#manual-sync)
-and installed review skill. Metadata validation, four review tests and
-repository hooks passed. See the [installation check](../../docs/current-baseline.md#december-25-code-registry-manual-sync).
-This changes reviewer guidance only.
-
-W-013. The local Server Configs pass consolidated 33 historical W-011
-and W-016 headings into links to their published source. The current
-cold return, failed samples and open mail work remain in place. Caddy
-simplified credential test setup. Neither change has scanner credit.
-Keep the current retry targets until a newer published head is verified.
-
-December 25 follow-up. Reduced repeated receiver and standby enrollment
-history to published references with original headings. Preserve current
-acceptance limits, incident outcomes and open work. New qualification
-code offsets part of the savings. Measure only the published revision.
-No manual update or provider reduction follows from local changes.
+The December 25 attempts were blocked. The December 26 times have
+passed. Check current eligibility using the [weekly guide](../../docs/code-registry-review.md#manual-sync).
+[Original schedule and validation](https://github.com/Racerx323/personal-codex-skills/blob/aeb7681c43c27d4174012c554b2827ecc44b72b5/changes/2026-12-15-code-registry-review/RESULT.md#manual-sync-schedule).
 
 ## December 25 published delta
 
-Authenticated histories still led with e259f0a and 06452d7. Neither
-replacement appeared. Published Git comparisons against 5edf312 and
-ee917f1 yielded 1,921 and 4,875 fewer lines respectively. If every net
-line reduced the prior estimate equally, usage would be 349,833. That
-would still require a reduction of 49,834 to fall strictly below 300,000.
-Use the completed provider replacements and actual charged usage to
-decide. Keep the conditional December 26 opportunity and December 28
-review. No manual sync attempted.
+The [December 28 account measurement](#december-28-follow-up) supersedes both projections. The blocked sync attempts did not establish a new update time.
 
-Notification replaced four superseded Pi-hole preparation sections with
-links to byte-checked published history. The new summaries preserve the
-access failure, recovery requirement and deployment pointers. That edit
-alone removed 91 net lines before new results. It is unpublished. Retain
-the separate credential writer entrypoints until their individual
-execution bundles can verify a shared dependency. No credit assumed.
+[Original record](https://github.com/Racerx323/personal-codex-skills/blob/aeb7681c43c27d4174012c554b2827ecc44b72b5/changes/2026-12-15-code-registry-review/RESULT.md#L478-L495)
 
 ## December 25 late review
 
-W-013. Both provider histories still led with e259f0a and 06452d7 at
-22:51 CST. No new credit confirmed. Server Configs condensed superseded
-Pi-hole readiness and Webmin assessments after comparing the complete
-blocks to published 5edf312. Original headings link to that revision.
-The edit removed 292 net Markdown lines. New functionality elsewhere
-changes the repository total. This work is unpublished and carries no
-assumed billing effect. Aaron should check the account at 13:55 CST
-December 26, skip already updated vaults and compare completed versions
-and actual charged usage. The connected vault history does not report
-account-level charges or update eligibility.
+[Original record](https://github.com/Racerx323/personal-codex-skills/blob/aeb7681c43c27d4174012c554b2827ecc44b72b5/changes/2026-12-15-code-registry-review/RESULT.md#L496-L508)
 
 ## December 26 publication
 
@@ -517,3 +381,109 @@ changes. No sync or account change was performed during reconciliation.
 Aaron checks the provider’s current retry time before requesting a sync.
 The reviewer checks category coverage on December 28 and Aaron confirms
 charged usage and continuity before December 29.
+
+## December 28 review handoff
+
+At 16:59 CST local origin/main references for Server Configs (e43d647)
+and Skills (aeb7681) descended from the [December 26 revisions](#december-26-publication).
+These local references establish neither current remote tips nor provider
+analysis. No completed review or billing receipt was recorded. The 07:15
+review remains overdue. [W-013 and W-005](WORK.md#next-action) retain the
+account and scan checks. No provider operation was performed.
+
+## December 28 follow-up
+
+W-013 failed the strict 300,000 limit. Aaron's volume screen matches
+each of the ten active Home Lab vaults. Source 316,612 plus 39,363 blank
+lines gives 355,975. A reduction of 55,976 is necessary to reach 299,999.
+All ten subscriptions showed active at inspection. December 29 continuity
+remains unknown. No manual sync, account change or rescan.
+
+W-005 partial. All ten versions were ready. Compared the first returned
+history commit to the full GitHub main ref. Eight matched. Docs main
+was d90580b and Skills main aeb7681. History alone does not establish
+scan revision. Endpoint totals cannot substitute for three complete
+category exports. Do not add overlapping counts or infer a clean scan
+from zero. W-005 retains occurrence review. W-013 retains continuity.
+
+| Vault | Version | History | Volume | Code smells | Security endpoint |
+| --- | --- | --- | ---: | ---: | ---: |
+| frame-and-sample | 1.1.9 | 06c5ab2 | 2245 | 0 | 0 |
+| homelab-dns | 1.1.9 | 8e04716 | 14027 | 50 | 0 |
+| homelab-docs | 1.1.6 | 9deec0b | 10065 | 0 | 0 |
+| homelab-monitoring-observability | 1.1.6 | e601f93 | 50827 | 299 | 28 |
+| homelab-network | 1.1.5 | 4ae745d | 17749 | 180 | 7 |
+| homelab-notification | 1.2.0 | 571ab89 | 17679 | 63 | 4 |
+| homelab-ntp | 1.1.6 | ac3ecb9 | 59998 | 461 | 0 |
+| homelab-scripts | 1.1.5 | ae97cb3 | 5228 | 1 | 0 |
+| homelab-server-configs | 1.1.7 | e43d647 | 153767 | 1358 | 0 |
+| personal-codex-skills | 1.1.4 | 103bda8 | 24390 | 302 | 6 |
+
+## Capacity reduction review
+
+December 28, W-013. [Account volume](#december-28-follow-up) remains
+355,975. Keep all ten active. No sync or provider change. The required
+reduction is 55,976. Even source alone exceeds the limit by 16,612.
+
+Compared the nine engineering trees at the returned history tips.
+Outside .github, skills, templates and files named AGENTS.md, LICENSE.md
+or SKILL.md, 366 Markdown files contain 76,239 physical lines. Files
+without fenced blocks account for 28,562. Even full credit for that
+subset leaves 27,414 more to remove. Fence detection is only a screening
+measure. Preserve runbooks, examples, machine inputs and scan coverage.
+
+Indexed 55 historical sections across Monitoring, Notification, Docs
+and Skills against published main commits. Verified original headings,
+nonoverlapping source ranges and byte identity before replacement.
+The Skills main revision already adds 835 net lines beyond the history
+tip. No projected credit. Server Configs fell only 189 lines from
+153,956 at the earlier refresh to 153,767 now. Preserve accepted
+migration manifests, deployment scripts, tests and recovery inputs.
+
+Aaron clarified that remaining over the limit on December 29 freezes
+the account, blocking dashboard access and further updates. The exact
+cutoff time is unknown. Verify any reduction in the account before the
+freeze. No provider exclusion or post-freeze update path is established.
+
+Caddy/tests contains 11,593 physical lines. Even full hypothetical
+credit leaves 44,383 lines still to reduce. Preserve the checks. Review
+overlap under [Caddy W-005](../../../homelab-server-configs/changes/2026-12-19-caddy-workflow-modernization/WORK.md)
+against the failure cases each protects before consolidating.
+
+## December 28 refresh window
+
+W-013 remains P0. The [Monday copy](../../docs/code-registry-review.md#weekly-cycle)
+was expected at 07:00 Central. The next is January 4. The 07:15 review
+does not establish completion. Aaron confirmed all ten manual syncs
+are available. Each vault's 24-hour cooldown starts with its manual
+sync. The weekly copy leaves availability unchanged.
+The freeze hour and processing time remain unknown.
+Aaron kept the inquiry as a draft. No send, sync or publication.
+
+Server Configs retired three superseded Nautobot launchers and playbooks.
+The baseline retains rollback. Host-storage owns transport. The 23
+contract checks, baseline self-test, network handoff test and Caddy
+documentation checks passed. Network retains the consumed route result
+and links to the operation. NTP shares inspection verification and
+execution across two runners. All 187 inspection tests passed. Existing
+sealed inputs stay unchanged. Future inspections require fresh source
+binding. Monitoring retains the Parent timing miss and recovery. Notification
+retired the completed W-015 prompt. Skills now includes both timings.
+
+## Server Configs lifecycle review
+
+December 28, W-013. Server Configs is 21,253 physical lines smaller
+than e43d647, including earlier work. No credit has been measured.
+Preserve the ten available syncs for authorized publication. Check each
+completed revision and the account total. The December 29 risk remains.
+
+| Owner | Decision and remaining check |
+| --- | --- |
+| Nautobot | [Roadmap](../../../homelab-server-configs/Nautobot/docs/ROADMAP.md#operational-follow-ups) tracks migration, storage and schema consolidation. Keep fresh installation, capture, restore and independent workload gates. Verify native module labels before the next continuation. |
+| Caddy and Keepalived | [W-016](../../../homelab-server-configs/changes/2026-12-19-caddy-workflow-modernization/RESULT.md#december-28-ownership-and-artifact-review) shares ownership measurement. Keep VRRP policy with Keepalived and paired installation proof with W-017. |
+| Backblaze and Restic | Retired consumed bootstrap and key paths. Six provider checks passed. Preserve accepted identity, protected rotation, canary and full restore as separate decisions. [Terminal index](../../../homelab-server-configs/backblaze-b2/HISTORY.md). |
+| Watchdog and Foundation | [J2 exception](../../../homelab-server-configs/watchdog/HISTORY.md) supersedes old panic requests. Keep readiness, one-use recovery, card restoration, package and commissioning checks separate. |
+| Webmin and Apache | Retain direct HTTPS, proxy recovery, renewal and key permissions. Webmin W-015 still requires routed denial, trust and recovery. No release of the .51 hold. |
+| msmtp and Needrestart | Keep protected transport selection separate from package reporting and restart policy. Test each caller before consolidating routes. |
+| smartmontools, host-storage and inventory | Inventory selects the transport profile. Keep drive monitoring separate from boot and recovery changes. Do not infer other hosts from the pilot. |
+| Repository tests and history | Keep shared shell and Ansible checks, active decisions, incident findings and recovery records. Use published history for superseded handoffs. No private evidence or tags retired. |

@@ -43,7 +43,8 @@ depends on an actual fleet relationship. Keep independent work local.
 | --- | --- |
 | Global `~/.codex/AGENTS.md` | Chisle, skill selection, failure handling, reassessment, reproducibility, evidence and fixture limits |
 | Workspace `~/code/AGENTS.md` | Discovery order, tooling, trusted destinations, bundle provenance, host continuity and private storage |
-| Repository and service instructions | Mandatory checks, local exceptions, availability, data integrity, recovery and rollout requirements |
+| Repository | Architecture, shared service ownership and repository checks |
+| Component | Service-specific hazards, acceptance criteria and recovery limits |
 
 ## Discovery across repositories
 
@@ -68,7 +69,23 @@ Install [personal skills](installation.md) separately. The global rule selects
 Clear Writing for prose and Change Control for substantial or resumed changes.
 The [change guide](change-control.md) owns the decision flow. Use the
 [cleanup audit](project-cleanup-audit.md) for independent reviews.
-Do not copy policy into individual skill bundles or each new repository.
+
+## Reviewing a shared rule change
+
+Follow [workspace discovery](../templates/engineering-methodology.md#workspace-discovery).
+Trace the changed decision through affected starting directories, skill
+references, operator guides, hook selectors and validators. Keep one owner
+for each rule. For each stricter safeguard, name the failure it prevents
+and when it applies. Remove redundant gates within scope. Give unresolved
+exceptions to their owner without blocking independent work.
+
+Check both discovery and the resulting decisions. Use the existing
+[qualification procedure](../evals/engineering-methodology/qualification.md)
+and inspect the actual answers and affected checks. For example, a typo in
+a runbook should reach the relevant documentation checks without starting
+deployment preparation. A failed migration with uncertain writes must
+preserve its recovery deadline even while unrelated work proceeds.
+Record the observed decisions and any gaps in the owning result.
 
 ## Findings and follow-up
 

@@ -39,9 +39,11 @@ reviewed checkout. Keep private values, raw records and receipts outside Git.
    complete scope and independently supported dispositions for every row
    before accepting a baseline. Report incomplete coverage explicitly.
 
-Wait 24 hours after each vault’s last code update before a manual sync.
-Batch validated, published changes. Follow the account’s retry time for
-each vault. A blocked request does not establish a new update time.
+Expect the weekly account copy Monday at 07:00 America/Chicago.
+Review at 07:15 and verify completion per vault. Each vault can sync
+manually once every 24 hours. Only a manual sync starts its cooldown.
+Scheduled copies and rejected requests do not reset it. Batch validated,
+published changes before using an available sync.
 Verify the completed revision and measured usage before claiming savings.
 
 Obtain separate authorization for live contact or changes, credential

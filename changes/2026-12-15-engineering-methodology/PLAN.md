@@ -1019,3 +1019,9 @@ W-059. Compare the fleet summary to owner evidence and reconcile eligible
 manual reminders in the same review. Exercise a stale summary with a clean
 audit, a verified reminder and an explicit read-only exception. Check the
 installed policy, skill and affected portfolio views before closing.
+
+## AC-027 Instruction inheritance
+
+W-060. Keep shared requirements at their owner. Check that routine fixes
+proceed within scope and justified recovery deadlines survive local review.
+Verify nested discovery and both decisions after installation.

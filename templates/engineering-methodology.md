@@ -6,16 +6,19 @@ required tests and approval boundaries. Stop on uncertain state or authority.
 
 ## Workspace discovery
 
-When working in `$HOME/code` or any checkout beneath it, read
-`$HOME/code/AGENTS.md` before repository work if its contents are absent
-from the active context. Use the actual file, including when starting inside
-a repository or nested component. When moving into a project, read any
-missing repository and service instructions along the path to the work.
-Apply workspace tooling, discovery order, storage and operational constraints
-alongside local safeguards. If unavailable, report the gap before affected
-work. Use the standing authority below. Do not infer extra permissions. After changing installed
-global or workspace instructions, reconcile the private snapshots using
-the workspace procedure.
+Under `$HOME/code`, read the actual `$HOME/code/AGENTS.md` if missing from
+context, even when starting in a checkout. Read missing repository and
+component instructions along each affected path. Report gaps before affected
+work. Inherit global methodology and workspace tooling, storage and safety
+rules. Add only requirements unique to the narrower scope. Justify stricter
+rules by the risk they prevent and when they apply. Preserve fail-forward
+correction at every level within existing authority. Never infer permission.
+
+When shared guidance changes, trace affected instructions, skills, runbooks
+and executable checks. Reconcile duplicates and obsolete gates within scope.
+Verify discovery and test actual decisions on a routine fix and an adverse
+case. Check that safe work proceeds and required recovery still takes priority.
+Reconcile installed global or workspace edits with the private snapshots.
 
 ## MCP discovery and credentials
 

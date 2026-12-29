@@ -2,6 +2,10 @@
 
 ## Current position
 
+December 28. [W-060 verified](RESULT.md#ac-027-instruction-inheritance). W-015 remains next.
+
+December 28 CST. [W-015 controls reviewed](RESULT.md#december-28-follow-up). Rescan remains blocked.
+
 December 25 evening. W-024 returned both post-renewal results.
 
 December 25. [Weekly HTTPS accepted](../../../homelab-notification/changes/2026-12-19-fleet-notification-security/RESULT.md#december-22-weekly-acceptance). [W-024 passed](RESULT.md#w-024-return). Findings and rescan remain open.
@@ -20,7 +24,7 @@ The W-015 block remains specific to security acceptance.
 
 ## Next action
 
-W-015. Security reviewer to reconcile the remaining workflow and transport findings with service owners. Obtain separate authorization for the rescan.
+W-015. Security reviewer to match the original workflow and weekly transport locations to complete replacement exports. Obtain separate rescan authority before initiating a scan. Track W-031 and listener restrictions independently.
 
 ## Standing limits
 
@@ -45,12 +49,13 @@ No cleanup or reboot is authorized. Follow the receiving records below.
 | W-012 | AC-012 | Resolved | Verify local checks and inspect three independent trials. [Review](RESULT.md#ac-012-qualification). |
 | W-013 | AC-013 | Resolved | Check the authenticated report against source and distinguish digest alerts from other findings. [Review](RESULT.md#ac-013-field-evaluation). |
 | W-014 | AC-013 | Resolved | [W-051 deployment comparison](../../../homelab-monitoring-observability/changes/2026-12-14-netdata/RESULT.md#w-051-handoff) records approval and baseline gaps. Backup acceptance remains with Monitoring. |
-| W-015 | AC-013 | Blocked | Workflow and notification owners to review action pins and transport at the next security review. See private review under approval-O4r7vpSw. Close on documented disposition and rescan. [Local corrections and remaining acceptance](RESULT.md#w-015-security-review). Fresh workflows updated. Received [W-024 reboot evidence](../../../homelab-server-configs/changes/2026-12-19-caddy-notification-integration/WORK.md). Both renewal checks passed. [Weekly delivery passed](../../../homelab-notification/changes/2026-12-19-fleet-notification-security/RESULT.md#december-22-weekly-acceptance). W-031 covers recurring protection separately. Publication, rollout and rescan require separate authority. |
+| W-015 | AC-013 | Blocked | [December 28 control review](RESULT.md#december-28-follow-up) returned both dispositions. Verify scanner coverage. See private review under approval-O4r7vpSw. Close on documented disposition and rescan. [Local corrections and remaining acceptance](RESULT.md#w-015-security-review). Fresh workflows updated. Received [W-024 reboot evidence](../../../homelab-server-configs/changes/2026-12-19-caddy-notification-integration/WORK.md). Both renewal checks passed. [Weekly delivery passed](../../../homelab-notification/changes/2026-12-19-fleet-notification-security/RESULT.md#december-22-weekly-acceptance). W-031 covers recurring protection separately. Publication, rollout and rescan require separate authority. |
 | W-016 | AC-011 | Resolved | Removed manual digest entry in the extensionless NTP launcher. [Offline prompt, worker binding and recovery checks](RESULT.md#w-011-executable-follow-up). |
 | W-017 | AC-013 | Resolved | Shared audit missed step references. Detected twelve before pinning and zero after. See [results](RESULT.md#w-015-security-review). |
 | W-019 | AC-013 | Resolved | Remove only unused exact server exceptions. Removed twelve after default and all-ref history scans. Preserved multiline matches. [Evidence](RESULT.md#w-015-security-review). |
 | W-020 | AC-014 | Resolved | [Installation, verified backups, snapshots and three behavioral trials](RESULT.md#ac-014-installation-and-handoff). |
 | W-050 | AC-024 | Resolved | Skills installed [proportional acceptance](RESULT.md#ac-024-proportional-acceptance). Review if an unsupported threshold blocks work again. |
+| W-060 | AC-027 | Resolved | Skills owner verified [instruction inheritance](RESULT.md#ac-027-instruction-inheritance). Recheck affected decisions when shared rules change. |
 | W-059 | AC-026 | Resolved | P1. [Review repairs](RESULT.md#ac-026-portfolio-review-repairs) and installed guidance verified. |
 | W-058 | AC-025 | Resolved | P1. Workspace tooling reproduced the logout failure. Use the [tested launch checks](RESULT.md#launch-and-reconciliation) before reuse. [December 22 reconciliation](RESULT.md#december-22-wrapper-review) found the wrapper omitted the correction. Reopen if the verified procedure disagrees. |
 | W-049 | AC-023 | Resolved | Skills verified [offline and online transitions](RESULT.md#ac-023-offline-and-online-transitions) in two fresh sessions. Recheck on scope drift. |
@@ -97,7 +102,7 @@ AC-015 now belongs to Notification. It does not gate the NTP pilot.
   "project": "engineering-methodology",
   "owner": "personal-codex-skills",
   "status": "blocked",
-  "last_reconciled": "2026-12-25",
+  "last_reconciled": "2026-12-28",
   "next_action": "W-015",
   "blocked_by": [
     "W-015 requires finding dispositions and an authorized rescan"

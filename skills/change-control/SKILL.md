@@ -22,13 +22,18 @@ adds no deployment authority, mandatory approval stages, or external services.
 3. Reuse equivalent existing documents by recording their role-to-path mapping
    at the top of the work ledger. Do not create parallel plans, issue trackers,
    or handoff documents, or reorganize historical records without scope to do so.
-4. Copy the [plan](assets/PLAN.md) and [work ledger](assets/WORK.md) templates.
-   Start the [result](assets/RESULT.md) with the first work product or check,
-   including a failed check. Leave the verdict pending until assessment.
-   For advisory requests, describe the workflow within read-only boundaries.
+4. Only when records are missing, use the [plan](assets/PLAN.md),
+   [work ledger](assets/WORK.md) and [result](assets/RESULT.md) templates.
+   Start results with the first check, even a failure. Reserve the verdict
+   for acceptance review. Keep advisory work within read-only limits.
 
-Do not make the user choose routine filenames or implementation details. Ask
-only when missing information changes the objective, acceptance, or authority.
+Use the existing task to distinguish ongoing service behavior from temporary
+commissioning, migration or experiments. Give temporary work an end condition.
+Tie tests to supported behavior. On completion check recovery, consumers,
+data, reminders and retention. Retire authorized temporary work, preserve
+historical proof and assign any remaining duty. No per-file register.
+Keep changing facts at one owner. Link handoffs and update affected decisions
+without copying the owner's status history.
 
 ### Classify and reconcile
 

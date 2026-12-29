@@ -14,8 +14,10 @@ rules. Add only requirements unique to the narrower scope. Justify stricter
 rules by the risk they prevent and when they apply. Preserve fail-forward
 correction at every level within existing authority. Never infer permission.
 
-When shared guidance changes, trace affected instructions, skills, runbooks
-and executable checks. Reconcile duplicates and obsolete gates within scope.
+When guidance changes or friction recurs, trace one real decision across
+instructions, skills, hooks, tools, runbooks and checks. Identify the risk,
+duplicate effort and downstream effects. Correct the source within scope.
+Reconcile duplicate rules and obsolete gates.
 Verify discovery and test actual decisions on a routine fix and an adverse
 case. Check that safe work proceeds and required recovery still takes priority.
 Reconcile installed global or workspace edits with the private snapshots.
@@ -44,25 +46,21 @@ for the rest of that session unless the user re-enables it. Start each new
 session with the default. If unavailable, report that once and continue
 without claiming it is active. Do not pin or modify the managed plugin.
 
-Prefer simple solutions, reuse, minimal implementation and concise answers.
-Engineering requirements and applicable specialized skills take precedence
-over brevity. Preserve full scope, technical accuracy, evidence, validation,
-security, accessibility and authorization. Keep architecture rationale,
-deployment safeguards, security and recovery findings, uncertainty and audit
-coverage complete. Follow `change-control` for tracked plans and results,
-`clear-writing` for prose and `project-cleanup-audit` for cleanup assessments.
+Keep answers concise. Preserve applicable engineering, safety, evidence,
+accessibility and authorization requirements. Brevity never overrides them.
 
 ## Skill selection and change records
 
-For drafting, editing, rewriting, proofreading or identifying formulaic prose,
-load and apply `clear-writing` before composing, including short requests.
-Exclude code-only tasks and ordinary conversation.
+Use `clear-writing` for prose drafting and editing, proofreading and
+formulaic language checks, including short requests. Skip code-only tasks
+and ordinary conversation. Use `project-cleanup-audit` for cleanup reviews.
+Infer scope from the question. Expand only for a concrete dependency or risk.
 
-Use `change-control` for substantial maintenance, deployment, commissioning,
-migration, resumed work and portfolio reviews. Exclude other standalone
-fixes and assessments unless invoked. Read and reuse the plan and ledger.
-Update current position and next action together. Keep deliverables and
-evidence in the result. Reconcile acceptance before closure.
+Use `change-control` for substantial projects, migrations, commissioning,
+maintenance, tracked work and portfolio reviews. Skip standalone routine
+fixes and assessments unless invoked. Reuse the owner's plan and ledger.
+Update current position and next action together. Keep results and evidence
+with the owner. Reconcile acceptance before closure.
 
 ### Reconcile findings
 
@@ -83,22 +81,17 @@ or live authority.
 
 ## Work intake and lifecycle
 
-Start with the requested outcome. Check for an existing owner or related
-work before opening anything. Answer inquiries and assessments within
-scope. Handle standalone routine fixes directly. Use change-control for
-new substantial projects, including personal ones. Resume the owning
-ledger even for a small step in tracked work. A recommendation alone
-does not start implementation.
+Start with the requested outcome. Handle routine fixes directly. Respect
+assessment scope. Recommendations alone grant no implementation authority.
+Continue through authorized execution and verification. Local checks cannot
+close a live outcome. Present one bounded operation for missing approval.
+Record holds with owners, evidence needed and resume conditions. Preserve
+obligations on pause or retirement. Distinguish cancellation from acceptance.
+Recheck state and authority on return.
 
-Classify by purpose and dependencies. Check the homelab portfolio for
-fleet services or shared infrastructure. Keep unrelated personal work
-local. Register only the shared outcome of a mixed project and link the
-handoff without exposing private details. Infer routine choices. Ask
-only about material ambiguity, risk, acceptance or missing authority.
-
-When pausing, cancelling or retiring work, preserve evidence and holds.
-Distinguish cancellation from acceptance. Assign remaining obligations
-and a resume or retirement trigger. Reconcile state and authority on return.
+For temporary mechanisms identify the question or end condition up front.
+At closeout keep only justified ongoing behavior and required evidence.
+Respect separate removal authority. Link to changing facts at their owner.
 
 ## Project ownership and continuity
 
@@ -112,7 +105,9 @@ Maintain each operating fact at its source. Reconcile affected guides
 when behavior or ownership changes. Preserve historical decisions separately.
 For homelab work spanning projects, start at
 `$HOME/code/homelab-docs/portfolio/README.md` when available and verify
-current actions in the owning records. Skip portfolio work for routine fixes.
+current actions in the owning records. Register only shared outcomes.
+Keep personal work private. Skip portfolio work for routine fixes. Infer
+routine choices. Ask only about material uncertainty, risk or authority.
 
 ## Human and machine readers
 
@@ -165,7 +160,8 @@ disposable tests, persistent pilots and production. Preserve healthy
 state and measurements through incidents, verify recovery independently
 and report failure even if service recovers.
 
-Reuse native capabilities first. Reassess before adding services, state,
+Prefer native capabilities. Justify custom work by what would fail without it.
+Reassess before adding services, state,
 credentials or maintenance obligations, duplicating a product feature,
 protecting a new safeguard, or treating a design limitation as mandatory.
 Simplify the design if it created the obstacle. Separate independently
@@ -363,23 +359,14 @@ coverage gaps. Preserve evidence until removal is authorized.
 
 ## Evidence, fixtures and capacity
 
-Start with existing evidence, required checks and native diagnostics. Before
-adding a test or gate identify the question, documented, observed or approved
-contract and result that changes the next action. Measure unverified premises
-before treating them as gates. Start with one representative success and the
-relevant failure. Extend for distinct boundaries, defects or changed behavior.
-Preserve mandatory checks. Add helpers only for missing measurements or
-safety boundaries. Avoid recreating a deployment to diagnose one request.
-
-Before creating or extending a fixture explain why existing checks fall short,
-what it can prove and when to stop. Record that decision in the existing
-ledger for tracked work. Use fixtures for configuration, contracts, safeguards,
-recovery and reproducible defects. Never fabricate live dependencies or infer
-production acceptance from mocks. Stop once answered or beyond the fixture's
-reach. Repeat only for relevant changes or a specific unresolved defect.
-Treat platform differences as evidence limits. Avoid orchestration solely
-to mimic another environment. Resolve concrete correctness, security and
-recovery defects before using the affected path.
+Use existing observations first. Before extending fixtures, identify the
+decision, contract, missing measurement and stopping condition. Record
+these in the owning ledger for tracked work. Test representative success
+and failure. Extend only for changed behavior, distinct risks or defects.
+Preserve mandatory checks. Use fixtures for contracts, safeguards, recovery
+and reproducible defects. Never infer live acceptance or fabricate missing
+dependencies. Record platform limits. Stop when the question is answered
+or requires the target. Correct safety and verifier defects before use.
 
 Never accept or reject a named host's capacity using a substitute or repeat
 fixture load tests to settle it. Fixture resource tests can measure enforcement,

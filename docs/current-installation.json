@@ -207,47 +207,52 @@
       "qualification": "evals/codebase-memory/qualification.json"
     },
     "change-control": {
-      "observation_date": "2026-12-24",
+      "observation_date": "2026-12-29",
       "source_directory": "skills/change-control",
       "installed_directory": "$HOME/.agents/skills/change-control",
-      "source_base_commit": "8d78a38c8d3d5dd74c8ff3c46a303918c241817d",
-      "source_state": "Reviewed working tree with portfolio repair during review.",
+      "source_base_commit": "9cb86cee2a883d8ea9b3f1fd9d98b16b1b47dfc9",
+      "source_state": "Reviewed lifecycle, reuse and handoff changes.",
       "source_matches_installed": true,
       "files": {
-        "SKILL.md": "4f972f1e8299bd3783f010a9db0f9bd9e8250473f8b8ef8136f33469e58b1d3c",
+        "SKILL.md": "5297960400486fd446f980cee6778385fb2c2377bf5f9fa9e6f037bccc3b2097",
         "assets/RESULT.md": "da7a7399f95da3880b76aa8e5009bd3cad7f222a4a8151e33167dbc07e99252d",
         "assets/PLAN.md": "1e8252c3838f1b9adb0fc127715b2dfd0b71c8b0b4141c7ec2c8ce4831cf1c1e",
         "assets/WORK.md": "42c4e6e846f00af6785a06cf77ebd3477b48da6f2005dea11c904a2d715df64b"
       },
-      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/portfolio-review-20261224/change-control",
+      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/simplify-_oc0_bci/change-control",
       "backup_verified": true,
       "prior_installation": "Full bundle verified against prior manifest.",
       "rollback_rehearsal": "Previous bundle verified by content. No rollback performed.",
       "workspace_routing_file": "$HOME/code/AGENTS.md",
-      "workspace_routing_before_sha256": "376ddc0679770907d646f3e170ed1b40a65818c7683cdd4442ea0deb7d450fb3",
-      "workspace_routing_after_sha256": "376ddc0679770907d646f3e170ed1b40a65818c7683cdd4442ea0deb7d450fb3",
-      "discovery": "Fresh Codex prompt includes the revised methodology once and workspace instructions.",
+      "workspace_routing_before_sha256": "42559c3001e74ef202b9a3ab66f4c2ccd538d0d2a858d5ba6174eccc5c755877",
+      "workspace_routing_after_sha256": "42559c3001e74ef202b9a3ab66f4c2ccd538d0d2a858d5ba6174eccc5c755877",
+      "discovery": {
+        "client": "Ubuntu/WSL fresh Codex app-server",
+        "version": "codex-cli 0.180.0",
+        "enabled": true,
+        "observed_reads": "Fresh discovery from Skills, Caddy, Nautobot and NTP. See AC-029 for behavior limits."
+      },
       "qualification": "evals/change-control/qualification.md"
     },
     "project-cleanup-audit": {
-      "observation_date": "2026-12-21",
+      "observation_date": "2026-12-29",
       "source_directory": "skills/project-cleanup-audit",
       "installed_directory": "$HOME/.agents/skills/project-cleanup-audit",
-      "source_state": "Reviewed working tree with temporary checkout lifecycle and retirement guidance.",
+      "source_state": "Reviewed scope selection and cross-tool friction checks.",
       "source_matches_installed": true,
       "files": {
-        "SKILL.md": "0a4b3719ecc63f4e885d96330383fcf58c3a2969ecb8916355b258ee8e9cbe43",
+        "SKILL.md": "a9f6ceeeaedda47cd6b1279b6af4b5938a3ac795d3ea7320d5d05cb72f3036e3",
         "references/nautobot.md": "bc31b359fb3ec2acb9407e3e695e3cf12d35cc8e50cc211460d3e2540177d4ca"
       },
       "discovery": {
         "client": "Ubuntu/WSL fresh Codex app-server",
-        "version": "codex-cli 0.179.0",
+        "version": "codex-cli 0.180.0",
         "enabled": true,
-        "observed_reads": "W-037 force reload enabled in Skills and Monitoring. No model read trial."
+        "observed_reads": "Fresh discovery from Skills, Caddy, Nautobot and NTP. See AC-029 for behavior limits."
       },
       "qualification": "evals/project-cleanup-audit/qualification.md",
-      "source_base_commit": "7835fc17f7d6c94ef33490f4d00eafcd9b411874",
-      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/worktree-retirement-ri41_0d9/project-cleanup-audit",
+      "source_base_commit": "9cb86cee2a883d8ea9b3f1fd9d98b16b1b47dfc9",
+      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/simplify-_oc0_bci/project-cleanup-audit",
       "backup_verified": true,
       "prior_installation": "Full bundle verified against prior manifest.",
       "rollback_rehearsal": "Verified prior, candidate and restored file sets by digest in disposable scratch."
@@ -316,17 +321,23 @@
       "installed_directory": "$HOME/.agents/skills/code-registry-review",
       "source_matches_installed": true,
       "files": {
-        "SKILL.md": "429febc66323a097571d698efdf797af0316241b58e61b8f7697041c00d49d63",
+        "SKILL.md": "15e61e864f76880d812f4052686409e2e43c25fbfbc4559225eeb77bd094c696",
         "agents/openai.yaml": "c3403b09e8a7c619c7e383b4947f2c7e525d208b4a94b0cddcb75e25c46743dd",
         "references/assessment.md": "edaae7d34a9d9dd87f685a94e91eceef487b198c25b38c8ff6f30e93784a62fe",
         "references/records.md": "2bb1ec858792456d6f66adb63e85eebcccb95d209a1a139e95b19e8f9c54c759",
         "scripts/code_registry.py": "62e03e62a4eccd34ebdb4d41df60536d85ae2693eb5ea8993598bd7381693dbf"
       },
-      "observation_date": "2026-12-25",
-      "source_commit": "ee917f18fe9b4501c04c33a56bd736fcec0c1d70",
-      "source_state": "Base plus reviewed manual sync instructions identified by file hashes.",
+      "observation_date": "2026-12-29",
+      "source_commit": "9cb86cee2a883d8ea9b3f1fd9d98b16b1b47dfc9",
+      "source_state": "Committed weekly cycle and manual cooldown correction.",
       "backup_verified": true,
-      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/20261225-update-clock/code-registry-review"
+      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/simplify-_oc0_bci/code-registry-review",
+      "discovery": {
+        "client": "Ubuntu/WSL fresh Codex app-server",
+        "version": "codex-cli 0.180.0",
+        "enabled": true,
+        "observed_reads": "Fresh discovery from Skills, Caddy, Nautobot and NTP. See AC-029 for behavior limits."
+      }
     },
     "performance-review": {
       "source_directory": "skills/performance-review",
@@ -358,5 +369,5 @@
     "backup_sha256": "8e24b4ffcd0b8d35b76efcbd2f0ddc0d902cdd3fc06a611b052682939741186c"
   },
   "note": "December 14 updated Playwright CLI, LikeC4 DSL, Harness Engineering, Clear Writing, Book-to-Skill and Codebase Memory. Clear Writing routing evidence dates from November 3. Other skills retain their own observations.",
-  "last_updated": "2026-12-21"
+  "last_updated": "2026-12-29"
 }

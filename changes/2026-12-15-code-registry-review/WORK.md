@@ -2,7 +2,10 @@
 
 ## Current position
 
-December 28 CST. [W-013 lifecycle review](RESULT.md#server-configs-lifecycle-review) remains P0. An over-limit freeze on December 29 would block dashboard access and updates. [All ten manual syncs are available](RESULT.md#december-28-refresh-window). Preserve them for validated, published changes. W-005 review performed with coverage gaps.
+December 29, 11:06 CST. [W-013 continuity check](RESULT.md#december-29-continuity-check)
+remains P0. The pre-cutoff check is overdue. All ten vaults still answer
+the listing request at their December 28 versions. Account access and
+charged volume need confirmation. W-005 coverage remains incomplete.
 
 ## Earlier review
 
@@ -28,11 +31,11 @@ December 22. [W-005 comparison](RESULT.md#december-21-copy-review) found incompl
 
 ## Next action
 
-W-013. Treat December 29 as a hard freeze if over capacity. Aaron
-reports dashboard access and updates will then be unavailable.
-Confirm the cutoff time and whether any reduction can finish before it.
-Do not rely on a post-freeze sync. Preserve all ten vaults and coverage.
-W-005 still requires complete category exports and revision evidence.
+W-013. Aaron should check the dashboard, charged volume and provider
+update eligibility now without consuming a sync. If restricted, establish
+the provider's recovery terms. Otherwise confirm the cutoff and processing
+window before considering a sync. Preserve all ten vaults. W-005 needs
+complete category exports and revision evidence.
 
 ## Tasks and findings
 
@@ -50,7 +53,7 @@ W-005 still requires complete category exports and revision evidence.
 | W-010 | AC-003 | Resolved | NTP maintainer corrected all three input boundaries locally. Existing tests missed post-check replacement. Focused checks now cover verified execution, drift and the historical recovery launcher as evidence only. Before use, rebuild and approve a fresh bundle. Publication and rescan remain pending. |
 | W-011 | AC-003 | Deferred | The 173 gaps limit historical acceptance. Revisit only for a reproduced current finding or independent recovery obligation. No historical queue. |
 | W-012 | AC-003 | Resolved | Replaced two missing mirror URLs with dated Debian snapshot URLs. All 56 foundation packages passed fresh retrieval, verification and identity checks. Require fresh signed resolution against the new manifest before installation. |
-| W-013 | AC-004 | Open | P0. Aaron and repository owners to verify the [December 29 capacity risk](RESULT.md#december-25-volume-and-weekly-scope). Keep all ten vaults below 300,000 charged lines before December 29. No extension, upgrade, pause or assumed exclusions. [December 28 volume failed](RESULT.md#december-28-follow-up). [Confirm continuity and measured reduction](RESULT.md#capacity-reduction-review). |
+| W-013 | AC-004 | Open | P0. Aaron and repository owners to verify the [December 29 capacity risk](RESULT.md#december-25-volume-and-weekly-scope). The pre-December 29 target was below 300,000 charged lines across all ten vaults. [Continuity still unconfirmed](RESULT.md#december-29-continuity-check). No extension, upgrade, pause or assumed exclusions. [December 28 volume failed](RESULT.md#december-28-follow-up). [Confirm continuity and measured reduction](RESULT.md#capacity-reduction-review). |
 
 ## Standing limits
 
@@ -65,7 +68,7 @@ authority carries forward from a dated record.
   "project": "code-registry-review",
   "owner": "personal-codex-skills",
   "status": "in-progress",
-  "last_reconciled": "2026-12-28",
+  "last_reconciled": "2026-12-29",
   "next_action": "W-013",
   "blocked_by": [
     "W-005 acceptance needs complete coverage and revision evidence for the current scan"

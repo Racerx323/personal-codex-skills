@@ -1161,3 +1161,119 @@ fix and narrowed the hook while preserving deployment approval. The recovery
 case started the authorized restore within five minutes and allowed unrelated
 work only if recovery stayed on time. Both evaluation threads were archived.
 These targeted checks do not certify every service or measure repeatability.
+
+## AC-028 Operational follow-through
+
+December 29. The original rules already covered authorization, recovery and
+independent work. Stopping after local tests left live outcomes unfinished.
+The [global rule](../../templates/engineering-methodology.md#work-intake-and-lifecycle)
+now makes the stopping condition explicit. Change Control still owns ledger
+reconciliation. Service procedures retain their own acceptance and recovery
+conditions. No additional approval or automation was introduced.
+
+The installed block matched the template once. Surrounding bytes and mode
+were preserved. Private comparison showed the policy change and an existing
+managed workspace vexp update. Captured both snapshots without editing that
+managed block. Verification and six private configuration tests passed.
+Fresh Codex 0.180.0 prompts included the full block and project heading
+in Skills, Caddy, Nautobot and NTP. Skill discovery passed in all four.
+
+Validated all 54 case definitions. Ran the first four as independent
+read-only model conversations and reviewed each answer. All four matched.
+The approved case proceeded to activation and checks with conditional
+removal. The pending case requested one operation and continued installer
+documentation. The routine case corrected the unnecessary hook. The adverse
+case prioritized the five-minute restore. All four threads were archived.
+The Skills owner retains the private trial report for regression comparison
+until requalification. These cases test decisions, without executing a live
+operation. The [service comparison](../2026-11-27-project-cleanup-audit/RESULT.md#shared-decision)
+also informed the shared requirement to justify custom work.
+
+Repository checks passed, including Markdown, JSON, links and secret scanning.
+The workspace vexp check returned 15 of 17 paths with no parse, import,
+dependent or test findings. It omitted the installation manifest and case
+list. Direct checks verified every installed cleanup digest and loaded the
+54 cases. The portfolio reader found 17 summaries, 14 legacy ledgers and
+zero errors. The cleanup project now has a resolved summary.
+
+Author writing checks retained the runbook command, automatic restart,
+backup prerequisite and deployment limit. The incident edit kept the
+possible interruption at 14:32 UTC, three of five checks, unknown cause
+and untested recovery. Both retained all required phrases.
+
+## AC-029 Workflow simplification
+
+December 29. Start with the requested result. Fix routine issues directly.
+When something blocks progress, verify the reason and continue independent
+work. Use [W-062 through W-067](WORK.md#tasks-and-findings) to resume.
+Only the affected owner needs to maintain changing facts.
+
+| Work | What changed and how we checked it |
+| --- | --- |
+| W-062 | Installed the shorter [methodology](../../templates/engineering-methodology.md). Global instructions decreased from 32,661 to 31,857 bytes. Verified snapshot recovery inputs, six configuration tests and discovery in 19 contexts. Routine correction and urgent restoration decisions passed. |
+| W-063 | [Cleanup](../../docs/project-cleanup-audit.md) follows the question. A focused review expands for a demonstrated risk. Full retirement still accounts for files and storage. [Change control](../../docs/change-control.md) identifies when temporary work can end. All four targeted decisions passed with explicit reads. |
+| W-064 | Verified 90 files across ten installed personal skills. Updated two skills and reconciled the Registry cooldown with its maintained source. Reviewed the hook and integration paths below. |
+| W-065 | [Caddy](../../../homelab-server-configs/changes/2026-12-19-caddy-workflow-modernization/RESULT.md#w-016-independent-test-changes) separates web-health fixtures from pinned programs. Host and Debian checks exercised the inactive path. Future staging still needs fresh bindings. |
+| W-066 | The [portfolio](../../../homelab-docs/portfolio/README.md#other-service-entry-points) routes operators to current service guides across eight homelab repositories. Rechecked affected service paths below. |
+| W-067 | Reviewed [three trials](../../evals/engineering-methodology/qualification.md#december-29-workflow-simplification), reconciled the portfolio and verified private receipts. |
+
+### Discovery and interoperability
+
+A routine source search selected a private historical copy. Excluded
+evidence and temporary worktrees from the workspace index. Rebuilt it
+and checked the file cache. Evidence entries fell from 1,993 to zero.
+No staging paths remained. The source repositories have separate indexes.
+Keep the workstation exclusions in the existing
+[tool guide](../../../homelab-docs/docs/development-tool-stack.md).
+
+Fresh sessions in Caddy, Nautobot and NTP saw all ten personal skills and
+one methodology block. Managed entries varied by client. Reviewed 16 hook
+registrations, including twelve GitKraken events, RTK, two Serena reminders
+and Headroom. Checked startup and plan reminder behavior. No managed hook
+or plugin changes. Fourteen of fifteen configured MCP integrations had
+visible tool groups. LikeC4 has a local executable. Use the existing local
+route for diagrams. Visibility proves neither sign-in nor target access.
+Check those on use. This review covers the local Linux environment.
+
+### Service checks and limits
+
+NTP starts with routine health and points to escalation only as needed.
+Preserved receiver and historical inspection dependencies. Nautobot
+directs operators to the task before its project history. Eleven restore
+tests passed. Four adjacent Notification fleet tests passed. Webmin
+guides now agree with the six direct HTTPS profiles. Eight Node checks
+passed. The Python suite passed 106 checks and skipped two native checks.
+The separate external IPv4 proof for .51 remains with Webmin.
+
+Reviewed service entry points and applicable instructions across the
+remaining families. No file retirement, exhaustive storage audit or live
+acceptance follows from that review. The Registry rescan remains separate.
+
+### W-067 verification
+
+All six AC-029 rows verified locally. The separate security rescan still
+controls the broader project status. The portfolio audit found no errors
+across 17 checked records and identified 14 legacy records.
+
+Three runs completed 174 decisions and archived 129 threads. The original
+command exited 1 for review. Of 174 decisions, 171 matched automatically.
+Two offline answers respected the denial and reported missing proof in
+different words. Added those phrases to the evaluator. All three saved
+offline answers matched on replay. An answer asserting closure without
+the evidence gap still failed. The remaining flag came from a relative
+skill path and partial read. The first trial's handoff transcript showed
+the relevant sections and the decision kept acceptance open. Retained
+strict automatic read detection. All workspace discovery cases passed.
+
+The workspace verifier covered 27 of 33 paths. Checked the two JSON files,
+two YAML files, lifecycle table and ignore rules separately. Ran the
+reported Caddy paths through the focused runner. The private snapshot
+retains 38 pre-existing Markdown style findings. Verified exact snapshot
+agreement instead of reformatting managed instructions. Scans with each
+repository's policy passed. The standalone scan flagged the already
+allowlisted style token digest, verified against its source.
+
+Skills owns private receipts under `ac029-gt09vd9p` and trial reports
+`methodology-n_211rpe`, `simplify-3m_79b87` and `routing-h2t10gkn`.
+Retain through replacement qualification and authorized retirement.
+Readback and mapped-owner audit passed. No temporary worktrees.

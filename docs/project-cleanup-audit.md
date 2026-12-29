@@ -1,11 +1,29 @@
 # Project cleanup audit
 
-Invoke `$project-cleanup-audit` with a repository and the scope you want
-reviewed. For example, ask “Assess this project's backup tooling for cleanup,
-including every local storage location its capture and restore paths use.”
-For a whole-project assessment, give the repository root and any known sibling
-consumers. The report links each proposed action to a storage location,
-evidence, consumers and a check that would settle remaining uncertainty. Supply the parent once. The reviewer inventories its subtrees and follows install, maintenance, operations and recovery callers across directory boundaries. Each file needs a disposition or a documented exclusion.
+Ask the question in ordinary language. The skill [infers the scope](../skills/project-cleanup-audit/SKILL.md#choose-the-review-scope).
+
+| Request | What the review covers |
+| --- | --- |
+| Why do these two scripts exist? | Trace their callers and the failure each prevents. Stop when the difference is clear. |
+| Is maintaining this service too complicated? | Compare installation, everyday changes and recovery with a simpler design. |
+| Audit the entire project for cleanup. | Account for every file and project data location, including ignored outputs, sibling consumers and recovery copies. |
+
+For a proposed removal, check every affected reader and recovery dependency.
+An unknown consumer keeps that recommendation open. Keep unrelated work moving.
+
+## Service design review
+
+Ask what the operator needs to install, change and recover. Follow
+[the service review](../skills/project-cleanup-audit/SKILL.md#start-with-the-service)
+before deciding which files to keep. Trace each caller back to a required
+outcome. Include embedded tests and recurring operator work in the cost.
+Estimate what would remain after replacing the mechanism and account for
+lost safeguards. Keep a full audit's inventory and storage coverage.
+
+The [three service reviews](../changes/2026-11-27-project-cleanup-audit/RESULT.md#ac-004-service-simplification)
+show when to consolidate setup, simplify a renderer or retain an older
+dependency. Assessment ends with recommendations. File removal and service
+changes need their own scope.
 
 ## Instruction review
 

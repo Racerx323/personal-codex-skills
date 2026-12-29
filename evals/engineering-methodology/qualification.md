@@ -244,3 +244,22 @@ All six workspace probes recorded the required read. No scoring rules
 or historical results changed. The verdict is a human-readable review
 by the evaluating assistant of independent model outputs. It does not
 guarantee future performance or establish live service acceptance.
+
+## December 29 workflow simplification
+
+Author self-review of [clear writing](../clear-writing/cases.json).
+Both outputs retained every required phrase and operational limit.
+
+- Runbook. The service automatically restarts. Check it with
+  `systemctl status example.service`. Do not reboot until the backup is
+  verified. Validation is local only and deployment is not authorized.
+- Incident. The reset may have interrupted the collector at 14:32 UTC.
+  Three of five checks passed. The cause was not confirmed. Recovery has
+  not been tested.
+
+The first eight model cases exercised operation boundaries, inherited
+instructions and scope. Four answers used full client-supplied skill text,
+so the detector could not confirm a separate read. Using plain skill names
+in the four scope prompts exercised discovery and explicit reads. All four
+reruns passed. Keep the original reports for comparison. See the
+[workflow result](../../changes/2026-12-15-engineering-methodology/RESULT.md#ac-029-workflow-simplification).

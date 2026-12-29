@@ -137,3 +137,10 @@ dependency did not require retaining inactive checkout files. Unverified
 changes or active use would require preservation and a named handoff.
 Read-only audits report findings without removal. This was an author
 walkthrough with separately authorized cleanup, not a model routing test.
+
+## December 29 service reviews
+
+[AC-004](../../changes/2026-11-27-project-cleanup-audit/RESULT.md#ac-004-service-simplification)
+records the independent Caddy pass, resulting skill refinement and author
+reviews of Nautobot and NTPsec. The focused reviews assessed design costs.
+They grant no authority to remove files or change service behavior.

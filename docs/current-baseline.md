@@ -1,5 +1,10 @@
 # Current installation and qualification
 
+December 29, 2026. The [cleanup skill](project-cleanup-audit.md) and
+[global methodology](engineering-methodology.md) passed discovery in
+Skills, Caddy, Nautobot and NTP. See the [current manifest](current-installation.json)
+for individual bundle dates. The October observations below are historical.
+
 Observation date: October 4, 2026. The
 [development toolstack](../../homelab-docs/docs/development-tool-stack.md)
 defines intended installed versions. This baseline replaces superseded audit,

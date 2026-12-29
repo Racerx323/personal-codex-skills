@@ -487,3 +487,12 @@ completed revision and the account total. The December 29 risk remains.
 | msmtp and Needrestart | Keep protected transport selection separate from package reporting and restart policy. Test each caller before consolidating routes. |
 | smartmontools, host-storage and inventory | Inventory selects the transport profile. Keep drive monitoring separate from boot and recovery changes. Do not infer other hosts from the pilot. |
 | Repository tests and history | Keep shared shell and Ansible checks, active decisions, incident findings and recovery records. Use published history for superseded handoffs. No private evidence or tags retired. |
+
+## December 29 continuity check
+
+W-013, 11:06 CST. Code Registry MCP listed Home Lab and all ten vaults.
+Each was ready with the same version as the [December 28 comparison](#december-28-follow-up).
+The last measured total was 355,975, requiring 55,976 fewer charged lines.
+The listing establishes read access only. Dashboard availability, permission
+to update, the cutoff and any reduction remain unverified. No send, sync,
+rescan, publication or change to the account.

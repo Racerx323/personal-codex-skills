@@ -1,6 +1,6 @@
 ---
 name: project-cleanup-audit
-description: Assess a repository and its project for cleanup, including code, tests, dependencies and all project-related local storage. Use for suspected dead code, scope creep, architectural drift, pre-refactor reviews, active-project document overload, post-production documentation reviews, cleanup inventories and retirement planning.
+description: Assess a repository and its project for cleanup, including code, tests, dependencies and all project-related local storage. Use for service simplification, suspected dead code, scope creep, architectural drift, pre-refactor reviews, active-project document overload, post-production documentation reviews, cleanup inventories and retirement planning.
 ---
 
 # Project cleanup audit
@@ -9,6 +9,52 @@ Deliver a read-only assessment. Preserve the reviewed checkout, index, local
 data and live systems. Use existing validation results or an isolated copy if
 a useful check writes state. Return the assessment in chat unless the user
 specifies another destination.
+
+## Choose the review scope
+
+Infer scope without a questionnaire. Apply later sections only as relevant.
+
+- **Focused** for one question. Trace the affected decision and stop when
+  answered. For removal include affected readers, storage and recovery.
+- **Service architecture** for complexity. Compare install, routine work
+  and recovery against the smallest sustainable design.
+- **Comprehensive** for whole-project inventory, cleanup or retirement.
+  Reconcile every file, data location, consumer and retention obligation.
+
+Expand only for observed dependencies or risks. State gaps. For recurring
+friction trace a real decision across instructions, skills, hooks, tools
+and checks. Identify repeated effort and downstream costs of a correction.
+
+## Start with the service
+
+For a service or architecture review, first describe the smallest design
+that meets the owner's requirements. Trace one fresh install, one ordinary
+change and one consequential failure through recovery. Identify the
+operator, supported upstream or platform behavior, required local policy,
+and acceptance evidence for each. Mark unknown capabilities for verification.
+Separate current operations from one-time transitions and historical proof.
+
+Compare that design with the implementation by responsibility. A caller
+shows use. Trace past wrappers, tests and policy checks to the outcome
+that requires each mechanism. Ask what would fail if the entire mechanism
+and its supporting machinery disappeared. Compare the cost of keeping it
+with a native alternative, shared implementation or simpler procedure.
+Preserve explicit constraints and safeguards for demonstrated risks.
+Identify where orchestration costs more than the job it supports.
+
+Lead the report with the proposed design and the largest avoidable costs.
+Reconcile each family to retain, simplify, consolidate, replace, retire or
+archive. Flag uncertainty instead of guessing. Separate stopping execution
+from keeping evidence and deleting files. Quantify current maintenance
+and defensible reductions in steps, dependencies, files or lines, without
+double counting. Name the tradeoff, transition order, recovery and smallest
+decisive test. Keep the detailed coverage and storage checks below.
+For a focused review state exclusions and avoid whole-project conclusions.
+
+Count embedded tests separately even inside deployment scripts. Distinguish
+the current source from generated inputs and pinned recovery versions.
+Report net savings after replacement code, checks, pins and operator steps.
+Moving code alone saves no maintenance. Keep distinct failure checks.
 
 ## Establish purpose and consumers
 
@@ -33,7 +79,7 @@ A greenfield project has no existing implementation to retire.
 
 ## Cover the supplied root
 
-Treat a repository root or project parent as the unit of review. Enumerate its
+For comprehensive audits use the supplied root as the unit of review. Enumerate its
 actual files and directories recursively, including working-tree additions,
 deletions and ignored outputs. At a multi-project parent, identify the owning
 checkouts and shared project data within the requested scope. Record exclusions
@@ -424,7 +470,7 @@ for the report's audience.
 | Priority, tier and candidate | Location ID | Disposition | Evidence and consumers | Benefit, risk and recovery | Smallest confirming check |
 | --- | --- | --- | --- | --- | --- |
 
-Use remove, repair, simplify, consolidate, relocate, retain or investigate. Rank by expected
+Use the service dispositions above. For individual issues also use remove, repair, relocate or investigate. Rank by expected
 benefit, strength of evidence, consequence of error and recoverability. Only
 estimate reclaimable bytes from measurements that account for shared extents,
 links and duplicate paths. Where ownership or an external consumer is unknown,

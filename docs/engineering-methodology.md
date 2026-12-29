@@ -4,6 +4,19 @@ The [maintained template](../templates/engineering-methodology.md) is the
 single source for personal engineering defaults. Deploy its contents once
 in the active Codex home. Keep the rest of the workstation file private.
 
+## When implementation is complete
+
+Follow [work intake](../templates/engineering-methodology.md#work-intake-and-lifecycle)
+through the outcome the operator requested. A routine guide correction ends
+after verification. For an approved deployment, continue through preflight,
+activation and live checks within the agreed limits. If the change fails,
+honor the recovery trigger first and verify recovery separately.
+
+If permission is missing, finish independent work and present one bounded
+operation. Record the owner, missing evidence and resume condition for each
+hold. A missing installer input belongs with the installer owner. Keep
+replacement acceptance open even if the running service is healthy.
+
 ## Move between offline and online work
 
 [Operational authorization](../templates/engineering-methodology.md#operational-authorization)
@@ -71,6 +84,17 @@ The [change guide](change-control.md) owns the decision flow. Use the
 [cleanup audit](project-cleanup-audit.md) for independent reviews.
 
 ## Reviewing a shared rule change
+
+When the same problem returns, follow one real request from the operator
+through the tools to the result. Find the first decision that caused
+unnecessary work. Check the reason for the safeguard and the downstream
+cost of changing it. Fix that decision at its owner. Reuse existing checks
+and compare results before and after. This review has no recurring schedule.
+
+For example, changing a test should leave the production program unchanged.
+A change to the program itself still requires review of the affected inputs.
+The [Caddy example](../../homelab-server-configs/changes/2026-12-19-caddy-workflow-modernization/RESULT.md#w-016-independent-test-changes)
+shows how to check both outcomes.
 
 Follow [workspace discovery](../templates/engineering-methodology.md#workspace-discovery).
 Trace the changed decision through affected starting directories, skill

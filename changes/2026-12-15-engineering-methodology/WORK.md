@@ -2,6 +2,10 @@
 
 ## Current position
 
+December 29. [AC-029 verified](RESULT.md#ac-029-workflow-simplification). W-062 through W-067 complete. W-015 remains independently blocked.
+
+December 29. [W-061 verified](RESULT.md#ac-028-operational-follow-through). W-015 remains blocked.
+
 December 28. [W-060 verified](RESULT.md#ac-027-instruction-inheritance). W-015 remains next.
 
 December 28 CST. [W-015 controls reviewed](RESULT.md#december-28-follow-up). Rescan remains blocked.
@@ -55,6 +59,13 @@ No cleanup or reboot is authorized. Follow the receiving records below.
 | W-019 | AC-013 | Resolved | Remove only unused exact server exceptions. Removed twelve after default and all-ref history scans. Preserved multiline matches. [Evidence](RESULT.md#w-015-security-review). |
 | W-020 | AC-014 | Resolved | [Installation, verified backups, snapshots and three behavioral trials](RESULT.md#ac-014-installation-and-handoff). |
 | W-050 | AC-024 | Resolved | Skills installed [proportional acceptance](RESULT.md#ac-024-proportional-acceptance). Review if an unsupported threshold blocks work again. |
+| W-062 | AC-029 | Verified | P1. Skills. Simplify inherited guidance and lifecycle decisions. Verify installation, discovery, routine work and urgent recovery. |
+| W-063 | AC-029 | Verified | P1. Skills. Route focused, architecture and full cleanup reviews. Verify all three and temporary work retirement. |
+| W-064 | AC-029 | Verified | P1. Workstation. Inspect personal and managed skill selection, hooks, MCP visibility and search quality. Correct verified interference and check the result. |
+| W-065 | AC-029 | Verified | P1. Server Configs. Separate Caddy qualification from operational inputs, exercise dormant behavior and keep strict publication checks. |
+| W-066 | AC-029 | Verified | P1. Service owners. Revisit Nautobot, NTP and remaining service families. Simplify operator guidance and verify retained dependencies. |
+| W-067 | AC-029 | Verified | P1. Skills. Verify cross-project impact, evidence handling, portfolio views and representative decisions. Reconcile open findings before handoff. |
+| W-061 | AC-028 | Resolved | Skills owner verified operational follow-through and recovery priority. |
 | W-060 | AC-027 | Resolved | Skills owner verified [instruction inheritance](RESULT.md#ac-027-instruction-inheritance). Recheck affected decisions when shared rules change. |
 | W-059 | AC-026 | Resolved | P1. [Review repairs](RESULT.md#ac-026-portfolio-review-repairs) and installed guidance verified. |
 | W-058 | AC-025 | Resolved | P1. Workspace tooling reproduced the logout failure. Use the [tested launch checks](RESULT.md#launch-and-reconciliation) before reuse. [December 22 reconciliation](RESULT.md#december-22-wrapper-review) found the wrapper omitted the correction. Reopen if the verified procedure disagrees. |
@@ -102,7 +113,7 @@ AC-015 now belongs to Notification. It does not gate the NTP pilot.
   "project": "engineering-methodology",
   "owner": "personal-codex-skills",
   "status": "blocked",
-  "last_reconciled": "2026-12-28",
+  "last_reconciled": "2026-12-29",
   "next_action": "W-015",
   "blocked_by": [
     "W-015 requires finding dispositions and an authorized rescan"

@@ -1025,3 +1025,18 @@ installed policy, skill and affected portfolio views before closing.
 W-060. Keep shared requirements at their owner. Check that routine fixes
 proceed within scope and justified recovery deadlines survive local review.
 Verify nested discovery and both decisions after installation.
+
+## AC-028 Operational follow-through
+
+W-061. Check that implementation continues through authorized verification.
+Exercise routine work, missing approval, an approved change and a recovery
+deadline. Verify the installed instructions and reconcile private copies.
+
+## AC-029 Simplify the engineering workflow
+
+Use W-062 through W-067 in the [existing ledger](WORK.md#tasks-and-findings).
+Each row names a completion check. Resolve it only with observed results.
+Resume the first unfinished independent item. Record limits beside the
+result and leave unmet requirements open. W-015 remains independent.
+No new scheduler, approval step or tracking system. Preserve service
+holds, recovery, evidence, installed tools and publication boundaries.

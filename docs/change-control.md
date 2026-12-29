@@ -5,6 +5,14 @@ three-document workflow agreed on November 9, 2026. It uses existing repository
 tools; no Spec Kit installation, MCP server, new hook, or live deployment is
 required. New content is covered by this repository's MIT license.
 
+## Temporary work
+
+Use the existing task. For example, a migration probe can retire when
+the migration has passed and recovery no longer depends on the probe.
+At closeout check its callers, tests, credentials, data and scheduled jobs.
+Keep the result and record any remaining obligation with its owner.
+A successful measurement alone grants no permission to delete anything.
+
 ## Findings in tracked work
 
 Use the [reconciliation check](../skills/change-control/SKILL.md#reconcile-findings-before-handoff)

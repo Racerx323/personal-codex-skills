@@ -12,3 +12,9 @@ documentation and read-only qualification.
 
 If installation fails, inspect the destination against the manifest. Retire
 only the newly installed bundle after confirming its identity.
+
+## AC-004 Service simplification
+
+Review Caddy first, refine the skill on concrete gaps, then assess Nautobot
+and NTPsec. Compare maintenance burdens with minimum service needs. Retain
+inventory, storage, dependency and recovery coverage. No service edits.

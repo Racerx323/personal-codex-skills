@@ -1040,3 +1040,10 @@ Resume the first unfinished independent item. Record limits beside the
 result and leave unmet requirements open. W-015 remains independent.
 No new scheduler, approval step or tracking system. Preserve service
 holds, recovery, evidence, installed tools and publication boundaries.
+
+## AC-030 First failure evidence
+
+Use W-068 to check whether the person on duty can explain a failed command
+after cleanup without repeating it. Reuse W-042. Exercise a disposable
+failure through the release wrapper and check private readback, recovery
+and exit status. Keep routine work direct and recovery immediate.

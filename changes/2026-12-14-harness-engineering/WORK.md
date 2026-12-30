@@ -1,5 +1,11 @@
 # Harness Engineering ledger
 
+## Current position
+
+2026-12-29 review. Personal installation accepted. The tool remains in active use. The installation receipt is the baseline for maintenance. See the [plan](PLAN.md) and [result](RESULT.md).
+
+## Execution history
+
 Complete. Recheck the fixtures on the next scanner update.
 
 - W-001 In progress (AC-001). Bind the reviewed inputs and separate local
@@ -29,3 +35,23 @@ Fresh CLI discovery passed in both contexts. Protected hashes matched.
 The [manifest](../../docs/current-installation.json) records the backup and
 installation. The tool-stack checks passed. vexp could not verify the
 non-Git parent workspace. Repository validation ran directly.
+
+## Next action
+
+W-004. On upstream harness or configuration changes, the Skills maintainer must repeat isolation checks with a synthetic home and extra root, including refusal of unintended settings. Compare source and installed manifests, recovery copy and fresh discovery before accepting a replacement.
+
+## Portfolio
+
+```json
+{
+  "schema": 1,
+  "owner": "personal-codex-skills",
+  "project": "harness-engineering",
+  "status": "in-progress",
+  "last_reconciled": "2026-12-29",
+  "next_action": "W-004",
+  "blocked_by": [],
+  "decisions": [],
+  "reviews": []
+}
+```

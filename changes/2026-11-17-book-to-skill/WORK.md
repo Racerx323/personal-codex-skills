@@ -2,6 +2,8 @@
 
 ## Current position
 
+2026-12-29 review. Personal installation accepted. The tool remains in active use. The installation receipt is the baseline for maintenance. See the [plan](PLAN.md) and [result](RESULT.md).
+
 - Status: Standalone reader installed and verified.
 - Last updated: December 14, 2026.
 - Next action: Recheck the adapter if the project wrapper changes.
@@ -133,3 +135,23 @@ The author-reviewed Clear Writing runbook case passed its literal checks
 after restoring a missing article in the backup prerequisite. Skill
 metadata, local links, repository hooks and scoped inventory checks passed.
 vexp could not verify the non-Git workspace parent. No model request ran.
+
+## Next action
+
+W-014. On reader or adapter changes, the Skills maintainer must repeat the five synthetic format checks and verify private input handling. Compare source and installed manifests, recovery copy and fresh discovery before accepting a replacement.
+
+## Portfolio
+
+```json
+{
+  "schema": 1,
+  "owner": "personal-codex-skills",
+  "project": "book-to-skill",
+  "status": "in-progress",
+  "last_reconciled": "2026-12-29",
+  "next_action": "W-014",
+  "blocked_by": [],
+  "decisions": [],
+  "reviews": []
+}
+```

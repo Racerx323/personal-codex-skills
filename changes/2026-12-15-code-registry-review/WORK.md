@@ -5,7 +5,7 @@
 December 29, 11:06 CST. [W-013 continuity check](RESULT.md#december-29-continuity-check)
 remains P0. The pre-cutoff check is overdue. All ten vaults still answer
 the listing request at their December 28 versions. Account access and
-charged volume need confirmation. W-005 coverage remains incomplete.
+charged volume need confirmation. W-005 coverage remains incomplete. [Ten individual checks](RESULT.md#december-29-individual-reconciliation) leave one NTP transport question open.
 
 ## Earlier review
 
@@ -43,13 +43,13 @@ complete category exports and revision evidence.
 | --- | --- | --- | --- |
 | W-001 | AC-001 | Resolved | Verify intake against both NTP schemas. One snapshot cannot exercise recurrence, malformed input or duplicate rejection. Use small local records for those contracts and stop at deterministic checks. |
 | W-002 | AC-002 | Resolved | Updated fresh installation and guide. Five files matched and fresh discovery passed. |
-| W-003 | AC-003 | In progress | NTP reviewer to examine the current completed version only. The 288 earlier entries are historical. |
+| W-003 | AC-003 | In progress | NTP reviewer verified [signed index enforcement](RESULT.md#december-29-metadata-trust-review). Recheck HTTP transport at the next image review. The 288 earlier entries are historical. |
 | W-004 | AC-003 | In progress | Server Configs reviewer to examine the current completed version only. The 1,149 earlier entries are historical. |
 | W-005 | AC-003 | In progress | Review each replacement independently under the [weekly schedule](../../docs/code-registry-review.md#weekly-cycle). Check version, exact revision and complete coverage before claiming acceptance. |
 | W-006 | AC-001 | Resolved | Technical debt has component rows without line or ID. Preserve raw paths and distinguish derived identities. Add one component test for this distinct contract and check all five real rows. |
 | W-007 | AC-003 | Resolved | OWASP Top 10 selection excluded the unclassified clockmaker error. [Replacement matches all 33 original reports](RESULT.md#corrected-security-export). |
 | W-008 | AC-003 | Resolved | [Caddy W-030](../../../homelab-server-configs/changes/2026-12-19-caddy-notification-integration/RESULT.md#revision-3-live-results) and [Nautobot weekly W-015](../../../homelab-notification/changes/2026-12-19-fleet-notification-security/RESULT.md#december-22-weekly-acceptance) use authenticated HTTPS. Independent recurring protection remains W-031. No rescan inferred. |
-| W-009 | AC-003 | Open | Webmin owner to revisit the documented LAN HTTP exception and record explicit risk disposition or verified encrypted replacement. Preserve current boundaries. |
+| W-009 | AC-003 | Resolved | [HTTPS replacement verified](RESULT.md#december-29-webmin-transport-review). Webmin W-015 retains access acceptance. W-005 retains scan verification. |
 | W-010 | AC-003 | Resolved | NTP maintainer corrected all three input boundaries locally. Existing tests missed post-check replacement. Focused checks now cover verified execution, drift and the historical recovery launcher as evidence only. Before use, rebuild and approve a fresh bundle. Publication and rescan remain pending. |
 | W-011 | AC-003 | Deferred | The 173 gaps limit historical acceptance. Revisit only for a reproduced current finding or independent recovery obligation. No historical queue. |
 | W-012 | AC-003 | Resolved | Replaced two missing mirror URLs with dated Debian snapshot URLs. All 56 foundation packages passed fresh retrieval, verification and identity checks. Require fresh signed resolution against the new manifest before installation. |

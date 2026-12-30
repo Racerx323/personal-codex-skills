@@ -207,22 +207,22 @@
       "qualification": "evals/codebase-memory/qualification.json"
     },
     "change-control": {
-      "observation_date": "2026-12-29",
+      "observation_date": "2026-12-30",
       "source_directory": "skills/change-control",
       "installed_directory": "$HOME/.agents/skills/change-control",
-      "source_base_commit": "9cb86cee2a883d8ea9b3f1fd9d98b16b1b47dfc9",
-      "source_state": "Reviewed lifecycle, reuse and handoff changes.",
+      "source_base_commit": "7b551ba329cd105256364e49507e8bcc80032fff",
+      "source_state": "Reviewed W-068 failure evidence change.",
       "source_matches_installed": true,
       "files": {
-        "SKILL.md": "5297960400486fd446f980cee6778385fb2c2377bf5f9fa9e6f037bccc3b2097",
+        "SKILL.md": "2c901bc0fada324d78e97dcc1d9f93eccf2a27ea17890671e10ca2abc54948bd",
         "assets/RESULT.md": "da7a7399f95da3880b76aa8e5009bd3cad7f222a4a8151e33167dbc07e99252d",
         "assets/PLAN.md": "1e8252c3838f1b9adb0fc127715b2dfd0b71c8b0b4141c7ec2c8ce4831cf1c1e",
         "assets/WORK.md": "42c4e6e846f00af6785a06cf77ebd3477b48da6f2005dea11c904a2d715df64b"
       },
-      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/simplify-_oc0_bci/change-control",
+      "backup_directory": "$HOME/.local/state/personal-codex-skills/backups/failure-review-bzc3scex/change-control",
       "backup_verified": true,
       "prior_installation": "Full bundle verified against prior manifest.",
-      "rollback_rehearsal": "Previous bundle verified by content. No rollback performed.",
+      "rollback_rehearsal": "Prior skill restored in scratch and verified by content.",
       "workspace_routing_file": "$HOME/code/AGENTS.md",
       "workspace_routing_before_sha256": "42559c3001e74ef202b9a3ab66f4c2ccd538d0d2a858d5ba6174eccc5c755877",
       "workspace_routing_after_sha256": "42559c3001e74ef202b9a3ab66f4c2ccd538d0d2a858d5ba6174eccc5c755877",
@@ -230,7 +230,7 @@
         "client": "Ubuntu/WSL fresh Codex app-server",
         "version": "codex-cli 0.180.0",
         "enabled": true,
-        "observed_reads": "Fresh discovery from Skills, Caddy, Nautobot and NTP. See AC-029 for behavior limits."
+        "observed_reads": "Fresh W-068 discovery in Skills and Nautobot. Both enabled the installed skill without errors."
       },
       "qualification": "evals/change-control/qualification.md"
     },

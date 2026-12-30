@@ -496,3 +496,53 @@ The last measured total was 355,975, requiring 55,976 fewer charged lines.
 The listing establishes read access only. Dashboard availability, permission
 to update, the cutoff and any reduction remain unverified. No send, sync,
 rescan, publication or change to the account.
+
+## December 29 Webmin transport review
+
+W-009. The [fleet decision](../../../homelab-server-configs/Webmin/docs/WEBMIN_ARCHITECTURE.md#approved-replacement-ntp-host-exception)
+superseded the LAN HTTP exception. [Webmin W-015](../../../homelab-server-configs/changes/2026-12-20-pihole-foundation/RESULT.md#december-25-first-webmin-wildcard-installations)
+verified both NTP sign-ins and dual-stack transport on all six installations.
+The maintained architecture already requires HTTPS through renewal.
+Keep .51 read-only pending routed IPv4 denial. W-005 still needs current
+scan evidence. This review closes only the transport exception.
+
+## December 29 individual reconciliation
+
+W-003 through W-005. All ten vaults listed ready. The NTP 1.1.6 and
+Server Configs 1.1.7 security endpoints returned zero rows. Their
+code smell totals were 461 and 1,358 respectively. The first history
+entry in each differed from checkout HEAD. The comparisons below use
+the first five returned quality rows per vault and exact matched values.
+History is corroboration only. Do not infer clean security scans.
+
+| File and reported lines | Review |
+| --- | --- |
+| NTP installation-assets.json 20, 522 | Package record digest and asset SHA-256 respectively. Both match the declared integrity fields. |
+| NTP accepted-source-release.json 572 | Release SHA-256 matches. No credential in this occurrence. |
+| NTP test_nts_transport_inspection.py 146 | Rejected address input in a negative unit test. No production debug action. |
+| NTP foundation-resolution-policy.json 8 | HTTP security repository URI confirmed. resolve-trixie-packages.py checks signed InRelease and index checksums. Keep transport review open separately from authenticity. |
+| Nautobot authentication-trial-postgresql-result.json 58 | Recorded probe artifact digest. |
+| Nautobot administrator-bootstrap.schema.json 246 | Pinned PostgreSQL image ID in a constant. |
+| Nautobot migration-continuation-inputs.json 1226, 1259, 1358 | All three are SHA-256 fields in the returned history revision. Identical references now occur at 2106, 2117 and 2150 respectively. Preserve each occurrence. |
+
+Eight integrity identifiers and one negative test require no secret
+rotation or suppression on this evidence. W-003 retains the transport
+question. W-005 requires complete category exports and exact scan identity.
+No waiver, sync, rescan or fresh-install change.
+
+## December 29 metadata trust review
+
+W-003 and W-005. The provider returned comparison reports for NTP 1.1.6
+and Server Configs 1.1.7. These establish completion only. Exact scan
+revisions and full category exports remain outstanding.
+
+The [resolver](../../../homelab-ntp/ntpsec/scripts/resolve-trixie-packages.py)
+uses an isolated authenticated APT refresh, rejects insecure sources,
+checks release identity and expiry when supplied, checks indexes against
+signed size and digest and requires a trusted package origin. All 19
+[resolver tests](../../../homelab-ntp/ntpsec/tests/test_resolve_trixie_packages.py)
+passed. The HTTP source finding is literal. Signature checks do not provide
+transport privacy or availability. Preserve the reviewed image source
+contract. At the next image review compare native HTTPS source availability
+and signed resolution before proposing migration. No blanket exception,
+accepted-risk decision or scanner closure.

@@ -362,6 +362,13 @@ acceptance until required evidence exists. Keep later checks with the owner.
 | Follow-up | Persistence after reboot | Review at the next approved reboot |
 | Improvement | Additional storage hardening | Assess fleet risk separately unless a specific exposure requires action |
 
+Start with the first failure an operator would need to explain. Follow it
+from the command to the record available after cleanup. For example, if a
+container exits 1, can the operator recover the failing step and its error
+after removal? Reuse that evidence until the path changes. Test a missing
+link in isolation. Never disrupt healthy service to obtain a sample.
+
+Count trials and production attempts together for one objective.
 At the second process failure, stop preparing candidates and review the
 whole path across revisions. Reassess earlier if a proposed control creates
 another dependency or duplicates the product. See the

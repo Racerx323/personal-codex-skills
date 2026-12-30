@@ -308,6 +308,11 @@ condition. Use prior entries to identify repeated unnecessary work.
 
 ## Prepare once, approve the operation, execute and accept
 
+Before recommending launch, point to the retained failure from the actual
+command path and the result after cleanup. Apply the global failure rules
+across trials and revisions. In the existing review, name any substitution
+that changes what a pass proves. Keep readiness claims within that evidence.
+
 Apply the engineering methodology's unattended supervision rule. For
 covered work, put progress deadlines, observer independence, responders,
 escalation and recovery in the plan. Before the first consequential action

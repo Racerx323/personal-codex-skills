@@ -2,6 +2,8 @@
 
 ## Current position
 
+2026-12-29 review. Personal installation accepted. The tool remains in active use. The installation receipt is the baseline for maintenance. See the [plan](PLAN.md) and [result](RESULT.md).
+
 Accepted. No further local deployment work remains.
 
 ## Tasks and findings
@@ -48,3 +50,23 @@ W-003 Resolved. Backup verification and rollback rehearsal passed before
 replacement. Both changed files were installed. All three deployed hashes
 match the candidate. Fresh CLI discovery reported one enabled entry and
 zero load errors. See [result](RESULT.md).
+
+## Next action
+
+W-004. On server or watcher changes, the Skills maintainer must verify canonical project coverage, registration and a completed watch scan against a changed source. Compare source and installed manifests, recovery copy and fresh discovery before accepting a replacement.
+
+## Portfolio
+
+```json
+{
+  "schema": 1,
+  "owner": "personal-codex-skills",
+  "project": "codebase-memory",
+  "status": "in-progress",
+  "last_reconciled": "2026-12-29",
+  "next_action": "W-004",
+  "blocked_by": [],
+  "decisions": [],
+  "reviews": []
+}
+```

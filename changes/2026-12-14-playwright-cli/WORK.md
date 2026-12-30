@@ -1,5 +1,11 @@
 # Playwright refresh ledger
 
+## Current position
+
+2026-12-29 review. Personal installation accepted. The tool remains in active use. The installation receipt is the baseline for maintenance. See the [plan](PLAN.md) and [result](RESULT.md).
+
+## Execution history
+
 Complete. Requalify on the next runtime, CLI or browser change.
 
 - W-001 In progress (AC-001). Local CLI 0.1.25 uses the user-local prefix.
@@ -38,3 +44,23 @@ staging, its temporary cache link and both private qualification roots.
 The [manifest](../../docs/current-installation.json) identifies retained
 backups. Parent workspace vexp verification was unavailable outside Git.
 Direct checks ran in the owning repositories.
+
+## Next action
+
+W-004. On CLI or browser changes, the Skills maintainer must repeat storage, assertion and browser registration checks in an isolated profile. Compare source and installed manifests, recovery copy and fresh discovery before accepting a replacement.
+
+## Portfolio
+
+```json
+{
+  "schema": 1,
+  "owner": "personal-codex-skills",
+  "project": "playwright-cli",
+  "status": "in-progress",
+  "last_reconciled": "2026-12-29",
+  "next_action": "W-004",
+  "blocked_by": [],
+  "decisions": [],
+  "reviews": []
+}
+```

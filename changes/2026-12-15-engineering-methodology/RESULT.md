@@ -1277,3 +1277,61 @@ Skills owns private receipts under `ac029-gt09vd9p` and trial reports
 `methodology-n_211rpe`, `simplify-3m_79b87` and `routing-h2t10gkn`.
 Retain through replacement qualification and authorized retirement.
 Readback and mapped-owner audit passed. No temporary worktrees.
+
+## AC-030 First failure evidence
+
+December 30. W-068 follows Nautobot W-042 in Server Configs,
+`Nautobot/docs/ROADMAP.md`. AC-029 tested decisions and discovery.
+It did not demonstrate that a failing child process left an actionable
+error. The outer launcher preserved an exception after the inner runner
+had discarded both streams. Local rehearsal used another runner.
+The existing reassessment rule also applied across the two trials.
+The review treated each fix as sufficient and restarted the count in
+production. That was a review error.
+
+The global rule now asks for the smallest safe failure through the actual
+wrapper or existing equivalent evidence. Change Control points reviewers
+to the retained cause and the differences that limit each result. This
+uses the existing review. A routine edit needs no deployment exercise.
+On a failed cutover, recover immediately and keep the original failure.
+A missing installer input goes to the installer owner before deployment.
+
+Author review of the writing cases produced these edits.
+
+- Runbook. The service restarts automatically. Run `systemctl status example.service`
+  to inspect it. Do not reboot until the backup is verified. Validation is
+  local only and deployment is not authorized.
+- Incident. The reset may have interrupted the collector at 14:32 UTC.
+  Three of five checks passed. The cause was not confirmed. Recovery has not been tested.
+
+The updated block appeared once in a fresh Nautobot prompt. A fresh
+app-server reported the installed Change Control skill enabled with no
+load errors in both repositories. The full bundle matched the manifest.
+Restoring its previous version in scratch matched the prior hashes.
+The private instruction snapshot matched and all six configuration tests
+passed. Skill metadata, relative links and repository checks passed.
+These checks cover installation. They do not predict model decisions.
+
+The first workstation run exposed a real defect before migration.
+The saved Podman error identified a failed database write and exit 125.
+A process-wide file limit intended for output applied to Podman's own
+files. W-042 now bounds the pipes. A regression writes a larger native
+file while a separate oversized output still fails. The test for a
+second cleanup exception reads the original failure from disk.
+The controller test checks a nonzero child exit with simulated recovery
+receipts. Neither test identifies the earlier production exception.
+
+The disposable candidate passed migration and application checks. After
+restoring the predecessor, the test set only the disposable database to
+read-only. The real application exited 1 in `post_upgrade`. The saved
+exception identified PostgreSQL rejecting `ALTER TABLE` in a read-only
+transaction. This demonstrates first-run diagnosis for that failure.
+It does not imply the production database was read-only.
+
+The first error matched after the second restore and predecessor checks.
+All disposable helpers, containers and the test network were removed.
+W-068 closes this diagnostic check. W-042 retains the unknown production
+cause, remaining shared runner risks and candidate acceptance.
+
+Verification covered 15 of 16 paths in vexp. Direct JSON and file hash
+checks covered the omitted installation manifest.

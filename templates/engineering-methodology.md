@@ -326,14 +326,16 @@ are verified. Justify new recovery code, timers or fixtures by the consequence,
 the gap in existing protection and the smallest decisive check. Reuse valid
 evidence for unchanged conditions.
 
-After the second tooling or procedural failure on one deployment objective,
-stop preparing successors and reassess the whole procedure across versions
-and steps. In the existing ledger record proven results, target state, unknowns,
-common causes, remaining steps and the simplest correction and proof. Before
-sealing another successor, qualify affected end-to-end transitions and remaining
-command and result checks with retained evidence and applicable native checks.
-State residual uncertainty. A patch or extra fixture passes alone cannot
-qualify the procedure. Use existing approvals and records.
+Count tooling and procedural failures across trials, revisions and production
+for the same objective. After the second, stop preparing successors. In the
+existing ledger trace the whole path through acceptance and recovery. Match
+each transition to observed results, substitutions and untested differences.
+Record target state, common causes and the smallest correction and proof.
+Before proposing another attempt, exercise affected transitions and check
+remaining commands and results against retained evidence and native behavior.
+Name what only the target can show and how to observe it safely. Qualify only
+the outcomes demonstrated. A repaired step cannot establish readiness of
+the remaining procedure. Reuse valid evidence and existing authority.
 
 ## Proportional verification
 
@@ -374,10 +376,16 @@ leaks, regressions, controlled comparisons or the disposable platform itself.
 Record workload, differences, metric, duration and decision. Limit conclusions
 to the tested system. Use fixture failures to inform target risk.
 
-Before live use, retain bounded safe expected and observed values, phase,
-timing and exit status. Emit observations before assertions. Distinguish
-unattempted work, measurement failure and cleanup failure. Resolve measurement
-blind spots before retrying. For remaining native questions identify the
+Before consequential use, verify that a real failure can be diagnosed from
+the first run. At the command that can fail, retain bounded private stdout
+and stderr or equivalent native details, with secrets removed, step, timing,
+expected and observed result, exit status or timeout and any truncation.
+Save before assertions or cleanup. Keep the first failure separate from
+recovery, cleanup and unattempted work. Reuse proof or exercise the smallest
+safe failure through the actual wrapper and read back the cause after exit.
+A generic error or an outer log alone leaves a gap. Fix avoidable gaps before
+launch. Never delay recovery or cause a production failure to test logging.
+For remaining native questions identify the
 smallest authorized observation or record the gap. Prepare a target trial only
 within scope. Capacity requires the actual host, intended workload, dependencies,
 co-resident services and unchanged controls. Bound observations, stop conditions

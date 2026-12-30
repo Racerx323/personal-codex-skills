@@ -2,7 +2,7 @@
 
 ## Current position
 
-December 29. [AC-029 verified](RESULT.md#ac-029-workflow-simplification). W-062 through W-067 complete. W-015 remains independently blocked.
+December 30. [AC-030](RESULT.md#ac-030-first-failure-evidence) verified first failure readback after recovery and cleanup. Production acceptance stays with Nautobot W-042. AC-029 covered workflow decisions. W-015 remains independently blocked.
 
 December 29. [W-061 verified](RESULT.md#ac-028-operational-follow-through). W-015 remains blocked.
 
@@ -65,6 +65,7 @@ No cleanup or reboot is authorized. Follow the receiving records below.
 | W-065 | AC-029 | Verified | P1. Server Configs. Separate Caddy qualification from operational inputs, exercise dormant behavior and keep strict publication checks. |
 | W-066 | AC-029 | Verified | P1. Service owners. Revisit Nautobot, NTP and remaining service families. Simplify operator guidance and verify retained dependencies. |
 | W-067 | AC-029 | Verified | P1. Skills. Verify cross-project impact, evidence handling, portfolio views and representative decisions. Reconcile open findings before handoff. |
+| W-068 | AC-030 | Verified | P1. Skills. Lost diagnostics led to repeat investigation. Check receipt readback and the evidence behind readiness claims with Nautobot W-042. |
 | W-061 | AC-028 | Resolved | Skills owner verified operational follow-through and recovery priority. |
 | W-060 | AC-027 | Resolved | Skills owner verified [instruction inheritance](RESULT.md#ac-027-instruction-inheritance). Recheck affected decisions when shared rules change. |
 | W-059 | AC-026 | Resolved | P1. [Review repairs](RESULT.md#ac-026-portfolio-review-repairs) and installed guidance verified. |

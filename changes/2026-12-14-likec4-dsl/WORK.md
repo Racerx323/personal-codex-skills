@@ -1,5 +1,11 @@
 # LikeC4 DSL refresh ledger
 
+## Current position
+
+2026-12-29 review. Personal installation accepted. The tool remains in active use. The installation receipt is the baseline for maintenance. See the [plan](PLAN.md) and [result](RESULT.md).
+
+## Execution history
+
 Complete. Review the fixtures at the next release change.
 
 - W-001 In progress (AC-001). Replace invalid relationship defaults and
@@ -35,3 +41,23 @@ map matches all 20 source files. Protected files matched after fresh
 discovery. The [manifest](../../docs/current-installation.json) records
 the backup and three CLI checks. vexp could not verify the non-Git
 workspace parent. Direct repository checks covered the edited files.
+
+## Next action
+
+W-004. On parser or DSL changes, the Skills maintainer must rerun parser and semantic cases and check discovery in all three contexts. Compare source and installed manifests, recovery copy and fresh discovery before accepting a replacement.
+
+## Portfolio
+
+```json
+{
+  "schema": 1,
+  "owner": "personal-codex-skills",
+  "project": "likec4-dsl",
+  "status": "in-progress",
+  "last_reconciled": "2026-12-29",
+  "next_action": "W-004",
+  "blocked_by": [],
+  "decisions": [],
+  "reviews": []
+}
+```

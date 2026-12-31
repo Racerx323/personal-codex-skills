@@ -488,6 +488,13 @@ completed revision and the account total. The December 29 risk remains.
 | smartmontools, host-storage and inventory | Inventory selects the transport profile. Keep drive monitoring separate from boot and recovery changes. Do not infer other hosts from the pilot. |
 | Repository tests and history | Keep shared shell and Ansible checks, active decisions, incident findings and recovery records. Use published history for superseded handoffs. No private evidence or tags retired. |
 
+## December 30 continuity check
+
+W-013. The Home Lab listing returned ten ready vaults, all last updated
+December 28. This confirms read access only. The [last volume check](#december-28-follow-up)
+still exceeds the limit. No dashboard or provider evidence establishes
+current charges, update eligibility or recovery terms. No sync or rescan.
+
 ## December 29 continuity check
 
 W-013, 11:06 CST. Code Registry MCP listed Home Lab and all ten vaults.

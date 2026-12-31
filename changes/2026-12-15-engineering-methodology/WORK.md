@@ -114,7 +114,7 @@ AC-015 now belongs to Notification. It does not gate the NTP pilot.
   "project": "engineering-methodology",
   "owner": "personal-codex-skills",
   "status": "blocked",
-  "last_reconciled": "2026-12-29",
+  "last_reconciled": "2026-12-30",
   "next_action": "W-015",
   "blocked_by": [
     "W-015 requires finding dispositions and an authorized rescan"

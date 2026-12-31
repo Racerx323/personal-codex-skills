@@ -2,6 +2,12 @@
 
 ## Current position
 
+December 30. [W-013 remains overdue](RESULT.md#december-30-continuity-check).
+All ten vaults remain readable. Aaron still needs account and billing
+evidence. W-005 awaits complete current exports and revision evidence.
+
+## December 29 position
+
 December 29, 11:06 CST. [W-013 continuity check](RESULT.md#december-29-continuity-check)
 remains P0. The pre-cutoff check is overdue. All ten vaults still answer
 the listing request at their December 28 versions. Account access and
@@ -53,7 +59,7 @@ complete category exports and revision evidence.
 | W-010 | AC-003 | Resolved | NTP maintainer corrected all three input boundaries locally. Existing tests missed post-check replacement. Focused checks now cover verified execution, drift and the historical recovery launcher as evidence only. Before use, rebuild and approve a fresh bundle. Publication and rescan remain pending. |
 | W-011 | AC-003 | Deferred | The 173 gaps limit historical acceptance. Revisit only for a reproduced current finding or independent recovery obligation. No historical queue. |
 | W-012 | AC-003 | Resolved | Replaced two missing mirror URLs with dated Debian snapshot URLs. All 56 foundation packages passed fresh retrieval, verification and identity checks. Require fresh signed resolution against the new manifest before installation. |
-| W-013 | AC-004 | Open | P0. Aaron and repository owners to verify the [December 29 capacity risk](RESULT.md#december-25-volume-and-weekly-scope). The pre-December 29 target was below 300,000 charged lines across all ten vaults. [Continuity still unconfirmed](RESULT.md#december-29-continuity-check). No extension, upgrade, pause or assumed exclusions. [December 28 volume failed](RESULT.md#december-28-follow-up). [Confirm continuity and measured reduction](RESULT.md#capacity-reduction-review). |
+| W-013 | AC-004 | Open | P0. Aaron and repository owners to verify the [December 29 capacity risk](RESULT.md#december-25-volume-and-weekly-scope). The pre-December 29 target was below 300,000 charged lines across all ten vaults. [Continuity still unconfirmed](RESULT.md#december-30-continuity-check). No extension, upgrade, pause or assumed exclusions. [December 28 volume failed](RESULT.md#december-28-follow-up). [Confirm continuity and measured reduction](RESULT.md#capacity-reduction-review). |
 
 ## Standing limits
 
@@ -68,7 +74,7 @@ authority carries forward from a dated record.
   "project": "code-registry-review",
   "owner": "personal-codex-skills",
   "status": "in-progress",
-  "last_reconciled": "2026-12-29",
+  "last_reconciled": "2026-12-30",
   "next_action": "W-013",
   "blocked_by": [
     "W-005 acceptance needs complete coverage and revision evidence for the current scan"
